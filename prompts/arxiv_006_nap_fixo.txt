@@ -1,0 +1,434 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “although the lambda cold dark matter paradigm is consistent with many observable phenomena , discrepancies arise at small scales .”
+Neighbors: None
+
+Sentence 2: “one of the most prominent issues is that it predicts many more dark - matter halos than are actually seen as dwarf galaxies ( e.g. , moore et al .”
+Neighbors: None
+
+Sentence 3: “a possible solution has arisen with the recent discovery of additional satellites around the milky way ( e.g. , willman et al .”
+Neighbors: None
+
+Sentence 4: “2005 ; zucker et al .  2006 ; belokurov et al .  2007 ) and andromeda ( e.g. , zucker et al .”
+Neighbors: Sentence 123
+
+Sentence 5: “2007 ) in the sloan digital sky survey ( york et al .  2000 ) and other wide - field surveys ( e.g. , mcconnachie et al .  2009 ) .”
+Neighbors: None
+
+Sentence 6: “the newly - discovered ultra - faint dwarf ( ufd ) galaxies appear to be an extension of the classical dwarf spheroidals ( dsphs ) to lower luminosities ( @xmath1  mag ) .”
+Neighbors: Sentence 7, 11, 16, 18
+
+Sentence 7: “ufd luminosities are comparable to those of globular clusters , but one distinction in the former is the presence of dark matter .”
+Neighbors: Sentence 6, 8
+
+Sentence 8: “even massive globular clusters have mass - to - light ratios ( @xmath2 ) of @xmath02 ( e.g. , baumgardt et al .”
+Neighbors: Sentence 7, 51
+
+Sentence 9: “2009 ; van de ven et al .”
+Neighbors: Sentence 27, 123, 124
+
+Sentence 10: “2006 ) , precluding significant dark matter .”
+Neighbors: None
+
+Sentence 11: “in contrast , all known dwarf galaxies have higher @xmath2 ( kalirai et al .”
+Neighbors: Sentence 6, 133
+
+Sentence 12: “2010 and references therein ) .”
+Neighbors: Sentence 23, 85
+
+Sentence 13: “ufd kinematics are clearly dark matter - dominated , with @xmath3 ( e.g. , kleyna et al .  2005 ;”
+Neighbors: Sentence 16
+
+Sentence 14: “simon & geha 2007 ; muoz et al .”
+Neighbors: None
+
+Sentence 15: “2006 ) , even where velocity dispersions have been revised downward ( e.g. , koposov et al .”
+Neighbors: None
+
+Sentence 16: “the inferred dark - matter densities of dwarf galaxies suggest a high - redshift collapse for both classical dsphs and ufds ( @xmath4 ; strigari et al .”
+Neighbors: Sentence 6, 13, 28
+
+Sentence 17: “2008 ) , but the dsphs apparently continued to evolve ( orban et al .  2008 ; weisz et al .”
+Neighbors: Sentence 21
+
+Sentence 18: “in contrast , the ufds are the least chemically - evolved galaxies known , with abundance patterns that imply their star formation was brief ( frebel et al .”
+Neighbors: Sentence 6, 26, 134
+
+Sentence 19: “2010 ) and individual stellar metallicities as low as [ fe / h ]  =  @xmath5 ( norris et al .”
+Neighbors: Sentence 78, 82, 97, 118
+
+Sentence 20: “the strict conformance to a metallicity - luminosity relation for all milky way satellites limits the amount of tidal stripping to a factor of @xmath03 in stellar mass ( kirby et al .”
+Neighbors: None
+
+Sentence 21: “2011 ) . therefore , ufds are not tidally stripped versions of classical dsphs ( see also penarrubia et al .”
+Neighbors: Sentence 17
+
+Sentence 22: “2008 ; norris et al .”
+Neighbors: None
+
+Sentence 23: “2010 ) .”
+Neighbors: Sentence 12, 85
+
+Sentence 24: “ccccccccccccc & & & & & & & & & & + & r.a . & dec .”
+Neighbors: None
+
+Sentence 25: “& @xmath6&@xmath7&@xmath8 & & [ fe / h ] & & f606w & f814w & f606w & f814w + name & ( j2000 ) & ( j2000 ) & ( mag ) & ( mag ) & ( mag ) & @xmath9[fe / h]@xmath10&r.m.s.&tiles & ( s ) & ( s ) & ( mag ) & ( mag ) + hercules & 16:31:05&+12:47:07 & 20.92@xmath110.06 & 0.08@xmath110.02 & @xmath12&@xmath13 & 0.6 & 2 & 12,880 & 12,745 & 29.1 & 29.1 + leo iv & 11:32:57&-00:31:00 & 21.15@xmath110.08 & 0.05@xmath110.02 & @xmath14&@xmath15 & 0.9 & 1 & 20,530 & 20,530 & 29.1 & 29.2”
+Neighbors: None
+
+Sentence 26: “+ ursa major i & 10:35:04&+51:56:51 & 20.11@xmath110.04 & 0.04@xmath110.02 & @xmath16&@xmath17 & 0.7 & 9 & 4,215 & 3,725 & 28.4 & 28.4 +    as one way of solving the missing satellite problem , galaxy formation simulations assume that ufds formed the bulk of their stars prior to the epoch of reionization ( e.g. , tumlinson 2010 ; muoz et al .”
+Neighbors: Sentence 18, 28, 134
+
+Sentence 27: “2009 ; bovill & ricotti 2009 ; koposov et al .”
+Neighbors: Sentence 9
+
+Sentence 28: “mechanisms that could drive an early termination of star formation include reionization , gas depletion , and supernova feedback . using the _ hubble space telescope ( hst ) _ , we are undertaking a deep imaging survey of ufds that reaches the old main sequence ( ms ) in each galaxy , yielding high - precision color - magnitude diagrams ( cmds ) that provide sensitive probes of their star formation histories .”
+Neighbors: Sentence 16, 26, 99, 134
+
+Sentence 29: “the program includes hercules , leo  iv , ursa major  i , bootes  i , coma berenices , and canes venatici  ii . here”
+Neighbors: None
+
+Sentence 30: “, we give preliminary results for the first three galaxies .”
+Neighbors: None
+
+Sentence 31: “we obtained deep optical images of each galaxy ( table  1 ) using the f606w and f814w filters on the advanced camera for surveys ( acs ) .”
+Neighbors: None
+
+Sentence 32: “these filters efficiently enable a high signal - to - noise ratio ( snr ) on the stellar ms and facilitate comparison with other _”
+Neighbors: None
+
+Sentence 33: “programs exploring the local group . the image area and depth were chosen to provide a few hundred stars on the upper ms , with a snr of @xmath0100 near the turnoff .”
+Neighbors: None
+
+Sentence 34: “our image processing includes the latest pixel - based correction ( anderson & bedin 2010 ; anderson 2012 , in prep . ) for charge - transfer inefficiency ( cti ) .”
+Neighbors: None
+
+Sentence 35: “all images were dithered to mitigate detector artifacts and enable resampling of the point spread function ( psf ) .”
+Neighbors: None
+
+Sentence 36: “we co - added the images for each filter in a given tile using the iraf drizzle package ( fruchter & hook 2002 ) , including masks for cosmic rays and hot pixels , resulting in geometrically - correct images with a plate scale of 0.03@xmath18 pixel@xmath19 and an area of approximately @xmath20 .”
+Neighbors: None
+
+Sentence 37: “we performed both aperture and psf - fitting photometry using the daophot - ii package ( stetson 1987 ) , assuming a spatially - variable psf constructed from isolated stars . the final catalog combined aperture photometry for stars with photometric errors @xmath90.02  mag and psf - fitting photometry for the rest , all normalized to an infinite aperture . due to the scarcity of bright stars ,”
+Neighbors: Sentence 43
+
+Sentence 38: “the uncertainty in the normalization is 0.02  mag .”
+Neighbors: None
+
+Sentence 39: “our photometry is in the stmag system : @xmath21  log@xmath22 .”
+Neighbors: None
+
+Sentence 40: “for galaxies with multiple tiles , the ridge line in each tile was compared to that in other tiles ; we then made small ( @xmath00.01  mag ) color adjustments to force agreement between tiles , ensuring the full catalog for a galaxy did not have larger photometric scatter than that in any tile .”
+Neighbors: None
+
+Sentence 41: “the catalogs were cleaned of background galaxies and stars with poor photometry , rejecting outliers in @xmath23 ( from psf fitting ) , psf sharpness , and photometric error .”
+Neighbors: None
+
+Sentence 42: “we also rejected stars with bright neighbors or falling within extended background galaxies .”
+Neighbors: None
+
+Sentence 43: “we performed artificial star tests to evaluate photometric scatter and completeness , including cti effects , with the same photometric routines used to create the photometric catalogs .”
+Neighbors: Sentence 37
+
+Sentence 44: “the cmd of each ufd galaxy is shown in figure  1 .”
+Neighbors: Sentence 122
+
+Sentence 45: “each ufd is clearly dominated by an ancient population .”
+Neighbors: None
+
+Sentence 46: “field contamination is significant , but is particularly high in the vicinity of the red giant branch ( rgb ) .”
+Neighbors: Sentence 48
+
+Sentence 47: “the expected number of rgb stars can be estimated from the number of subgiant branch ( sgb ) stars , given the relative lifetimes implied by isochrones .”
+Neighbors: None
+
+Sentence 48: “the implied contamination varies from roughly 30% at 1  mag above the sgb to twice that at 2  mag above the sgb , where this contamination increases the apparent rgb breadth . in hercules and leo  iv ,”
+Neighbors: Sentence 46, 79
+
+Sentence 49: “the star counts are a bit lower than expectations from ground surveys ( muoz et al .  in prep .”
+Neighbors: None
+
+Sentence 50: “) , while the counts in ursa major  i are significantly lower , but the sample is large enough to judge its population relative to those of the other two galaxies .”
+Neighbors: None
+
+Sentence 51: “as one of the most ancient , metal - poor , and well - studied globular clusters , m92 is an important empirical fiducial for the ufd galaxies .”
+Neighbors: Sentence 8, 61, 82
+
+Sentence 52: “it was previously observed by brown et al .”
+Neighbors: None
+
+Sentence 53: “( 2005 ) with acs , using the same filters employed here , as one of six empirical templates for deep cmd analyses of andromeda ( e.g. , brown et al .”
+Neighbors: None
+
+Sentence 54: “since then , estimates of the m92 distance modulus have generally drifted @xmath00.1  mag higher , and estimates for the metallicity have generally decreased by @xmath00.2 dex .”
+Neighbors: None
+
+Sentence 55: “we assume @xmath24  mag , which is the mean of paust et al .”
+Neighbors: Sentence 59, 68, 69
+
+Sentence 56: “( 2007 ; 14.60@xmath110.09  mag ) , del principe et al .”
+Neighbors: Sentence 57, 58
+
+Sentence 57: “( 2005 ; 14.62@xmath110.1  mag ) , and sollima et al .”
+Neighbors: Sentence 56, 58, 59, 68, 69, 70, 72
+
+Sentence 58: “( 2006 ; 14.65@xmath110.1  mag ) .”
+Neighbors: Sentence 56, 57, 59, 68, 69, 70, 72, 73
+
+Sentence 59: “we assume @xmath7  =  0.023  mag ( schlegel et al .”
+Neighbors: Sentence 55, 57, 58, 68, 69, 70, 72, 73
+
+Sentence 60: “1998 ) , and [ fe / h ]  =  @xmath25 ( harris et al .  1996 ) .”
+Neighbors: None
+
+Sentence 61: “because the ufd metallicity distribution extends much lower than that of any globular cluster , the age determination must rely upon theoretical isochrones ( see  3.2 ) , but a comparison to m92 is still instructive .    in our analysis ,”
+Neighbors: Sentence 51, 74, 82, 90, 97, 114, 128, 130
+
+Sentence 62: “the largest uncertainties are the distances of the ufds relative to the globular cluster calibrators of our isochrone library , with emphasis on m92 .”
+Neighbors: Sentence 66, 96
+
+Sentence 63: “we determined apparent distance moduli by minimizing the luminosity differences between the ufd horizontal branch ( hb ) stars ( figure 1 ; red points ) and the horizontal region of the m92 hb locus ( blue points ) .”
+Neighbors: Sentence 67, 78
+
+Sentence 64: “we determined the foreground extinction by minimizing the color differences between ufd stars on the lower rgb and the rgb color distribution implied by the spectroscopic metallicties associated with each galaxy ( simon & geha 2007 ; kirby et al .”
+Neighbors: None
+
+Sentence 65: “2008 ) , anchored to m92 ( which is near the mean metallicity of each ufd ) .”
+Neighbors: Sentence 76, 80
+
+Sentence 66: “the uncertainties in our determinations of distance and reddening are from the standard deviation in monte carlo realizations of these fits , excluding any uncertainties in the distance and reddening of m92 .”
+Neighbors: Sentence 62
+
+Sentence 67: “we show our derived apparent distance moduli and reddening values in table  1 , but note comparisons to the recent literature here . for hercules , sand et al .”
+Neighbors: Sentence 63
+
+Sentence 68: “( 2009 ) found @xmath26  20.625@xmath110.1  mag and assumed @xmath27  mag ( schlegel et al .”
+Neighbors: Sentence 55, 57, 58, 59, 69, 70, 72, 73
+
+Sentence 69: “1998 ) , implying @xmath28  20.8  mag . for leo  iv , moretti et al .”
+Neighbors: Sentence 55, 57, 58, 59, 68, 72, 73
+
+Sentence 70: “( 2009 ) found @xmath29  20.94@xmath110.07  mag and @xmath30  0.04@xmath110.01  mag using rr lyrae stars ( associated with an old population ) , implying @xmath31  21.06  mag .”
+Neighbors: Sentence 57, 58, 59, 68, 72
+
+Sentence 71: “for ursa major  i , okamoto et al .”
+Neighbors: None
+
+Sentence 72: “( 2008 ) found @xmath32  19.93@xmath110.1  mag and assumed @xmath300.019  mag ( schlegel et al .”
+Neighbors: Sentence 57, 58, 59, 68, 69, 70, 73
+
+Sentence 73: “1998 ) , implying @xmath28  19.99  mag .”
+Neighbors: Sentence 58, 59, 68, 69, 72
+
+Sentence 74: “note that if we were to assume the shorter distances and/or lower reddening in the literature , the ufd ages relative to m92 would _”
+Neighbors: Sentence 61, 122, 127
+
+Sentence 75: “increase_. the observed ufd cmds would not change , but the m92 ridge line would shift brighter and bluer , making the ms turnoff in each galaxy appear fainter and redder ( and thus older ) relative to that in m92 , which would significantly violate the age of the universe ( @xmath33 ; jarosik et al .  2011 ) unless other factors ( e.g. , cno abundances ) were adjusted accordingly .    with these caveats ,”
+Neighbors: Sentence 80, 127
+
+Sentence 76: “we show the comparison of each ufd to m92 in figure  1 .”
+Neighbors: Sentence 65, 80
+
+Sentence 77: “hb morphology is most sensitive to metallicity ( but also age and the abundances of he and cno ) , with the hb color distribution shifting toward the blue at lower [ fe / h ] .”
+Neighbors: Sentence 78
+
+Sentence 78: “the colors of the hb stars in each ufd are consistent with their metallicities , in the sense that @xmath9[fe / h]@xmath10 is slightly higher in ursa major  i than in hercules or leo  iv ( table  1 ) , and its hb stars are somewhat redder , but this may be due to small number statistics .”
+Neighbors: Sentence 19, 63, 77, 82, 118, 120
+
+Sentence 79: “the rgb appears slightly wider than one would expect from the photometric errors and metallicity distribution , but this is uncertain , given the field contamination .”
+Neighbors: Sentence 48
+
+Sentence 80: “the ms turnoff and sgb in each ufd extends slightly brighter and bluer than those features on the m92 ridge line . if we did not know the metallicity distributions”
+Neighbors: Sentence 65, 75, 76
+
+Sentence 81: “, we would conclude that the brighter and bluer stars have ages a few gyr younger or metallicities up to @xmath01  dex lower than m92 .”
+Neighbors: Sentence 82, 97, 98, 99, 119, 120, 121, 126
+
+Sentence 82: “however , we know the ufd metallicities extend below [ fe / h ]  =  @xmath34 , so these stars are consistent in age with m92 , as we show below .      because the ufds are among the most metal - poor populations in the local universe , we can not rely solely upon empirical stellar population templates ( e.g. , globular clusters ) to analyze them .”
+Neighbors: Sentence 19, 51, 61, 78, 81, 97, 98, 99, 119, 120, 121, 125, 126, 130
+
+Sentence 83: “we must extend these empirical templates to lower metallicities using theoretical models .”
+Neighbors: None
+
+Sentence 84: “for this purpose , we employ the victoria - regina isochrones ( vandenberg et al .”
+Neighbors: Sentence 94
+
+Sentence 85: “2012 ) .”
+Neighbors: Sentence 12, 23
+
+Sentence 86: “compared to the previous version of the code ( vandenberg et al .”
+Neighbors: None
+
+Sentence 87: “2006 ) , the current version includes , among other things , the effects of he diffusion , the latest improvements to the h - burning nuclear reaction rates , and an update to the asplund et al .  (”
+Neighbors: None
+
+Sentence 88: “2009 ) solar metals mixture .”
+Neighbors: None
+
+Sentence 89: “the net effect of these changes is to reduce the age at a given turnoff luminosity by @xmath00.5  gyr .”
+Neighbors: None
+
+Sentence 90: “our purpose here is to use these isochrones to derives ages _ relative _ to those of the globular clusters , but these effects should be kept in mind when considering absolute ages .”
+Neighbors: Sentence 61
+
+Sentence 91: “brown et al .”
+Neighbors: None
+
+Sentence 92: “( 2005 ) produced a set of empirical population templates in the acs f606w and f814w filters , spanning a wide metallicity range , based upon galactic globular and old open clusters .”
+Neighbors: None
+
+Sentence 93: “they then calibrated a transformation of the victoria - regina isochrones into the same filters , producing agreement at the 1% level . here , we have adjusted this transformation by 0.03  mag in color .”
+Neighbors: Sentence 94
+
+Sentence 94: “this adjustment accounts for the new version of the victoria - regina isochrones and the current state of the literature regarding cluster parameters .”
+Neighbors: Sentence 84, 93
+
+Sentence 95: “these isochrones match the acs cmds of 47  tuc at an age of 12.3 gyr , ngc  6752 at an age of 13.2  gyr , and m92 at an age of 13.7  gyr .”
+Neighbors: None
+
+Sentence 96: “as discussed in  3.1 , m92 is the most relevant calibrator , but the other clusters demonstrate that the isochrones are valid over a wide range of [ fe / h ] ( @xmath35 to @xmath25 ) .”
+Neighbors: Sentence 62
+
+Sentence 97: “we stress that these absolute ages depend critically upon the assumed distance moduli and oxygen abundances .    in figure  1 , we show the expected location of stars in the acs cmds for ages within a gyr of the m92 age ( i.e. , 12.714.7 gyr ) at two different metallicities : that of m92 ( i.e. , [ fe / h]@xmath36 ; blue curve ) and the low extreme of the metallicity distribution in these ufds ( [ fe / h]@xmath37 ; green curve )”
+Neighbors: Sentence 19, 61, 81, 82, 114, 119, 120, 121, 126, 132
+
+Sentence 98: “. it is clear from the comparison that the luminosity of the ms turnoff and sgb in each galaxy is consistent with ancient metal - poor stars .”
+Neighbors: Sentence 81, 82, 99, 100, 119, 125, 126
+
+Sentence 99: “the few stars immediately brighter and bluer than the old ms turnoff are blue stragglers , which are ubiquitous in old populations . if these were young stars , each ufd would have a star - formation history consisting of two delta functions in age , with a few percent of the stars at @xmath04  gyr and the rest ancient ; continuous low - level star formation would produce intermediate - age ms and sgb stars that are not observed .”
+Neighbors: Sentence 28, 81, 82, 98, 119
+
+Sentence 100: “although the ms turnoff becomes bluer and brighter at both younger ages and lower metallicities , this age - metallicity degeneracy can be broken by simultaneously fitting the ms , sgb , and rgb in a cmd .”
+Neighbors: Sentence 98, 109
+
+Sentence 101: “however , the scarcity of rgb stars and multitude of field stars precludes this type of fit here .”
+Neighbors: None
+
+Sentence 102: “instead , we rely upon the observed metallicity distribution from spectral synthesis of neutral fe lines ( kirby et al .  2008 ; based upon keck spectroscopy from simon & geha 2007 ) .”
+Neighbors: None
+
+Sentence 103: “for the current analysis , we will use the relatively well - populated cmd of hercules as an example , employing the 15 rgb stars with low spectroscopic errors ( @xmath90.3  dex ) observed to date .”
+Neighbors: Sentence 118, 120
+
+Sentence 104: “we constructed a library of cmd probability clouds representing simple stellar populations spanning @xmath38[fe / h]@xmath39 and ages of 1016  gyr .”
+Neighbors: None
+
+Sentence 105: “the probability clouds were populated using the victoria - regina isochrones , a salpeter imf , and the photometric scattering and completeness from the artificial star tests .”
+Neighbors: None
+
+Sentence 106: “synthetic cmds constructed from this library were fit to the observed cmd by allowing the ages of the components to float while holding the metallicity distribution fixed , using a downhill simplex to minimize the maximum likelihood statistic of dolphin ( 2002 ) .”
+Neighbors: None
+
+Sentence 107: “the fits were repeated with a fine grid of starting conditions to avoid a spurious result driven by local minima in the fit .”
+Neighbors: None
+
+Sentence 108: “uncertainties in the derived age were determined by fitting repeated monte carlo realizations of the observed cmd .”
+Neighbors: Sentence 113, 128
+
+Sentence 109: “the cmd was fit in the vicinity of the ms turnoff ( @xmath40  mag ) , given its sensitivity to age , while excluding the lower ms stars that provide no age leverage .”
+Neighbors: Sentence 100
+
+Sentence 110: “note that the mass range spanned by our fit is only @xmath00.03 @xmath41 , and thus insensitive to the assumed imf .”
+Neighbors: None
+
+Sentence 111: “we find a mean age of 13.6  gyr for hercules .”
+Neighbors: Sentence 121
+
+Sentence 112: “formally , the statistical uncertainty is 0.2 gyr , consistent with the age of m92 ( 13.7  gyr ) .”
+Neighbors: None
+
+Sentence 113: “the systematic uncertainties from distance and [ o / fe ] are each potentially as large as 0.6  gyr .    to demonstrate the sensitivity of these cmds to age , we show in figure  2 three simulated cmds for hercules .”
+Neighbors: Sentence 108, 120
+
+Sentence 114: “each cmd assumes the observed spectroscopic metallicity distribution , under three age assumptions : 1 gyr younger than m92 ( left panel ) , the same age as m92 ( middle panel ) , and 1 gyr older than m92 ( right panel ) .”
+Neighbors: Sentence 61, 97, 126, 128
+
+Sentence 115: “it is clear that the best match to the observed hercules cmd ( figure  1 ) is the middle panel , where the populations have the same age as m92 .”
+Neighbors: Sentence 116, 117, 120, 121, 128
+
+Sentence 116: “although the population statistics are best in hercules , the similarity of the leo  iv and ursa major  i cmds implies that they also host populations of approximately the same age .”
+Neighbors: Sentence 115, 117, 121
+
+Sentence 117: “none of these galaxies appears to host a significant population of stars younger than m92 .    in the hercules”
+Neighbors: Sentence 115, 116, 119, 120, 121, 126
+
+Sentence 118: “spectroscopy , approximately 20% of the rgb stars fall at [ fe / h ]  =  @xmath42 . in the hercules cmd ( figure  1 ) ,”
+Neighbors: Sentence 19, 78, 103, 120
+
+Sentence 119: “the stars immediately below the m92 sgb , especially near the ms , are consistent with such stars at ages within a gyr of m92 ( cf .  figure 2 ) , although the exact number is uncertain , given the field contamination . however”
+Neighbors: Sentence 81, 82, 97, 98, 99, 117, 120, 121, 126
+
+Sentence 120: “, if any of these stars at [ fe / h]@xmath43 were as much as 2 gyr younger than m92 , they would be difficult to discern in the hercules cmd , because the sgb for such stars would fall within the dominant sgb observed for hercules ( i.e. , within the region bounded by the blue and green fiducials of figure 1 ) .”
+Neighbors: Sentence 78, 81, 82, 97, 103, 113, 115, 117, 118, 119, 121, 126
+
+Sentence 121: “thus , while it is clear that most stars in hercules are as old as those in m92 , we can not at this time rule out a minority sub - population of stars ( up to @xmath010% of the total population ) that are 12  gyr younger at the high end of the hercules metallicity distribution .”
+Neighbors: Sentence 81, 82, 97, 111, 115, 116, 117, 119, 120, 126
+
+Sentence 122: “the three ufd galaxies here are among the more distant of those known in the milky way system , at 100150  kpc , so ground - based cmds of each implied they were old ( @xmath1010  gyr ) , but could not put tight constraints on their ages ( e.g. , sand et al .”
+Neighbors: Sentence 44, 74, 127, 129, 130, 134
+
+Sentence 123: “2009 ; sand et al .  2010 ; okamoto et al .  2008 , 2012 ;”
+Neighbors: Sentence 4, 9
+
+Sentence 124: “adn et al .”
+Neighbors: Sentence 9
+
+Sentence 125: “our _ hst _ observations reach well below the ms turnoff in each galaxy , revealing that all three host truly ancient metal - poor populations .”
+Neighbors: Sentence 82, 98
+
+Sentence 126: “the majority of the stars in each galaxy must have ages within 1  gyr of m92 s age , with younger ages strongly ruled out , although we can not exclude a trace population of stars 12  gyr younger than m92 at the high end of the metallicity distribution .”
+Neighbors: Sentence 81, 82, 97, 98, 114, 117, 119, 120, 121, 128, 130, 132
+
+Sentence 127: “two ufd galaxies ( bootes  i and coma berenices ) are significantly closer ( 4466 kpc ) , such that ground - based cmds can place constraints on their ages approaching those possible with _ hst _ ( muoz et al .  2010 ; okamoto et al .”
+Neighbors: Sentence 74, 75, 122, 129, 130, 134
+
+Sentence 128: “these cmds also imply ages approximately as old as m92 , although the use of distinct bandpasses hampers accurate comparisons to our observations .”
+Neighbors: Sentence 61, 108, 114, 115, 126
+
+Sentence 129: “our _ hst _ survey includes these galaxies , enabling accurate age measurements in a significant sample of ufds , with all observed in the same photometric system as each other and the most ancient globular clusters .”
+Neighbors: Sentence 122, 127, 130
+
+Sentence 130: “if we include bootes  i and coma berenices , it seems likely that at least 5 ufd galaxies have ages consistent with that of the oldest known globular cluster ( m92 ) , with no evidence for significantly younger populations .”
+Neighbors: Sentence 61, 82, 122, 126, 127, 129
+
+Sentence 131: “this is in striking contrast to any other galaxy class in the local universe .”
+Neighbors: None
+
+Sentence 132: “our external vantage point for andromeda enables accurate ages throughout its halo , using the same instrument and techniques described here , yet all such measurements to date have found an extended star formation history , with significant numbers of stars younger than 10  gyr ( brown et al .”
+Neighbors: Sentence 97, 126
+
+Sentence 133: “2006 , 2008 ) . an _ hst _ survey of 60 dwarf galaxies within 4  mpc found that most formed the bulk of their stars prior to @xmath44 , but none were consistent with a purely ancient population ( weisz et al .”
+Neighbors: Sentence 11
+
+Sentence 134: “the ufds may be the only galaxies where star formation ended in the earliest epoch of the universe .”
+Neighbors: Sentence 18, 26, 28, 122, 127
+
+Sentence 135: “if so , the apparent synchronicity to their star formation histories suggests a truncation induced by a global event , such as reionization ( 13.3  gyr ago ; jarosik et al .”
+Neighbors: None
+
+Sentence 136: “these ufds were likely the victims of reionization , rather than the agents , given the small numbers of stars available to produce ionizing photons .”
+Neighbors: None
+
+Sentence 137: “support for go-12549 was provided by nasa through a grant from stsci , which is operated by aura , inc .”
+Neighbors: None
+
+Sentence 138: “, under nasa contract nas 5 - 26555 .”
+Neighbors: None
+
+Sentence 139: “enk acknowledges support by nasa through hubble fellowship grant 51256.01 from stsci .”
+Neighbors: None
+
+Sentence 140: “ar acknowledges support from asi via grant i/009/10/0 .”
+Neighbors: None
+
+Sentence 141: “r.r.m . acknowledges support from the gemini - conicyt fund , allocated to the project n@xmath45 .”
+Neighbors: None
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

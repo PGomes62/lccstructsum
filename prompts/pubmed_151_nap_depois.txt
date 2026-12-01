@@ -1,0 +1,191 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “endovascular occlusion with detachable platinum coils has become an established treatment for managing patients who have ruptured intracranial aneurysms ( 1 - 3 ) .”
+Neighbors: Sentence 2, 3, 6, 9, 10, 18, 19, 20, 29, 57, 59
+
+Sentence 2: “although numerous studies regarding endovascular or surgical treatment for ruptured intracranial aneurysms have been reported in the literature , there are only two randomized , prospective studies comparing endovascular coiling and surgical clipping to date ( 4 - 6 ) .”
+Neighbors: Sentence 1, 3, 4, 5, 6, 8, 9, 10, 18, 19, 20, 25, 29, 57, 59
+
+Sentence 3: “the results of the first , prospective randomized trial from finland compared endovascular and surgical treatment of ruptured intracranial aneurysms was published in 1999 and 2000 ( 4 , 5 ) .”
+Neighbors: Sentence 1, 2, 4, 8, 9, 10, 18, 19, 20, 29, 57, 59
+
+Sentence 4: “the study included 109 patients with acute ( < 72 hours ) aneurysmal subarachnoid hemorrhage who were suitable for both endovascular coiling and surgical clipping .”
+Neighbors: Sentence 2, 3, 5, 6, 9, 10, 18, 20, 29, 57, 59
+
+Sentence 5: “aneurysms were considered suitable for both coiling and clipping if : 1 ) the neck of the aneurysm was smaller than the fundus ; 2 ) it was not a fusiform aneurysm ; 3 ) the neck of the aneurysm and relationship to the parent vessel was distinguishable ; and 4 ) the diameter of the aneurysm was bigger than the smallest coil , or 2 mm , resulting in approximately half of the patients with aneurysmal subarachnoid hemorrhage suitable for randomization .”
+Neighbors: Sentence 2, 4, 6, 10, 18, 20, 25, 29, 59
+
+Sentence 6: “as an immediate postembolization angiographic result , posterior circulation aneurysms showed more complete occlusion with coiling than with surgery ( p = 0.045 ) , whereas anterior circulation ( anterior cerebral artery , anterior communicating aneurysm , and pericallosal artery ) aneurysms showed the better angiographic outcome with surgical clipping than with endovascular coiling ( p = 0.005 ) .”
+Neighbors: Sentence 1, 2, 4, 5, 8, 10, 18, 20, 29, 57, 59
+
+Sentence 7: “the procedure - related mortality rate was 2% in the endovascular group and 4% in the surgical group .”
+Neighbors: Sentence 14, 22
+
+Sentence 8: “at 12 months , the clinical outcome did not significantly differ between two groups , as 79% of endovascular versus 75% of surgical patients had good or moderate recovery on glasgow outcome scale ( p = 0.3 ) . as 12-month angiographic results , 76.9% of the endovascular group showed total obliteration of the aneurysm , whereas 86.0% of the surgical group showed total obliteration , which was not statistically significant .”
+Neighbors: Sentence 2, 3, 6, 9, 57
+
+Sentence 9: “the authors concluded that the clinical outcome at 3 and 12 months was comparable after endovascular and surgical treatment of ruptured intracranial aneurysms .”
+Neighbors: Sentence 1, 2, 3, 4, 8, 10, 18, 19, 20, 29, 57, 59
+
+Sentence 10: “isat was a randomized , multicenter trial compared surgical clipping with endovascular coiling in patients with ruptured intracranial aneurysms ( 6 - 8 ) . between 1994 and 2002 , 2143 patients were enrolled in the study from 43 neurosurgical centers , most in the united kingdom and europe .”
+Neighbors: Sentence 1, 2, 3, 4, 5, 6, 9, 18, 19, 20, 25, 29, 57, 59
+
+Sentence 11: “the primary objective of the isat was to determine whether there was a reduction in the proportion of patients who were dead or dependent ( defined as modified rankin scale , mrs 3 - 6 ) at 1 year by following a coiling strategy compared with a clipping strategy .”
+Neighbors: None
+
+Sentence 12: “recruitment of patients was stopped after an interim analysis showed a benefit of endovascular treatment on the primary outcome at 1 year .”
+Neighbors: Sentence 22
+
+Sentence 13: “the complete 1-year data from isat was published in the lancet in 2005 ( 7 ) .”
+Neighbors: Sentence 21
+
+Sentence 14: “two - hundred - fifty of 1,063 ( 23.5% ) patients allocated to endovascular coiling were dead or dependent at 1 year , compared with 326 of 1,055 ( 30.9% ) patients allocated to surgical clipping : an absolute risk reduction of 7.4% ( 95% ci 3.6% to 11.2% , p = 0.0019 ) .”
+Neighbors: Sentence 7, 15, 22, 23, 24, 27, 46, 48, 58
+
+Sentence 15: “the early survival advantage in the coiled group was maintained for up to 7 years and was statistically significant ( log rank p = 0.03).the risk of epilepsy was substantially lower with endovascular coiling than with clipping : relative risk 0.52 ( 95% ci 0.37 to 0.74 ) .”
+Neighbors: Sentence 14, 17, 22, 23, 24
+
+Sentence 16: “there was no significant difference in the frequency of rebleeding between the groups ( log rank p = 0.22 ) .”
+Neighbors: None
+
+Sentence 17: “the rebleeding risk after 1 year in the coiled group is approximately 0.2% per patient year with follow - up from 1 to 8 years with a mean of 4 years .”
+Neighbors: Sentence 15, 23
+
+Sentence 18: “isat concluded that endovascular coiling of ruptured intracranial aneurysms , when a patient is in good clinical grade and the aneurysm anatomy is suitable for endovascular treatment , is more likely than neurosurgical treatment to lead to independent survival at l year .”
+Neighbors: Sentence 1, 2, 3, 4, 5, 6, 9, 10, 19, 20, 29, 57, 59
+
+Sentence 19: “since the 1-year results of isat study were released , treatment of patients with a ruptured intracranial aneurysm has changed significantly over the past decade . in many centers”
+Neighbors: Sentence 1, 2, 3, 9, 10, 18, 20, 21, 29, 57, 59
+
+Sentence 20: “, coiling has become the mainstay of treatment of ruptured intracranial aneurysms when both coiling and clipping are considered suitable .”
+Neighbors: Sentence 1, 2, 3, 4, 5, 6, 9, 10, 18, 19, 25, 29, 57, 59
+
+Sentence 21: “the long - term follow - up results of isat were published in the lancet neurology in 2009 ( 8) . at 5 years”
+Neighbors: Sentence 13, 19
+
+Sentence 22: “six - hundred - twenty - six of 755 ( 83% ) patients treated by endovascular coiling were independent at 1 year , compared with 584 of 713 ( 82% ) patients treated by surgical clipping .”
+Neighbors: Sentence 7, 12, 14, 15, 27, 46, 48, 52, 58
+
+Sentence 23: “however , the risk of death was still significantly lower in the coiling group than in the clipping group ( relative risk 0.77 , 95% ci 0.61 - 0.98 ; p = 0.03 ) . at 5 years ,”
+Neighbors: Sentence 14, 15, 17, 24
+
+Sentence 24: “112 of 1,046 ( 11% ) patients in the coiling group have died , compared with 144 of 1,041 ( 14% ) patients in the clipping group ( log rank , p = 0.03 ) .”
+Neighbors: Sentence 14, 15, 23
+
+Sentence 25: “the annual risk of the treated aneurysm rebleeding is higher in the patients treated by the coiling than in those treated by the clipping : 10 rebleeding occurred in the coiling group and 3 in the clipping group .”
+Neighbors: Sentence 2, 5, 10, 20, 29, 59
+
+Sentence 26: “however , the risk remains low and is at a similar level to the risk of further subarachnoid hemorrhage ( sah ) from another source , either a pre - existing aneurysm or a newly formed aneurysm .”
+Neighbors: None
+
+Sentence 27: “the main finding of the study is that rates of independence become essentially equivalent at 5 years , whereas mortality rates still favor the patients treated by endovascular coiling .”
+Neighbors: Sentence 14, 22, 48, 58
+
+Sentence 28: “the major contribution to the achievement of equivalent long - term functional outcomes might be the continuing improvement in the neurological function of less severely disabled patients in the clipping group between year 2 and year 5 .”
+Neighbors: None
+
+Sentence 29: “, isat has demonstrated that endovascular coiling of ruptured intracranial aneurysms has benefits over surgical clipping in those patients suitable for either treatment , but this difference decreases over time ( 9 ) .”
+Neighbors: Sentence 1, 2, 3, 4, 5, 6, 9, 10, 18, 19, 20, 25, 57, 59
+
+Sentence 30: “with the significant advances in the imaging techniques and widespread use of noninvasive intracranial imaging studies such as ct or mr angiography , the incidental detection of unruptured intracranial aneurysm ( uia ) has increased greatly .”
+Neighbors: Sentence 33
+
+Sentence 31: “the management of patients with uias becomes an important public health issue , but still remains a controversial topic .”
+Neighbors: None
+
+Sentence 32: “there has been no published randomized , controlled trial with regard to compare natural history and coiling or clipping , or clipping and coiling for the management of patients with uias , but one such trial is currently ongoing .”
+Neighbors: Sentence 45, 55, 56
+
+Sentence 33: “international study of unruptured intracranial aneurysms ( isuia ) is the largest natural history study of uia ( 10,11 ) .”
+Neighbors: Sentence 30
+
+Sentence 34: “a prospective cohort study from isuia showed that the 5-year cumulative rupture risk of uias smaller than 7 mm in the anterior circulation with no history of sah to be 0% and that with a history of sah 1.5% ( 11 ) .”
+Neighbors: Sentence 36, 39, 40, 44, 45
+
+Sentence 35: “aneurysms at posterior circulations ( basilar tip and the posterior communicating artery ) , aneurysms larger than 10 mm , and aneurysms that are found in patients who had bled from a prior aneurysm were found to have higher risks ( about 0.5% per year ) .”
+Neighbors: Sentence 41
+
+Sentence 36: “table 2 shows the 5-year cumulative rupture rates of uia among patients in the unopearated prospective cohort of isuia .”
+Neighbors: Sentence 34, 39, 40, 45
+
+Sentence 37: “isuia data provided the first , international prospective data set , but there have been many criticisms of the isuia study , especially with regard to patient selection bias .”
+Neighbors: None
+
+Sentence 38: “detailed discussion about these criticisms is out of range for this review and is well described elsewhere .”
+Neighbors: None
+
+Sentence 39: “it is generally believed that the risk of rupture for a uia is approximately 1% per year for lesions 7 - 10 mm in diameter”
+Neighbors: Sentence 34, 36, 40, 43, 45
+
+Sentence 40: “observational study published in 2009 , ishibashi et al . reported that the annual rupture rate for 529 uias was 1.4% during mean follow - up period of 905.3 days ( 14 ) . in their study , a previous history of sah ( the hazard ratio 7.3 ; 95% ci , 2.5 to 21.2 ) , posterior circulation aneurysm ( the hazard ratio 2.9 ; 95% ci , 1.1 to 8) , and large size were significant independent predictors for aneurysm rupture .”
+Neighbors: Sentence 34, 36, 39, 41, 43, 44
+
+Sentence 41: “the hazard ratio in the large sized ( > 10 mm ) and giant ( > 25 mm ) aneurysm were 12.3 and 50 compared with that for small sized ( < 5 mm ) uias .”
+Neighbors: Sentence 35, 40, 43, 44
+
+Sentence 42: “more recently , a prospective multi - center , observational study to determine the optimal management for small uias has been published by japanese group ( 15 ) . in that study , 448 uias < 5 mm in size”
+Neighbors: None
+
+Sentence 43: “the annual rupture rate for small uias smaller than 5 mm is quite low : 0.54% overall , 0.34% for single aneurysms , and 0.95% for multiple aneurysms .”
+Neighbors: Sentence 39, 40, 41, 44
+
+Sentence 44: “patient < 50 years of age , aneurysm diameter of > 4 mm , hypertension , and aneurysm multiplicity were found to be significant predictive factors for rupture of small uias .”
+Neighbors: Sentence 34, 40, 41, 43
+
+Sentence 45: “other reported risk factors for rupture of uias in the literature include cigarette smoking and female sex .”
+Neighbors: Sentence 32, 34, 36, 39
+
+Sentence 46: “a recently published systematic review and meta - analysis found an overall risk of poor outcomes ( mrs 3 - 6 ) is in the range of 4 - 5% after endovascular coiling in patients with uia ( 16 ) .”
+Neighbors: Sentence 14, 22, 48, 55
+
+Sentence 47: “recurrence rate is high : 24.4% of the patients followed up for 0.4 - 3.2 years .”
+Neighbors: None
+
+Sentence 48: “the annual risk of bleeding per patient - year after endovascular coiling was 0.2% , but the lack of systematic follow - up , short observation periods , and missing data hampered the assessment of clinical efficacy of endovascular coiling ( 16 ) .”
+Neighbors: Sentence 14, 22, 27, 46, 52, 58
+
+Sentence 49: “a rct is ongoing to answer the question whether active treatment can improve the outcome of patients with uia as compared with observation .”
+Neighbors: Sentence 56, 60
+
+Sentence 50: “team trial ( trial on endovascular aneurysm management ) is an international , randomized , multicenter , controlled trial comparing endovascular treatment versus conservative management of uias ( 17 ) .”
+Neighbors: None
+
+Sentence 51: “primary endpoint is mortality and morbidity ( mrs 3 - 6 ) from intracranial hemorrhage or treatment .”
+Neighbors: Sentence 52
+
+Sentence 52: “secondary endpoints include incidence of hemorrhagic events , morbidity related to endovascular coiling , morphological results , overall clinical outcome and quality of life”
+Neighbors: Sentence 22, 48, 51
+
+Sentence 53: “. the study will be conducted in 60 international centers and will enroll 2,002 patients equally divided between the two groups .”
+Neighbors: None
+
+Sentence 54: “the duration of the study is 14 years , the first three years being for patient recruitment plus a minimum of 10 years of follow - up .”
+Neighbors: None
+
+Sentence 55: “preventive treatment with coiling or clipping in patients with uia can be justified when the benefits outweigh the risks of such treatments , with strong evidence supported by valid data .”
+Neighbors: Sentence 32, 46, 56
+
+Sentence 56: “currently , in the absence of randomized controlled studies , any proposed treatment algorithms for uias remain invalid ( 16 , 17 ) . in conclusions”
+Neighbors: Sentence 32, 49, 55, 60
+
+Sentence 57: “, short - term results of isat study showed that endovascular coiling of ruptured intracranial aneurysms , when a patient is in good clinical grade and the aneurysm anatomy is suitable for endovascular treatment , is more likely than neurosurgical treatment to lead to independent survival at l year .”
+Neighbors: Sentence 1, 2, 3, 4, 6, 8, 9, 10, 18, 19, 20, 29, 59
+
+Sentence 58: “long - term follow - up results of isat study showed that rates of independence become essentially equivalent at 5 years , whereas mortality rates still favor the patients treated by endovascular coiling .”
+Neighbors: Sentence 14, 22, 27, 48
+
+Sentence 59: “thus , isat study has demonstrated that endovascular coiling of ruptured intracranial aneurysms has benefits over surgical clipping in those patients suitable for either treatment , but this difference decreases over time . because rct comparing conservative management with surgical clipping and with endovascular coiling have not been performed to date for unruptured intracranial aneurysms ,”
+Neighbors: Sentence 1, 2, 3, 4, 5, 6, 9, 10, 18, 19, 20, 25, 29, 57
+
+Sentence 60: “a rct is ongoing to answer the question whether active treatment can improve the outcome of patients with uia as compared with observation .”
+Neighbors: Sentence 49, 56
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

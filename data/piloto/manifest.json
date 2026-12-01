@@ -1,0 +1,108 @@
+{
+  "seed": 42,
+  "per_dataset": 10,
+  "documents": 20,
+  "nodes": 2427,
+  "sources": {
+    "graphs": {
+      "filename": "graphs_.zip",
+      "sha256": "976b92a2c0aae9c97bb5b09e382b4fb92b54ef32f45f0c8a76f900cf28501565"
+    },
+    "index": {
+      "filename": "indice_embeddings.csv",
+      "sha256": "87ff041947ba12d89a1fcd853ce4199fee551166f7a1ad0a78e6ca28be5aab29"
+    },
+    "embeddings": {
+      "filename": "embeddings_minilm.npy",
+      "sha256": "a42e520d32cf60430d89a01bd3eefca86218cc029d1ee67a0c488e749e69a57e"
+    },
+    "thresholds": {
+      "filename": "resultados_400_politica_v1_auditados.csv",
+      "sha256": "179681c97436e771103e3a2c9dc88d4e8163c45af4e90dfc30c8e6c5969255a6"
+    }
+  },
+  "cohort": [
+    [
+      "arxiv",
+      6
+    ],
+    [
+      "arxiv",
+      26
+    ],
+    [
+      "arxiv",
+      28
+    ],
+    [
+      "arxiv",
+      35
+    ],
+    [
+      "arxiv",
+      57
+    ],
+    [
+      "arxiv",
+      62
+    ],
+    [
+      "arxiv",
+      70
+    ],
+    [
+      "arxiv",
+      163
+    ],
+    [
+      "arxiv",
+      188
+    ],
+    [
+      "arxiv",
+      189
+    ],
+    [
+      "pubmed",
+      7
+    ],
+    [
+      "pubmed",
+      8
+    ],
+    [
+      "pubmed",
+      22
+    ],
+    [
+      "pubmed",
+      23
+    ],
+    [
+      "pubmed",
+      55
+    ],
+    [
+      "pubmed",
+      108
+    ],
+    [
+      "pubmed",
+      139
+    ],
+    [
+      "pubmed",
+      151
+    ],
+    [
+      "pubmed",
+      173
+    ],
+    [
+      "pubmed",
+      189
+    ]
+  ],
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "reference_source": "GraphML graph attribute golden_summary; not used in prompt"
+}

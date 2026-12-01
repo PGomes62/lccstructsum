@@ -1,0 +1,293 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “one solution to the strong cp problem of quantum chromodynamics is the peccei - quinn symmetry ( peccei & quinn 1977a , 1977b ) .”
+Neighbors: None
+
+Sentence 2: “this symmetry is spontaneously broken at an energy scale that gives rise to the formation of a light pseudo - scalar particle named the `` axion '' @xcite .”
+Neighbors: Sentence 3, 4, 6, 15, 17, 50, 65
+
+Sentence 3: “this scale of energies is not defined by the theory but it has to be well above the electroweak scale to ensure that the coupling between axions and matter is weak enough to account for the lack of a positive detection up to now .”
+Neighbors: Sentence 2, 4, 6, 48, 50, 52, 56, 60, 61, 62, 66, 71, 74, 75, 77, 79
+
+Sentence 4: “the mass of axions and the energy scale are related by @xmath3  ev .”
+Neighbors: Sentence 2, 3, 5, 6, 9, 11, 37, 40, 48, 49, 50, 52, 54, 55, 56, 60, 62, 65, 66, 73, 74, 75, 77, 79
+
+Sentence 5: “astrophysical and cosmological arguments @xcite have been used to constrain this mass to the range @xmath4 . for this mass range”
+Neighbors: Sentence 4, 11, 37, 38, 41, 44, 65, 69, 75, 83
+
+Sentence 6: “, axions can escape from stars and act as a sink of energy .”
+Neighbors: Sentence 2, 3, 4, 9, 40, 42, 48, 49, 50, 52, 53, 56, 60, 62, 70, 71, 73, 74, 77, 79
+
+Sentence 7: “white dwarfs are the final evolutionary phase of low- and intermediate - mass stars ( @xmath5 ) .”
+Neighbors: Sentence 10, 11, 12, 13, 14, 21, 27, 29, 32, 34, 36, 37, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 69, 70, 72, 73, 77, 80
+
+Sentence 8: “since they are degenerate objects , they can not obtain energy from thermonuclear reactions and their evolution can be described just as a gravothermal process of cooling . therefore ,”
+Neighbors: Sentence 18, 27
+
+Sentence 9: “if axions exist , the properties of these stars would be noticeably perturbed .”
+Neighbors: Sentence 4, 6, 40, 42, 48, 49, 50, 52, 60, 62, 70, 71, 73, 77, 79
+
+Sentence 10: “furthermore , white dwarfs have a relatively simple structure : a degenerate core that contains the bulk of the mass and acts as an energy reservoir and a partially degenerate envelope that controls the energy outflow .”
+Neighbors: Sentence 7, 11, 12, 13, 14, 21, 27, 29, 32, 34, 36, 37, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 72, 73, 77, 80
+
+Sentence 11: “the vast majority of white dwarfs have masses in the range @xmath6  although these figures are still uncertain  and have a core made of a mixture of carbon and oxygen .”
+Neighbors: Sentence 4, 5, 7, 10, 12, 13, 14, 21, 27, 29, 32, 34, 36, 37, 38, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 69, 70, 72, 73, 77, 80
+
+Sentence 12: “all of them are surrounded by a thin helium layer , with a mass ranging from @xmath7 to @xmath8 which , in turn , is surrounded by an even thinner layer of hydrogen with a mass between @xmath9 and @xmath10 , although about 25% of white dwarfs do not have hydrogen atmospheres .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 20, 21, 27, 32, 36, 37, 41, 43, 44, 49, 52, 54, 57, 65, 73, 80
+
+Sentence 13: “white dwarfs displaying hydrogen in their spectra are called da and the remaining ones are known as non - das . because of the different opacities , da white dwarfs cool more slowly than the non - da ones .”
+Neighbors: Sentence 7, 10, 11, 12, 14, 21, 27, 29, 32, 34, 36, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 70, 72, 73, 80
+
+Sentence 14: “the standard theory of white dwarf cooling can be summarized as follows @xcite .”
+Neighbors: Sentence 7, 10, 11, 12, 13, 21, 27, 29, 32, 34, 36, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 70, 72, 73, 77, 80
+
+Sentence 15: “when the luminosity is large , @xmath11 , the evolution is dominated by neutrino emission . in this phase”
+Neighbors: Sentence 2, 17, 30, 40, 44, 48, 56, 57, 58, 60, 61, 62, 63, 69, 73, 82
+
+Sentence 16: “the main uncertainties come from our poor knowledge of the initial conditions .”
+Neighbors: None
+
+Sentence 17: “fortunately , it has been shown that all the initial thermal structures converge toward a unique one @xcite . for smaller luminosities , @xmath12 ,”
+Neighbors: Sentence 2, 15, 30, 41, 49, 83, 87
+
+Sentence 18: “the main source of energy is of gravothermal origin . in this phase ,”
+Neighbors: Sentence 8, 24
+
+Sentence 19: “the coulomb plasma coupling parameter is not large and the cooling can be accurately described .”
+Neighbors: None
+
+Sentence 20: “furthermore , the energy flux through the envelope is controlled by a thick nondegenerate or partially degenerate layer with an opacity dominated by hydrogen , when present , and helium , and it is weakly dependent on the metal content since metals sink towards the base of the envelope by gravitationally induced diffusion .”
+Neighbors: Sentence 12
+
+Sentence 21: “below these luminosities , white dwarfs evolve into a region of densities and temperatures where the plasma crystallizes .”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 27, 29, 32, 34, 36, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 70, 72, 73, 77, 80
+
+Sentence 22: “when this happens , two additional sources of energy appear .”
+Neighbors: None
+
+Sentence 23: “the first one is the release of latent heat during crystallization .”
+Neighbors: Sentence 24
+
+Sentence 24: “the second one is the release of gravitational energy induced by phase separation of the different chemical species ( garca - berro et al .”
+Neighbors: Sentence 18, 23
+
+Sentence 25: “1988a , 1988b ; isern et al .”
+Neighbors: Sentence 26, 85, 86
+
+Sentence 26: “1997 , 2000 ) .”
+Neighbors: Sentence 25
+
+Sentence 27: “when the bulk of the star is solid the white dwarf enters into the debye cooling phase and the only important source of energy comes from the compression of the outer layers .”
+Neighbors: Sentence 7, 8, 10, 11, 12, 13, 14, 21, 29, 32, 34, 36, 37, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 70, 72, 73, 77, 80
+
+Sentence 28: “these late phases of cooling are not yet well understood @xcite .”
+Neighbors: None
+
+Sentence 29: “one way to test the evolutionary properties of white dwarfs is using their luminosity function , which is defined as the number of white dwarfs per unit volume and magnitude .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 30, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 62, 63, 66, 72, 73, 77, 80
+
+Sentence 30: “the first luminosity function was derived four decades ago @xcite and since then it has been noticeably improved .”
+Neighbors: Sentence 15, 17, 29, 32, 36, 39, 40, 42, 44, 45, 47, 48, 55, 57, 59, 60, 61, 62, 63, 66, 67, 69, 72, 73, 77, 82, 83
+
+Sentence 31: “the most recent determinations use data from the sloan digital sky survey ( sdss ) .”
+Neighbors: None
+
+Sentence 32: “the first of these @xcite was built from a sample of 6000 da and non - da white dwarfs with accurate photometry and proper motions culled from the sdss data release 3 and the usno - b catalogue , whereas the second one @xcite was constructed from a sample of 3528 spectroscopically identified da white dwarfs from the sdss data release 4 ( see fig .”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 21, 27, 29, 30, 36, 37, 39, 40, 41, 42, 44, 45, 47, 48, 49, 52, 54, 57, 65, 69, 70, 72, 73, 77, 80, 82
+
+Sentence 33: “[ axion1 ] ) .”
+Neighbors: None
+
+Sentence 34: “the monotonic behavior of this function clearly proves that the evolution of white dwarfs is just a cooling process .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 29, 36, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 72, 73, 77, 80
+
+Sentence 35: “the sharp cutoff at low luminosities is a consequence of the finite age of the galactic disk .”
+Neighbors: Sentence 39, 40, 42, 44, 47, 61, 62, 73, 83
+
+Sentence 36: “the luminosity function of white dwarfs can be computed as :    @xmath13    where @xmath14 is the bolometric magnitude , @xmath15 is the mass of the parent star  for convenience all white dwarfs are labeled with the mass of its progenitor  @xmath16 is the age of the population under study , @xmath17 is the time that a white dwarf with a progenitor of mass @xmath15 takes to cool down to a bolometric magnitude @xmath14 , @xmath18 is the characteristic cooling time of the white dwarf , @xmath19 , and @xmath20 is the lifetime of the parent star . in equation ( [ eq : wdlf ] )”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 21, 27, 29, 30, 32, 34, 37, 38, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 59, 62, 63, 65, 66, 69, 70, 72, 73, 77, 80
+
+Sentence 37: “@xmath21 is the maximum mass of white dwarf progenitors and @xmath22 is the mass of the progenitor that satisfies the condition @xmath23 , i.e. , the minimum mass of a star able to produce a white dwarf of the required luminosity .”
+Neighbors: Sentence 4, 5, 7, 10, 11, 12, 27, 29, 32, 36, 38, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 58, 65, 69, 72, 73, 77
+
+Sentence 38: “the remaining quantities are the initial mass function , @xmath24 ( here we have used salpeter s law ) , and the star formation rate , @xmath25 , which is not known a priori and depends on the population under study .”
+Neighbors: Sentence 5, 11, 36, 37, 39, 40, 42, 46, 65, 69, 83
+
+Sentence 39: “since neither the star formation rate nor the total density of white dwarfs are known , theoretical luminosity functions are normalized to a given observational bin , usually the one with the smallest error bar .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 29, 30, 32, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 59, 61, 62, 63, 65, 66, 67, 72, 73, 77, 80, 83
+
+Sentence 40: “figure [ axion1 ] displays the observed luminosity functions and several luminosity functions obtained with the same da cooling sequences @xcite and different star formation rates and ages of the galaxy .”
+Neighbors: Sentence 4, 6, 9, 15, 29, 30, 32, 35, 36, 38, 39, 41, 42, 44, 45, 47, 48, 49, 52, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 65, 66, 69, 70, 72, 73, 77, 79, 83
+
+Sentence 41: “the cooling models assume a nonhomogeneous distribution of carbon and oxygen in the core @xcite , a pure helium layer of @xmath26 and on top of it a pure hydrogen layer of @xmath27 , where @xmath28 is the mass of the white dwarf . since a relationship connecting the mass of the white dwarf and the mass of its progenitor is also necessary we have adopted the one that best reproduces the mass distribution of white dwarfs @xcite .”
+Neighbors: Sentence 5, 7, 10, 11, 12, 13, 14, 17, 21, 27, 29, 32, 34, 36, 37, 39, 40, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 70, 72, 73, 77, 80
+
+Sentence 42: “an interesting feature of figure [ axion1 ] is that the bright part of the white dwarf luminosity function  that with bolometric magnitude @xmath29  is almost independent of the assumed star formation rate .”
+Neighbors: Sentence 6, 7, 9, 10, 11, 13, 14, 21, 27, 29, 30, 32, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 52, 54, 55, 56, 57, 60, 61, 62, 63, 65, 66, 69, 70, 72, 73, 77, 80, 83
+
+Sentence 43: “this can be explained with simple arguments . since the characteristic cooling time is not strongly dependent on the mass of the white dwarf , equation ( [ eq : wdlf ] )”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 21, 27, 29, 34, 36, 37, 39, 41, 42, 44, 45, 47, 48, 49, 52, 54, 57, 65, 70, 72, 73, 77, 80
+
+Sentence 44: “can be written as    @xmath30    restricting ourselves to bright white dwarfs  namely , those for which @xmath17 is small  the lower limit of the integral is satisfied by low - mass stars and , as a consequence of the strong dependence of the main - sequence lifetimes with mass , it takes a value that is almost independent of the luminosity under consideration .”
+Neighbors: Sentence 5, 7, 10, 11, 12, 13, 14, 15, 21, 27, 29, 30, 32, 34, 35, 36, 37, 39, 40, 41, 42, 43, 45, 47, 48, 49, 52, 54, 57, 61, 62, 63, 65, 69, 70, 72, 73, 77, 80, 83
+
+Sentence 45: “therefore , if @xmath25 is a well - behaved function and @xmath16 is large enough , the integral is not sensitive to the luminosity , its value is absorbed by the normalization procedure , and the shape of the luminosity function only depends on the averaged physical properties of white dwarfs .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 29, 30, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 47, 48, 49, 54, 57, 59, 61, 62, 63, 65, 66, 70, 72, 73, 77, 80
+
+Sentence 46: “it is important to mention here that the initial - final mass relationship enters as a weight into the calculation of this average .”
+Neighbors: Sentence 38, 65, 74
+
+Sentence 47: “neverheless , since only those functions able to provide a good fit to the mass distribution of white dwarfs are acceptable , its influence on the shape of the bright branch of the luminosity function is minor .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 29, 30, 32, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 45, 48, 49, 52, 54, 57, 59, 61, 62, 63, 65, 66, 67, 70, 72, 73, 77, 80
+
+Sentence 48: “here we use this property of the white dwarf luminosity function , together with the recently obtained high - precision observational luminosity function , to study the influence of the emission of axions , and to check which mass of the axion is compatible with observations .”
+Neighbors: Sentence 3, 4, 6, 7, 9, 10, 11, 13, 14, 15, 21, 27, 29, 30, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 49, 52, 54, 55, 56, 57, 60, 61, 62, 63, 65, 66, 69, 70, 72, 73, 75, 77, 79, 80, 83
+
+Sentence 49: “the idea of using the cooling times of white dwarfs to constrain the properties of axions is not new @xcite , but the crudeness of the theoretical models and of the observational data prevented a definite conclusion and just a loose upper bound was obtained , @xmath31 mev .”
+Neighbors: Sentence 4, 6, 7, 9, 10, 11, 12, 13, 14, 17, 21, 27, 29, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 52, 54, 56, 57, 60, 61, 62, 65, 69, 70, 71, 72, 73, 75, 77, 79, 80, 83
+
+Sentence 50: “axions can couple to photons , electrons and nucleons with a strength that depends on the specific implementation of the peccei - quinn mechanism .”
+Neighbors: Sentence 2, 3, 4, 6, 9, 52, 53, 60, 71, 79
+
+Sentence 51: “the two most common implementations are the kvsz @xcite and the dfsz models @xcite . in the first case”
+Neighbors: Sentence 53, 82
+
+Sentence 52: “axions couple to hadrons and photons , while in the second they also couple to charged leptons . for the temperatures and densities of the white dwarfs under consideration ,”
+Neighbors: Sentence 3, 4, 6, 7, 9, 10, 11, 12, 13, 14, 21, 27, 29, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 47, 48, 49, 50, 53, 54, 56, 57, 60, 62, 65, 70, 72, 73, 75, 77, 79, 80
+
+Sentence 53: “only dfsz axions are relevant and in this case they can be emitted by compton , pair annihilation and bremsstrahlung processes , but only the last mechanism turns out to be important .”
+Neighbors: Sentence 6, 50, 51, 52, 56
+
+Sentence 54: “figure [ axion2 ] shows the energy losses for an otherwise typical @xmath32 white dwarf as a function of the bolometric magnitude .”
+Neighbors: Sentence 4, 7, 10, 11, 12, 13, 14, 21, 27, 29, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 56, 57, 62, 65, 66, 70, 72, 73, 77, 80
+
+Sentence 55: “the dashed lines represent the axion luminosity for different values of @xmath33 .”
+Neighbors: Sentence 4, 30, 40, 42, 48, 56, 57, 58, 60, 61, 62, 63, 65, 66, 73
+
+Sentence 56: “the axion emission rate ( in erg  g@xmath34  s@xmath34 ) has been computed @xcite as @xmath35 , where @xmath36 is a function of the temperature and the density which takes into account the properties of the plasma , and @xmath37 is related to the axion - electron coupling constant @xmath38 . since the core is almost isothermal it turns out that @xmath39 in the region in which axions are the dominant sink of energy .”
+Neighbors: Sentence 3, 4, 6, 15, 40, 42, 48, 49, 52, 53, 54, 55, 58, 60, 61, 62, 65, 66, 70, 73, 75, 77, 79
+
+Sentence 57: “the thick solid line represents the photon luminosity @xcite . for the region of interest @xmath40 , with @xmath41 , although this value changes as the white dwarf cools down .”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 15, 21, 27, 29, 30, 32, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 55, 58, 61, 62, 63, 65, 69, 72, 73, 77, 80
+
+Sentence 58: “the thin solid line represents the neutrino luminosity , which scales as @xmath42 and is also dominated by the plasma and bremsstrahlung processes @xcite .”
+Neighbors: Sentence 15, 37, 40, 55, 56, 57, 60, 61, 62, 65, 82
+
+Sentence 59: “therefore , since the temperature dependence of the different energy - loss processes is not the same , the luminosity function allows to disentangle the different contributions .”
+Neighbors: Sentence 30, 36, 39, 40, 45, 47, 61, 62, 63, 66, 67, 73
+
+Sentence 60: “figure [ axion2 ] shows that in the region @xmath43 the axion luminosity can be comparable with the photon and neutrino ones , depending on the adopted axion mass .”
+Neighbors: Sentence 3, 4, 6, 9, 15, 30, 40, 42, 48, 49, 50, 52, 55, 56, 58, 61, 62, 63, 65, 66, 70, 73, 74, 75, 77, 79
+
+Sentence 61: “it also shows that the region around @xmath44 provides a solid anchor point to normalize the luminosity function because there the observational data have reasonably small error bars , models are reliable , neutrinos are not relevant and axions , if they exist , are not dominant .”
+Neighbors: Sentence 3, 15, 30, 35, 39, 40, 42, 44, 45, 47, 48, 49, 55, 56, 57, 58, 59, 60, 62, 63, 66, 67, 73, 77, 79, 82
+
+Sentence 62: “figure [ axion3 ] displays several luminosity functions obtained using different axion masses , adopting a constant star formation rate and an age of the galactic disk of 11 gyr . as already mentioned , it is important to realize that the bright branch of the luminosity function is not sensitive to these last assumptions .”
+Neighbors: Sentence 3, 4, 6, 9, 15, 29, 30, 35, 36, 39, 40, 42, 44, 45, 47, 48, 49, 52, 54, 55, 56, 57, 58, 59, 60, 61, 63, 65, 66, 67, 69, 70, 72, 73, 77, 79, 83
+
+Sentence 63: “all the luminosity functions have been normalized to the luminosity bin at @xmath45 or , equivalently , @xmath46 .”
+Neighbors: Sentence 15, 29, 30, 36, 39, 40, 42, 44, 45, 47, 48, 55, 57, 59, 60, 61, 62, 66, 67, 73
+
+Sentence 64: “the best - fit model  namely that which minimizes the @xmath47 test in the region @xmath48 ( that is , @xmath49 ) , which is the region where both the observational data and the theoretical models are reliable  is obtained for @xmath50 mev and solutions with @xmath51 mev are clearly excluded .”
+Neighbors: None
+
+Sentence 65: “figure [ axion4 ] displays the behavior of @xmath47 as a function of the mass of the axion in our fiducial case ( solid line ) and in the case in which we use the initial - final mass relationship of @xcite , which is marginally compatible with the white dwarf mass distribution @xcite . in both cases”
+Neighbors: Sentence 2, 4, 5, 7, 10, 11, 12, 21, 27, 32, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 52, 54, 55, 56, 57, 58, 60, 62, 66, 70, 72, 73, 74, 75, 77, 80
+
+Sentence 66: “the behavior of the luminosity function is similar and gives similar values for the mass of the axion once one takes into account the present uncertainties .”
+Neighbors: Sentence 3, 4, 29, 30, 36, 39, 40, 42, 45, 47, 48, 54, 55, 56, 59, 60, 61, 62, 63, 65, 67, 73, 74, 75, 77, 79
+
+Sentence 67: “it is also important to notice that the largest contribution to the lack of accuracy comes from the brightest bins of the luminosity function , which have large error bars .”
+Neighbors: Sentence 30, 39, 47, 59, 61, 62, 63, 66
+
+Sentence 68: “this result is completely compatible with the previously existing constraints @xcite .”
+Neighbors: None
+
+Sentence 69: “furthermore , these values are also compatible with the bounds imposed by the drift of the pulsational period of the zz ceti star g117@xmath52b15a @xcite .”
+Neighbors: Sentence 5, 7, 11, 15, 30, 32, 36, 37, 38, 40, 42, 44, 48, 49, 57, 62, 70, 80, 83
+
+Sentence 70: “it is worthwhile to mention here that axions with @xmath53 mev would change the expected period drift of variable db white dwarfs  which have values between @xmath54 and @xmath55 s  s@xmath34 @xcite  by a factor 2 , the exact value depending on the adopted temperature of the stellar core and that the detection of such a drift would provide a strong additional argument in favor of the existence of axions .”
+Neighbors: Sentence 6, 7, 9, 11, 13, 14, 21, 27, 32, 36, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 56, 60, 62, 65, 69, 71, 73, 75, 77, 79, 80
+
+Sentence 71: “the results presented here are not a definite proof of the existence of axions , since there are still some observational and theoretical uncertainties .”
+Neighbors: Sentence 3, 6, 9, 49, 50, 70, 79
+
+Sentence 72: “however , the calculations reported here show that the hot branch of the white dwarf luminosity function is a powerful tool to test the existence of weakly interacting massive particles because it is only sensitive to the averaged cooling rate of white dwarfs and not to the details of the star formation rate or the initial mass function , as shown in  2 .”
+Neighbors: Sentence 7, 10, 11, 13, 14, 21, 27, 29, 30, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 62, 65, 73, 77, 80
+
+Sentence 73: “moreover , our results are problably the first evidence that the shape of the white dwarf luminosity function could be affected by the emission of axions and that this change can be measured .”
+Neighbors: Sentence 4, 6, 7, 9, 10, 11, 12, 13, 14, 15, 21, 27, 29, 30, 32, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 55, 56, 57, 59, 60, 61, 62, 63, 65, 66, 70, 72, 77, 79, 80, 83
+
+Sentence 74: “if this is indeed the case the mass of the axion would be of about 5 mev .”
+Neighbors: Sentence 3, 4, 6, 46, 60, 65, 66, 75
+
+Sentence 75: “in addition , we have derived an upper bound to the mass of the axions of 10 mev , which is compatible with other recent determinations @xcite .”
+Neighbors: Sentence 3, 4, 5, 48, 49, 52, 56, 60, 65, 66, 70, 74, 77
+
+Sentence 76: “it is worth mentioning that this result is relevant for other research fields and , in particular , for cosmology .”
+Neighbors: None
+
+Sentence 77: “specifically , assuming @xmath56 , the contribution of axions to dark matter would be of the order of 0.2% @xcite . in view of this , we consider it of the largest importance to improve the observational determination of the white dwarf luminosity function , especially in the region of the hottest white dwarfs ( see fig .  [ axion3 ] ) .”
+Neighbors: Sentence 3, 4, 6, 7, 9, 10, 11, 14, 21, 27, 29, 30, 32, 34, 36, 37, 39, 40, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 56, 57, 60, 61, 62, 65, 66, 70, 72, 73, 75, 79, 80
+
+Sentence 78: “thus , the extension of the sdss is of the maximum interest not only for astronomers and cosmologists , but also for particle physicists .”
+Neighbors: None
+
+Sentence 79: “however , not only observational efforts are needed , since in order to obtain a reliable determination of the mass of the axion it is also important to decrease the uncertainties in the plasmon neutrino emission rates at the relevant temperature range .”
+Neighbors: Sentence 3, 4, 6, 9, 40, 48, 49, 50, 52, 56, 60, 61, 62, 66, 70, 71, 73, 77
+
+Sentence 80: “furthermore , it would be also convenient to intensify the study of the drift of the pulsational periods of variable white dwarfs in order to obtain additional independent evidence .”
+Neighbors: Sentence 7, 10, 11, 12, 13, 14, 21, 27, 29, 32, 34, 36, 39, 41, 42, 43, 44, 45, 47, 48, 49, 52, 54, 57, 65, 69, 70, 72, 73, 77
+
+Sentence 81: “part of this work was supported by the mec grants aya05 - 08013-c03 - 01 and 02 , and esp2007 - 61593 by the european union feder funds and by the agaur .”
+Neighbors: None
+
+Sentence 82: “we thank m. salaris for providing us with the neutrino emission files corresponding to the models of @xcite .”
+Neighbors: Sentence 15, 30, 32, 51, 58, 61
+
+Sentence 83: “bischoff - kim , a. , montgomery , m.  h. , & winget , d.  e.  2008 , , 675 , 1512 cataln , s. , isern , j. , garca - berro , e. , & ribas , i.   2008 , , 387 , 1693 crsico , a.  h. , benvenuto , o.  g. , althaus , l.  g. , isern , & garca - berro , e.  2001 , new astronomy , 6 , 197 crsico , a.  h. , & althaus , l.  g.  2004 , , 428 , 159 dantonna , f. , & mazzitelli , k.  1989 , , 347 , 934 degennaro , s. , von hippel , t. , winget , d.  e. , kepler , s.  o. , nitta , a. , koester , d. , & althaus , l.2008 , , 135 , 1 dine , m. , fischler , w. , & srednicki , m.  1981 , phys .”
+Neighbors: Sentence 5, 17, 30, 35, 38, 39, 40, 42, 44, 48, 49, 62, 69, 73, 87, 88, 91, 92
+
+Sentence 84: “b , 104 , 199 garca ”
+Neighbors: Sentence 85
+
+Sentence 85: “berro , e. , hernanz , m. , mochkovitch , r. , & isern , 1988a , , 193 , 141 garca ”
+Neighbors: Sentence 25, 84, 86
+
+Sentence 86: “berro , e. , hernanz , m. , isern , j. , & mochkovitch , r. , , 333 , 642 harris , h.  c. , et al .”
+Neighbors: Sentence 25, 85
+
+Sentence 87: “2006 , , 131 , 571 isern , j. , hernanz , m. , & garca - berro , e.  1992 , , 392 , l23 isern , j. , mochkovitch , r. , garca - berro , e. , & hernanz , m.  1997 , , 485 , 308 isern , j. , garca - berro , w. , hernanz , m. , & mochkovitch , r.   1998 , journal of physics condensed matter , 10 , 11263 isern , j. , garca - berro , e. , hernanz , m. , & chabrier , g.  2000 , , 528 , 397 itoh , n. , hayashi , h. , nishikawa , & kohyama , y.  1996 , , 102 , 411 kim , j.  e.  1979 , phys . rev .”
+Neighbors: Sentence 17, 83, 88, 91, 92
+
+Sentence 88: “, 43 , 103 nakagawa , m. , kohyama , y. , & itoh , n.  1987 , , 322 , 291 nakagawa , m. , adachi , t. , kohyama , y. , & itoh , n.  1988 , , 326 , 241 peccei , r.  d. , & quinn , h.  r.  1977a , phys .”
+Neighbors: Sentence 83, 87, 89, 90, 91, 92, 93
+
+Sentence 89: “d , 16 , 1791 peccei , r.  d. , & quinn , h.  r.  1977b , phys . rev .”
+Neighbors: Sentence 88, 90
+
+Sentence 90: “, 38 , 1440 raffelt , g.  g.   1986 , phys . let .”
+Neighbors: Sentence 88, 89, 92, 93
+
+Sentence 91: “b , 166 , 402 raffelt , g.  g.   2007 , journal of physics a : mathematical and theoretical , 40 , 6607 salaris , m. , domnguez , i. , garca - berro , e. , hernanz , m. , isern , j. , & mochkovitch , r.1997 , , 486 , 413 salaris , m. , garca - berro , e. , hernanz , m. , isern , j. , & saumon , d.  2000 , , 544 , 1036 shifman , m.  a. , vainshtein , a.  i. , & zakharov , v.  i.  1980 , nucl . phys .”
+Neighbors: Sentence 83, 87, 88, 92
+
+Sentence 92: “b , 166 , 493 weidemann , v.  1968 , ara&a , 6 , 351 weinberg , s.  1978 , phys .”
+Neighbors: Sentence 83, 87, 88, 90, 91, 93
+
+Sentence 93: “, 40 , 223 wilczek , f.  1978 , phys .”
+Neighbors: Sentence 88, 90, 92
+
+Sentence 94: “, 40 , 279 wood , m.  a. , 1992 , apj , 386 , 539 zhitnitskii , a.  p.   1980 , sov . j. nucl . , 31 , 260”
+Neighbors: None
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

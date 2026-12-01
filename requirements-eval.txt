@@ -1,0 +1,4 @@
+-r requirements.txt
+rouge-score>=0.1.2
+bert-score>=0.3.13
+summac>=0.0.4

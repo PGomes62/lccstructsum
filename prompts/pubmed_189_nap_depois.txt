@@ -1,0 +1,257 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “multiple sequence alignments ( msas ) are an essential first step for a number of computational approaches such as protein secondary structure / function prediction , phylogeny inference , and many other common tasks in sequence analysis.15 several software tools for generating multiple sequence alignments are available,6 but none of them is suitable for all types of data sets.7 consequently , in order to generate a true alignment , a need rises for inspection and adjusting alignments by hand , which is a very laborious job.5 furthermore , handling hundreds of thousands of alignments is another problem in the domain of bioinformatics .”
+Neighbors: Sentence 7, 10, 37, 45, 69, 70, 74
+
+Sentence 2: “many popular alignment editors such as jalview,5 strap,8 seaview,9 mega,10 cinema,11 and base - by - base12 are available .”
+Neighbors: Sentence 5, 36, 58
+
+Sentence 3: “all these tools either do not support tens of thousands of sequences ( where length of each sequence is more than 2,500 base pairs ) or they do not have user - friendly editing features .”
+Neighbors: Sentence 11, 59, 60
+
+Sentence 4: “jalview and strap do not work when the size of an alignment exceeds 30.01 mb .”
+Neighbors: None
+
+Sentence 5: “seaview and mega can load big alignments , but the editing features provided by them involve multiple steps .”
+Neighbors: Sentence 2
+
+Sentence 6: “many software tools provide graphical user interfaces to reconstruct msas , but they do not allow loading multiple sequence files at the same time .”
+Neighbors: Sentence 47, 68, 69, 77
+
+Sentence 7: “msa comparison tools such as suitemsa6 and sinicview13 permit to compare msas , but they support alignments comprising less than 1,000 sequences .”
+Neighbors: Sentence 1, 10, 11, 37, 45, 51, 60, 67, 69, 70, 74, 76, 77
+
+Sentence 8: “multiple formats of msas exist , but fasta is the most popular format . presently , there is no tool that can convert the format of an alignment of unlimited size into fasta format .”
+Neighbors: Sentence 50, 51, 53, 70, 71, 78
+
+Sentence 9: “many tools , such as matgat14 and sequence identity and similarity ( sias),15 are available , to calculate the identity matrix but they do not support more than 1,000 sequences .”
+Neighbors: Sentence 55, 72, 73, 79
+
+Sentence 10: “this article describes ivistmsa , which is a software package of seven graphical tools for multiple sequence alignments .”
+Neighbors: Sentence 1, 7, 12, 37, 45, 60, 67, 69, 70, 74, 81
+
+Sentence 11: “all tools allow the user to load tens of thousands of sequences to edit / analyze and compare them .”
+Neighbors: Sentence 3, 7, 59, 65
+
+Sentence 12: “ivistmsa implemented a divide - and - conquer ( dnc ) approach to calculate efficiently consensus / conserved sequences , identity matrix , sum - of - pairs score ( sps ) , colum score ( cs ) , and conserved regions of two alignments .”
+Neighbors: Sentence 10, 21, 25, 67
+
+Sentence 13: “sps of a column is calculated as the ratio of the sum of scores of all pairs of residues in every column of test alignment by sum of scores of all pairs of residues in the similar column of reference alignment . to calculate sps of the entire alignment , sum of sum of scores of each column of the test alignment”
+Neighbors: None
+
+Sentence 14: “cs is computed as the ratio of matched columns ( between test and reference alignments ) by the number of considered columns in the test alignment .”
+Neighbors: None
+
+Sentence 15: “the sequence file with 807 sequences named as bba0039.tfa available in  rv100  folder enclosed in a zipped file named as ”
+Neighbors: None
+
+Sentence 16: “this data set was replicated to generate an alignment with 1,614 sequences , which was replicated to generate 3,228 sequences , and so on .”
+Neighbors: None
+
+Sentence 17: “replication was done in order to save time and avoid from constructing big alignments from an msa method .”
+Neighbors: None
+
+Sentence 18: “all tools of ivistmsa ( fig . 1 ) are written in java programming language .”
+Neighbors: Sentence 20, 57, 82
+
+Sentence 19: “xml was used for saving the state of the work performed in msapad and msa comparator .”
+Neighbors: None
+
+Sentence 20: “a computing machine having core i7 3.34-ghz processor and 8-gb ram was used to write and analyze ivistmsa .”
+Neighbors: Sentence 18, 57
+
+Sentence 21: “most of the tools of ivistmsa use dnc approach for performing efficient computations on msas .”
+Neighbors: Sentence 12, 57
+
+Sentence 22: “the dnc approach has been implemented using a power feature of multithreading provided by java programming language .”
+Neighbors: Sentence 23
+
+Sentence 23: “dnc approach divides an alignment horizontally into subalignments , and java threads are generated for each fragment .”
+Neighbors: Sentence 22
+
+Sentence 24: “all java threads return results to the main thread , which computes the final value .”
+Neighbors: None
+
+Sentence 25: “msapad uses dnc approach to compute consensus , conserved sequence(s ) , and distance matrix to construct a phylogenetic tree .”
+Neighbors: Sentence 12, 39, 40, 56, 80
+
+Sentence 26: “step 1 calculates number of subalignments for a given msa . by default , each alignment is divided into two subalignments .”
+Neighbors: Sentence 27, 28, 29, 31, 54
+
+Sentence 27: “step 2 creates a list / array for holding size of each sub - msa .”
+Neighbors: Sentence 26, 29, 31
+
+Sentence 28: “step 3 calculates the size of the first subalignment and stores it into the first position of the list .”
+Neighbors: Sentence 26, 30
+
+Sentence 29: “step 5 subtracts one from the  submsas  variable because up to now , the size of the first sub - msa has been calculated .”
+Neighbors: Sentence 26, 27, 31
+
+Sentence 30: “variable is used to store the size of subalignments at correct positions in the list .”
+Neighbors: Sentence 28
+
+Sentence 31: “figure 2b shows the overall process of dividing msa into sub - msas , computations performed by each thread , and the final computation by the main thread .”
+Neighbors: Sentence 26, 27, 29
+
+Sentence 32: “the alignment - rendering model has played a very important role to display , edit , and analyze very big alignments efficiently .”
+Neighbors: Sentence 33
+
+Sentence 33: “the model sits between the alignment and its viewer and manages efficiently various types of manipulations on the alignments .”
+Neighbors: Sentence 32
+
+Sentence 34: “these manipulations include finding a residue , all types of editing features provided by ivistmsa , changing color schemes , and loading the alignment itself .”
+Neighbors: Sentence 61, 81
+
+Sentence 35: “abstracttablemodel  class provided as part of the swing library of the java programming language .”
+Neighbors: None
+
+Sentence 36: “results showed that , in contrast to all other alignment editors written in java programming language such as strap , jalview , and base - by - base , it can load more than 400% big alignments .”
+Neighbors: Sentence 2, 59, 60
+
+Sentence 37: “msapad allows the user to save the alignment , find a single residue or sequence name , add the sequence at the start or end of an alignment , add a sequence before or after a selected sequence , and move a sequence up or down ( fig .”
+Neighbors: Sentence 1, 7, 10, 45, 59, 60, 61, 62, 69, 70, 74
+
+Sentence 38: “4b ) . it can find consensus and conserved sequence / regions of an alignment of 120-mb size in just 27 seconds .”
+Neighbors: None
+
+Sentence 39: “it allows the user to calculate a phylogenetic tree using neighbor joining% identity and blosum 62 matrix .”
+Neighbors: Sentence 25, 40, 56, 80
+
+Sentence 40: “the tree is drawn using archaeopteryx , which is an open - source software tool for displaying and analyzing a phylogenetic tree .”
+Neighbors: Sentence 25, 39, 41, 56, 80
+
+Sentence 41: “archaeopteryx and jmol are embedded to view and analyze phylogenetic trees and protein 3d chemical structures , respectively ( fig .”
+Neighbors: Sentence 40, 56
+
+Sentence 42: “its version 1.0.2 is already published in life science journal.16 data structures used in mqatv1.0.2 were improved , and it is now more efficient than qscore program ( http://www.drive5.com/qscore/ ) and fastsp as well .”
+Neighbors: None
+
+Sentence 43: “the new version of mqat allows the user to visualize the conserved and nonconserved regions of the selected alignments from the main window of mqat .”
+Neighbors: Sentence 44, 76
+
+Sentence 44: “figure 5a displays the main window of mqat , which allows the user to select an alignment .”
+Neighbors: Sentence 43
+
+Sentence 45: “results showed that the msa comparator can display conserved and nonconserved regions of two alignments comprising more than 8,000 sequences with a sequence length of 2,696 base pairs in less than 12 seconds .”
+Neighbors: Sentence 1, 7, 10, 37, 51, 67, 74, 76
+
+Sentence 46: “msa reconstruction tool provides graphical interfaces for clustal omega , clustaw2 , mafft , muscle , and biojava implementation for msas .”
+Neighbors: Sentence 49, 69, 77
+
+Sentence 47: “its unique feature is that the user can load multiple sequence files at the same time . now”
+Neighbors: Sentence 6, 68
+
+Sentence 48: “the user does not need to sit before the system and wait for the completion of the process so that the next sequence file may be uploaded . using msa reconstruction tool of ivistmsa”
+Neighbors: None
+
+Sentence 49: “interfaces for clustal omega , clustalw2 , mafft , muscle , and biojava can be loaded by clicking the msa reconstruction drop - down list ( fig .”
+Neighbors: Sentence 46, 69, 77
+
+Sentence 50: “fatsa generator can convert clustalw , msf , phylip , pir , gde , mega , and nexus formats of alignments of unlimited size into fasta format .”
+Neighbors: Sentence 8, 51, 53, 71, 78
+
+Sentence 51: “we converted successfully an alignment of msf format comprising 102,102 sequences into fasta format in less than 1 second .”
+Neighbors: Sentence 7, 8, 45, 50, 53, 69, 70, 71, 74, 78
+
+Sentence 52: “the other important feature of this tool is that the user can load alignments of different formats .”
+Neighbors: Sentence 53, 60, 70
+
+Sentence 53: “fasta generator recognizes the format of an alignment automatically and converts it into fasta format .”
+Neighbors: Sentence 8, 50, 51, 52, 70, 71, 74, 78
+
+Sentence 54: “msa i d calculator allows the user to calculate the identity matrix of an alignment .”
+Neighbors: Sentence 26, 73, 79
+
+Sentence 55: “results showed that it can calculate the identity matrix of more than 11,000 sequences with a sequence length of 2,696 base pairs in less than 100 seconds .”
+Neighbors: Sentence 9, 72, 73, 79
+
+Sentence 56: “tree calculation tool calculates a phylogenetic tree using neighbor joining% identity and blosum 62 matrix and permits the user to draw the tree using archaeopteryx , which is an open - source software tool for drawing and analyzing a phylogenetic tree .”
+Neighbors: Sentence 25, 39, 40, 41, 80
+
+Sentence 57: “ivistmsa is a suite of seven interactive visual tools to generate , view , edit , and analyze msas . presently , a lot of msa editing and analyzing tools are available .”
+Neighbors: Sentence 18, 20, 21, 81
+
+Sentence 58: “the popular and widely used tools include jalview,5 seaview,9 mega,10 strap,8 pfaat,17 base - by - base,12 and cinema.11 jalview , strap , pfaat , and base - by - base are java programs , whereas seaview , mega , and cinema are written in c++ language .”
+Neighbors: Sentence 2
+
+Sentence 59: “results showed that msapad loaded more than 50,000 sequences with a sequence length of 2,696 base pairs , whereas other alignment editors written in java programming language could load less than 12,000 sequences only .”
+Neighbors: Sentence 3, 11, 36, 37, 60, 74
+
+Sentence 60: “alignment editors written in c++ language loaded more sequences than msapad , but their editing features are not user friendly .”
+Neighbors: Sentence 3, 7, 10, 36, 37, 52, 59, 61, 62, 70, 74
+
+Sentence 61: “msapad allows the user to edit a residue at its own position without opening a new interface , whereas all other tools allow editing of an alignment in a new interface .”
+Neighbors: Sentence 34, 37, 60, 62
+
+Sentence 62: “msapad provides the feature to insert a sequence at any location of an alignment , whereas most of the available editing tools allow the user to insert a sequence at the end of an alignment .”
+Neighbors: Sentence 37, 60, 61, 74
+
+Sentence 63: “similarly moving a column and sorting an alignment by column are also the unique features of msa - pad .”
+Neighbors: None
+
+Sentence 64: “some of the alignment editors such as homed18 and maligned19 are no longer maintained by their authors .”
+Neighbors: None
+
+Sentence 65: “several tools such as suite msa,6 sinicview,13 altavist,7 and balibase c program20 are available to compute sps and cs but they can not process more than 1,000 sequences .”
+Neighbors: Sentence 11
+
+Sentence 66: “results showed that the msa comparator was 5,200% efficient as compared to balibase c program .”
+Neighbors: Sentence 76
+
+Sentence 67: “it calculated conserved regions of two alignments comprising more than 8,000 sequences with a sequence length of 2,696 base pairs in less than 12 seconds , whereas suitemsa allowed the user to compute conserved regions of two alignments consisting of less than 1,000 sequences .”
+Neighbors: Sentence 7, 10, 12, 45
+
+Sentence 68: “many software tools such as strap , suitemsa , pfaat , and seaview provide graphical user interfaces for generating msas , but they do not allow the user to load several sequence files simultaneously .”
+Neighbors: Sentence 6, 47, 69
+
+Sentence 69: “msa reconstruction tool allows the user to load several sequence files at a time to align them one by one using clustal omega , clustalw2 , mafft , muscle , or biojava .”
+Neighbors: Sentence 1, 6, 7, 10, 37, 46, 49, 51, 68, 70, 77
+
+Sentence 70: “lot of tools and web servers such as alter21 and readseq22 are available for converting formats of msas , but they process alignments comprising a few thousand sequences .”
+Neighbors: Sentence 1, 7, 8, 10, 37, 51, 52, 53, 60, 69, 74, 77
+
+Sentence 71: “fasta generator allows the user to convert seven msa formats ( clustalw , msf , phylip , pir , gde , and nexus ) into fasta format .”
+Neighbors: Sentence 8, 50, 51, 53, 78
+
+Sentence 72: “it can generate an identity matrix of more than 500 sequences with sequence length of 2,696 base pairs , which was very time consuming . since , sias is a web application , it was also not a good tool for calculating identity matrix of more than 1,000 sequences with a sequence length of 2,696 base pairs .”
+Neighbors: Sentence 9, 55, 73, 79
+
+Sentence 73: “msa i d calculator is an efficient tool , which calculated the identity matrix of more than 11,000 sequences with a sequence length of 2,696 base pairs in less than 100 seconds .”
+Neighbors: Sentence 9, 54, 55, 72, 79
+
+Sentence 74: “comparison indicates that msapad , msa comparator , fasta generator , and msa i d calculator are more efficient than other similar tools available in the market for multiple sequence alignments .”
+Neighbors: Sentence 1, 7, 10, 37, 45, 51, 53, 59, 60, 62, 70
+
+Sentence 75: “msapad allows the user to edit and analyze 409% more data than jalview , strap , cinema , and base - by - base .”
+Neighbors: None
+
+Sentence 76: “msa comparator ( mqat version 2.0.1 ) allows the user to visualize consistent and inconsistent regions of reference and test alignments of more than 21-mb size in less than 12 seconds .”
+Neighbors: Sentence 7, 43, 45, 66
+
+Sentence 77: “msa reconstruction tool allows a user to upload several sequence files through the graphical user interfaces of clustal omega , clustalw2 , mafft , and muscle , and then align them one by one .”
+Neighbors: Sentence 6, 7, 46, 49, 69, 70
+
+Sentence 78: “fasta generator converts the other seven formats of alignments of unlimited size into fasta format in a few seconds .”
+Neighbors: Sentence 8, 50, 51, 53, 71
+
+Sentence 79: “msa i d calculator is a tool that allows a user to calculate the identity matrix of more than 11,000 sequences with a sequence length of 2,696 base pairs in less than 100 seconds .”
+Neighbors: Sentence 9, 54, 55, 72, 73
+
+Sentence 80: “tree and distance matrix calculation tools generate phylogenetic tree and distance matrix , respectively , using the neighbor joining% identity and blosum 62 matrix .”
+Neighbors: Sentence 25, 39, 40, 56
+
+Sentence 81: “ivistmsa allows scientists to view , edit , interpret , and analyze very big alignments .”
+Neighbors: Sentence 10, 34, 57
+
+Sentence 82: “project name : ivistmsa project home page : http://ivistmsa.com/ operating system(s ) : tested on windows but it should run on other platforms as well programming language : java 1.7 execution requirements : jdk1.7 or higher any restrictions to use by nonacademics : none”
+Neighbors: Sentence 18
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

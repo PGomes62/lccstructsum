@@ -1,0 +1,286 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Sentence List:
+Sentence 1: “the pre - neutron - emission mass distribution is one of the most important characteristics of the nuclear fission process . in nuclear energy applications ,”
+
+Sentence 2: “the composition of fission products must be known because they are accumulated during the operation of a nuclear reactor and influence physical and chemical properties of nuclear fuel .”
+
+Sentence 3: “it is necessary to accurately describe and predict fission yields at different energies for a successful nuclear fission model . due to the complex of fission process”
+
+Sentence 4: “, it is still difficult to microscopically describe the mass splitting for neutron - induced fission at low and intermediate energies @xcite , though it is believed that the formation of the fission fragment - mass distribution is closely connected with the potential energy surface in deformation space @xcite .”
+
+Sentence 5: “nowadays , there is an increasing interest in studying neutron - induced fission of actinides at intermediate energies .”
+
+Sentence 6: “it is motivated by nuclear data needs for new applications such as accelerator - driven system , thorium - based fuel cycle , and the next generation of exotic beam facilities .”
+
+Sentence 7: “however , the data on fission fragment mass yields are scarce at neutron energies above 10 mev , especially for reaction @xmath0th(n , f ) .”
+
+Sentence 8: “recently , the reaction @xmath0th(n , f ) at intermediate energies was measured by v.d .”
+
+Sentence 9: “simutkin group @xcite .”
+
+Sentence 10: “theoretical calculations for the pre - neutron - emission mass distributions is of great importance for understanding the fission process and for describing the measured yields of the fission products .”
+
+Sentence 11: “compared with low - energy fission , neutron - induced fission at intermediate energies is more complicated due to the pre - equilibrium particle emission and neutron evaporation .”
+
+Sentence 12: “there are several codes , such as mcfx @xcite , talys @xcite , ukfy4.1 @xcite , gef2012/2.4 @xcite and pyf @xcite , which can calculate the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) at low or intermediate energies .”
+
+Sentence 13: “generally , the agreement between the experimental data and the mode calculations mentioned above is good for @xmath1u but worse for @xmath0th at intermediate energies @xcite .”
+
+Sentence 14: “it can be obviously seen from the experimental data @xcite that the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) gradually change from double - humped to triple - humped shape with increasing the incident energies . in this work”
+
+Sentence 15: “, we attempt to describe quantitatively both the double - humped and triple - humped pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) up to 60 mev with an empirical fission potential .”
+
+Sentence 16: “the empirical fission potential and its parameters are introduced in section [ sect2 ] .”
+
+Sentence 17: “the calculated results for the pre - neutron mass distributions from the model are shown in section [ sect3 ] . in section [ sect4 ] , we give a brief summary .”
+
+Sentence 18: “assuming that a compound nucleus separates into a pair of daughter nuclei in the fission process , so the pre - neutron - emission mass distributions of intermediate energies neutron - induced @xmath0th fission can be approximately described by a simplified fission potential @xmath2 , @xmath3.\ ] ] where @xmath4 is the normalization constant , and the variable @xmath5 denotes the mass number of the primary fragment . considering the triple - humped mass distributions of intermediate energies neutron - induced @xmath0th fission , we describe the phenomenological fission potential @xmath6 by using five harmonic - oscillator functions ( see fig .”
+
+Sentence 19: “[ potential ] ) , i.e. , @xmath7 where @xmath8 and @xmath9 are the positions for the peaks of the light and heavy fragments of the pre - neutron - emission mass distributions , and @xmath10 is the position of the symmetrical fission .”
+
+Sentence 20: “@xmath11 and @xmath12 are the positions for the valleys of the light and heavy fragments of the pre - neutron - emission mass distributions , respectively . considering that the fission potential is a smooth function , the coefficients in eq .”
+
+Sentence 21: “( [ eq2 ] ) can be derived as @xmath13 the potential parameters @xmath14 and @xmath15 will be discussed later .”
+
+Sentence 22: “the total mass distributions of the binary fission fragments should be normalized to 200% .”
+
+Sentence 23: “the normalization constant @xmath4 can therefore be analytically expressed as @xmath16 with @xmath17+\textmd{erf}[a_1\sqrt{u_1}]\ } , \\”
+
+Sentence 24: “i_1&=\frac{\sqrt{\pi}e^{-r_1}}{2\sqrt{v_1}}\{-\textmd{erfi}[(a - b_1)\sqrt{v_1}]+\textmd{erfi}[(b - b_1)\sqrt{v_1}]\ } , \\”
+
+Sentence 25: “i_2&=\frac{\sqrt{\pi}e^{-r_0}}{2\sqrt{u_2}}\{\textmd{erf}[(a_0-b)\sqrt{u_2}]-\textmd{erf}[(a_0-c)\sqrt{u_2}]\ } , \\”
+
+Sentence 26: “i_3&=\frac{\sqrt{\pi}e^{-r_2}}{2\sqrt{v_2}}\{\textmd{erfi}[(b_2-c)\sqrt{v_2}]-\textmd{erfi}[(b_2-d)\sqrt{v_2}]\ } , \\”
+
+Sentence 27: “i_4&=\frac{\sqrt{\pi}}{2\sqrt{u_3}}\{1+\textmd{erf}[(a_2-d)\sqrt{u_3}]\ } , \\   \end{split}\ ] ] where erf(x ) and erfi(x ) denote the error function and imaginary error function , respectively .”
+
+Sentence 28: “we also assume that @xmath18 and @xmath19 , i.e. , for the pre - neutron - emission mass distributions , the heights of the peaks and valleys of the light fragments equal those of the heavy fragments .”
+
+Sentence 29: “so the parameter @xmath20 can be uniquely determined by the experimental data @xmath21 and the normalization constant @xmath22 .”
+
+Sentence 30: “in addition , the potential parameters @xmath23 and @xmath15 can be derived from the height of peaks and valleys , i.e. , @xmath24    a particular attention should be payed to that these position parameters are closely relative to the evaporation neutrons before scission at different incident energies . for reaction @xmath0th(n ,”
+
+Sentence 31: “f ) at low incident energies ( @xmath25 mev ) , the pre - neutron - emission mass distributions show a double - damped shape , and the fission potential eq .”
+
+Sentence 32: “( [ eq1 ] ) will be simplified as the three harmonic - oscillator functions @xcite .”
+
+Sentence 33: “the positions @xmath26 and @xmath27 are obtained from the nucleus - nucleus driving potential of the fissile nucleus @xmath28th @xcite . with increasing the incident neutron energy , the excitation energy of the compound nucleus”
+
+Sentence 34: “will become higher , and a few neutrons will be evaporated before scission . the number of the evaporation neutron @xmath29 is empirically expressed as    @xmath30    where , @xmath31 is the threshold energy for @xmath0th(n , f ) reaction .”
+
+Sentence 35: “it is assumed that a compound nucleus ( mass number is @xmath32 ) after evaporating neutrons separates into a pair of daughter fragments in the fission process , and the mass number of the fissile nucleus is @xmath33 at different incident energy regions . for neutron induced @xmath0th fission , the fissile nuclei are @xmath28th , @xmath0th , @xmath34th , @xmath35th , @xmath36th and @xmath37th corresponding the reaction channels ( n , f ) , ( n , nf ) , ( n , 2nf ) , ( n , 3nf ) , ( n , 4nf ) and ( n , 5nf ) , respectively . the position @xmath27 of the heavy fragment peaks , as well as @xmath26 of the light fragment peaks and @xmath38 of the symmetrical fission , should be modified as @xmath39 where @xmath40 denotes the lowest position of the driving potential derived from the ground state of the fissile nucleus @xcite .    additionally , the different incident energy intervals of eq .”
+
+Sentence 36: “( [ eq7 ] ) corresponding the evaporation neutron numbers are consistent with the fission cross sections for reaction n+@xmath0th as shown in fig .”
+
+Sentence 37: “the scattering dots denote the experimental data derived from refs .”
+
+Sentence 38: “@xcite , and the solid curve denotes the evaluated results of endf / b - vii.1 .”
+
+Sentence 39: “the dash lines denote the incident energy regions corresponding to the different multi - chance fission channels as labeled ( n , f ) , ( n , nf ) , ( n , 2nf ) , ( n , 3nf ) , ( n , 4nf ) and ( n , 5nf ) , respectively .    , ( b ) symmetric fission point @xmath41 , ( c ) light fragment valley @xmath42 and ( d ) the width between valleys @xmath43 in fission reaction @xmath0th(n , f ) as a function of incident neutron energy @xmath44 .”
+
+Sentence 40: “the experimental data are derived from refs .”
+
+Sentence 41: “@xcite , and the curves denote the results of eq .”
+
+Sentence 42: “( [ eq9 ] ) and eq .”
+
+Sentence 43: “( [ eq11 ] ) . , width=302 ]    , ( b ) symmetric fission point @xmath41 , ( c ) light fragment valley @xmath42 and ( d ) the width between valleys @xmath43 in fission reaction @xmath0th(n , f ) as a function of incident neutron energy @xmath44 .”
+
+Sentence 44: “the experimental data are derived from refs .”
+
+Sentence 45: “@xcite , and the curves denote the results of eq .”
+
+Sentence 46: “( [ eq9 ] ) and eq .”
+
+Sentence 47: “( [ eq11 ] ) .”
+
+Sentence 48: “, width=321 ]    for the triple - humped pre - neutron - emission mass distributions , the positions of the valleys @xmath11 and @xmath12 shown in eq .”
+
+Sentence 49: “( [ eq2 ] ) play an important role . based on the quasi - monoenergetic experimental data @xcite”
+
+Sentence 50: “, one can see that the width between the valleys @xmath45 increases with the incident energies , and its energy dependence can be reasonably well described with a parameterized formula @xmath46 so the positions of the valleys @xmath11 and @xmath12 should be modified as @xmath47    based on the experimental data @xcite of the reaction @xmath0th(n , f ) up to 60 mev , the energy dependence of heights of the peaks @xmath48 , @xmath41 and the valley @xmath42 is also exponentially expressed as @xmath49    one can see that the values of @xmath48 , @xmath41 and @xmath42 exponentially change with the incident energies in general , which could provide some useful information at unmeasured energies .”
+
+Sentence 51: “th(n , 2nf ) .”
+
+Sentence 52: “the scattered symbols denote the experimental data in incident energy interval 14 - 19 mev @xcite .”
+
+Sentence 53: “the red solid curve denotes the calculated results at @xmath44=16.5 mev .”
+
+Sentence 54: “, width=302 ]    th(n , 2nf ) .”
+
+Sentence 55: “the scattered symbols denote the experimental data in incident energy interval 14 - 19 mev @xcite .”
+
+Sentence 56: “the red solid curve denotes the calculated results at @xmath44=16.5 mev . , width=302 ]    , but for reaction @xmath0th(n , 4nf ) at @xmath44=45.3 mev . , width=302 ]    , but for reaction @xmath0th(n , 4nf ) at @xmath44=45.3 mev .”
+
+Sentence 57: “, width=302 ]    th(n , f).,width=302 ]    th(n , f).,width=415 ]    in this work , the evaporation neutrons at different incident energy intervals are empirically derived , and are additionally consistent with the fission cross sections in multi - chance fission channels as shown in fig .”
+
+Sentence 58: “[ cs ] . in terms of the driving potential ,”
+
+Sentence 59: “the position of the light fragment peak @xmath26 of the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) is fixed .”
+
+Sentence 60: “the energy dependence of the positions of the heavy fragment peaks @xmath27 and the symmetric fission point @xmath10 are uniquely determined after considering the evaporation neutron numbers , as expressed eq .”
+
+Sentence 61: “( [ eq8 ] ) . based on the experimental data , the energy dependence of the positions @xmath11 and @xmath12 of the fragment valleys , as well as the energy dependence of the heights of the peaks @xmath48 , @xmath41 and the valley @xmath42 ,”
+
+Sentence 62: “are also reasonably described by eqs .”
+
+Sentence 63: “( [ eq9])-([eq11 ] ) .”
+
+Sentence 64: “therefore , the parameters of the fission potential are uniquely determined by using eqs .”
+
+Sentence 65: “( [ eq2])-([eq6 ] ) .”
+
+Sentence 66: “the calculated pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) are shown in figs .”
+
+Sentence 67: “[ pa11]-[pa60 ] .”
+
+Sentence 68: “a particular attention should be payed to that there is a theoretically critical energy point while the height of the light fragment valley @xmath42 almost equals the value of the symmetric fission point @xmath41 with decreasing the incident energies .”
+
+Sentence 69: “so the phenomenological fission potential eq .”
+
+Sentence 70: “( [ eq2 ] ) consisting of five harmonic - oscillator functions would be transformed into the expression of three harmonic - oscillator functions as shown in ref .”
+
+Sentence 71: “@xcite . using the parameters mentioned above , the pre - neutron - emission mass distributions for reaction @xmath0th(n ,”
+
+Sentence 72: “f ) as a function of the fragment mass number @xmath50 at incident neutron energy @xmath44=10 mev are shown in fig .”
+
+Sentence 73: “[ pa11 ] ( red solid curve ) . in this figure ,”
+
+Sentence 74: “the scattered symbols denote the experimental data in incident energy interval 9 - 11 mev , which are taken from ref .”
+
+Sentence 75: “for comparison , we also give the calculated results using the potential parameters of ref .”
+
+Sentence 76: “@xcite at @xmath44=10 mev ( blue dash curve ) . from fig .”
+
+Sentence 77: “[ pa11 ] , one can see that the results of the mass distributions are slightly improved with the new parameters comparing with those in ref .”
+
+Sentence 78: “@xcite . in ref .”
+
+Sentence 79: “@xcite , the energy dependence of peaks and valleys is simply assumed as a linear function of energy for fission at low incident energies ( @xmath51 ) mev .”
+
+Sentence 80: “in addition , the calculated pre - neutron - emission mass distributions at different incident energies and the experimental data are also shown in figs .”
+
+Sentence 81: “[ pa16.5 ] - [ pa59.9 ] .”
+
+Sentence 82: “furthermore , the pre - neutron - emission mass distributions at different incident energies from 10 mev to 60 mev for reaction @xmath0th(n , f ) are also predicted ( see fig .”
+
+Sentence 83: “[ pa60 ] ) .”
+
+Sentence 84: “this figure clearly shows that the incident energy interval from double - dumped to triple - dumped shape locals 20 mev - 30 mev , and the symmetric fission component increases with incident neutron energy .    in fig .”
+
+Sentence 85: “[ pa59.9 ] , we also compare the experimental data at @xmath44=59.9 mev with the model calculations from different methods .”
+
+Sentence 86: “the red solid , magenta dash dot , blue dot , cyan dash dot dot , dark yellow short dash , olive short dot curves denote the results of this work , talys1.4 code @xcite , the liquid drop model @xcite , modified talys1.0 code @xcite , yukawa @xcite and ukfy4.1 library @xcite , respectively .”
+
+Sentence 87: “the detailed descriptions of these model calculations are given in ref .”
+
+Sentence 88: “@xcite . compared with these model calculations”
+
+Sentence 89: “, one can see that the results of this work reproduce the experimental data better .”
+
+Sentence 90: “in addition , from fig .”
+
+Sentence 91: “[ pa11]- fig .”
+
+Sentence 92: “[ pa60 ] , one can see the double - dumped and triple - dumped shapes of the pre - neutron - emission mass distributions .”
+
+Sentence 93: “the triple - dumped pre - neutron - emission mass distributions gradually change to the double - dumped shape with decreasing the incident energies . for reaction @xmath0th(n ,”
+
+Sentence 94: “f ) , this critical incident energy is @xmath52 mev through comparing the heights of the valley @xmath53 and the symmetric fission point @xmath41 as expressed eq .”
+
+Sentence 95: “( [ eq11 ] ) . in addition”
+
+Sentence 96: “, we find that at energy @xmath54 mev the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) change to a single - dumped shape , i.e. , the symmetric fission component dominates in the fission process .”
+
+Sentence 97: “in this work , an empirical fission potential model is proposed to quantitatively describing the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) up to 60 mev .”
+
+Sentence 98: “the energy dependences of evaporation neutrons before scission , peaks and valleys of the pre - neutron - emission mass distributions are described by the exponential expressions based on the newly measured data .”
+
+Sentence 99: “both the double - humped and triple - humped shape of the measured pre - neutron - emission mass distributions are reasonably well reproduced from low to intermediate incident energies .”
+
+Sentence 100: “the pre - neutron - emission mass distributions at unmeasured energies are also predicted with this approach up to 60 mev .”
+
+Sentence 101: “we compare the calculated results using the previous method and the parameters @xcite , and the results of this work are slightly improved at low incident energies .”
+
+Sentence 102: “we also compared the experimental data at intermediate energy with the model calculations from different methods , and one can see that the results of this work reproduce the experimental data better . based on this empirical fission potential model and parameters”
+
+Sentence 103: “, we also predict that the critical incident energies are @xmath52 mev from double - dumped to triple - dumped shape , and @xmath55 mev from triple - dumped to single - humped shape of the pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) .”
+
+Sentence 104: “this investigation is helpful for further describing the yields of the fission products .”
+
+Sentence 105: “in addition , a more microscopic description of the potential parameters should be further investigated .”
+
+Sentence 106: “the study of these aspects is underway . +”
+
+Sentence 107: “* acknowledgements *    we thank dr .”
+
+Sentence 108: “li ou , dr . min liu and dr .”
+
+Sentence 109: “yun guo for some valuable suggestions .”
+
+Sentence 110: “this work was supported by guangxi university science and technology research projects ( grant no .”
+
+Sentence 111: “2013zd007 ) , guangxi natural science foundation ( grant no .”
+
+Sentence 112: “2012gxnsfaa053008 ) , national natural science foundation of china ( grants no . 11265004 ) and the th - based molten salt reactor power system of the strategic pioneer science and technology projects from the chinese academy of sciences .”
+
+Sentence 113: “ryzhov , s.g .”
+
+Sentence 114: “yavshits , g.a .”
+
+Sentence 115: “tutin , n.v .”
+
+Sentence 116: “kovalev , a.v .”
+
+Sentence 117: “saulski , n.a .”
+
+Sentence 118: “kudryashev , m.s .”
+
+Sentence 119: “onegin , l.a .”
+
+Sentence 120: “vaishnene , yu.a .”
+
+Sentence 121: “gavrikov , o.t .”
+
+Sentence 122: “grudzevich , j.p .”
+
+Sentence 123: “meulders , r. prieels , phys .”
+
+Sentence 124: “c 83 ( 2011 ) 054603 .”
+
+Sentence 125: “simutkin , s. pomp , j. blomgren , m. @xmath57sterlund , r. bevilacqua , i.v .”
+
+Sentence 126: “ryzhov , g.a .”
+
+Sentence 127: “tutin , s.g .”
+
+Sentence 128: “yavshits , l.a .”
+
+Sentence 129: “vaishnene , m.s .”
+
+Sentence 130: “onegin , j.p .”
+
+Sentence 131: “meulders , r. prieels , experimental neutron - induced fission fragment mass yields of @xmath0th and @xmath1u at energies from 10 to 33 mev .”
+
+Sentence 132: “arxiv preprint arxiv:1304.2316 , ( 2013 ) .”
+
+Sentence 133: “lisowski , j.l .”
+
+Sentence 134: “ullman , s.j .”
+
+Sentence 135: “balestrini , a.d .”
+
+Sentence 136: “carlson , o.a .”
+
+Sentence 137: “wasson , n.w .”
+
+Sentence 138: “hill , neutron induced fission cross section ratios for @xmath0th , @xmath58 , @xmath1u , @xmath59th and @xmath60pu from 1 to 400 mev , report 1988 , 88mito , 97 .”
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

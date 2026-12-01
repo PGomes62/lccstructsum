@@ -1,0 +1,532 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Sentence List:
+Sentence 1: “despite the recent experimental progress in the field of polarized deep - inelastic scattering ( dis ) , the presently available data sets of inclusive and semi - inclusive dis are still not sufficient to accurately fix the spin - dependent parton distributions @xmath1 of the nucleons , in particular they hardly constrain the gluon density @xmath2 [ 1 - 3 ] .”
+
+Sentence 2: “even less satisfactory is the situation for the @xmath3 , the parton distributions of longitudinally ( more precisely , circularly ) polarized photons , where nothing at all is known experimentally .    in past years”
+
+Sentence 3: “, hera has already been very successful in pinning down the proton s unpolarized gluon distribution @xmath4 from observations of scaling violations in increasingly accurate @xmath5 measurements and from several exclusive processes such as jet , large-@xmath6 hadron , and heavy flavour production .”
+
+Sentence 4: “moreover , since the bulk of the hera events originates from the photoproduction region ( @xmath7 ) , ` resolved ' processes have been measured , in which the ( quasi - real ) photon interacts not only in a ` direct ' ( ` point - like ' ) way but resolves into its hadronic structure .”
+
+Sentence 5: “these hera measurements [ 4 - 13 ] have been precise enough to improve not only our knowledge about the parton content of the unpolarized proton , but even about that of the photon , @xmath8 .    given the success of such unpolarized photoproduction experiments at hera , it seems to be quite natural to closely examine the same processes also for the situation with longitudinally polarized beams , in order to determine their sensitivity to @xmath2 _ and _ @xmath9 . in preceding studies”
+
+Sentence 6: “@xcite we have already analyzed jet and heavy flavour production , with the latter turning out to be less useful at collider energies .”
+
+Sentence 7: “here we reanalyze in detail the whole range of conceivable photoproduction processes , covering this time also single - inclusive charged hadron , prompt photon , and drell - yan dimuon production .”
+
+Sentence 8: “our previous results for single - inclusive jet production are extended towards the largest values of the laboratory rapidity @xmath10 which should be experimentally accessible .”
+
+Sentence 9: “at large @xmath10 one finds an improved sensitivity to @xmath11 . in the case of dijet production”
+
+Sentence 10: “we study an additional , less exclusive , kinematic selection ( as compared to our previous analysis ) .”
+
+Sentence 11: “this selection allows jets to be measured at higher transverse energies without loss of statistics , and is also more suited to eventual next - to - leading order ( nlo ) qcd calculations .”
+
+Sentence 12: “it should be stressed that hera could play a unique role in the determination of the parton content of polarized photons even if it should succeed in establishing only the very existence of a resolved contribution to polarized photon - proton reactions .”
+
+Sentence 13: “other determinations of the @xmath11 , for instance , via a measurement of the photon s spin - dependent structure function @xmath12 in polarized @xmath13 collisions , are not planned in the near future and in case of future lepton - nucleon fixed - target photoproduction experiments such as compass @xcite , the resolved component is too small to be extracted experimentally @xcite .”
+
+Sentence 14: “our previous results , as well as most of those presented here , are based only on leading order ( lo ) qcd parton level calculations . of course”
+
+Sentence 15: “, in real jet production processes , initial and final state qcd radiation , as well as non - perturbative effects such as hadronization are also present .”
+
+Sentence 16: “these lead to multiparticle final states , and necessitate the use of a jet algorithm to recombine the final - state particles into jets .”
+
+Sentence 17: “the details of the final - state and the jet algorithm used can in practice lead to significant differences with respect to the parton level results . in general at hera for jets of the energies considered here ,”
+
+Sentence 18: “these effects are larger than the smearing introduced by detector resolutions ( see , for example @xcite ) . in order to investigate the impact of such effects on the measurement of asymmetries at a polarized hera”
+
+Sentence 19: “, we use a monte carlo simulation , sphinx @xcite , which includes the polarized matrix elements for jet photoproduction . here”
+
+Sentence 20: “we limit ourselves to the case of dijet production which is the only process that provides a clean separation of the ` resolved ' part of the cross section , as will be discussed later .”
+
+Sentence 21: “nevertheless , we expect similar hadronization effects also for single - inclusive jet or hadron production .”
+
+Sentence 22: “our contribution is organized as follows : in the next section we collect the necessary ingredients for our calculations .”
+
+Sentence 23: “section 3 is devoted to a discussion of the various conceivable photoproduction processes , namely inclusive jet , inclusive hadron , heavy flavour , prompt photon , and dimuon production .”
+
+Sentence 24: “section 4 contains a more detailed investigation of dijet production including our monte carlo studies .”
+
+Sentence 25: “finally , section 5 presents the conclusions .”
+
+Sentence 26: “even though all recent analyses of polarized dis [ 1 - 3,17 ] have been carried out at next - to - leading order ( nlo ) accuracy , we have to stick to lo calculations throughout this work since the nlo corrections to polarized photoproduction processes are not yet known ( except for prompt photon production @xcite and the ` direct ' part of single - inclusive hadron production @xcite ) .”
+
+Sentence 27: “this implies use of lo parton distributions , which have been provided in the studies of @xcite where various sets , mainly differing in the @xmath14-shape of the polarized gluon distribution , were presented .    to study the physics potential of hera for pinning down @xmath2 in photoproduction processes we will choose four very different lo sets which represent to a good extent the presently large uncertainty in @xmath2 .”
+
+Sentence 28: “one should keep in mind that all these sets provide very good descriptions of the present polarized dis data .”
+
+Sentence 29: “for definiteness we will take the lo ` standard ' set of the radiative parton model analysis @xcite , which corresponds to the best - fit result of that paper , along with two other ` extreme ' sets of @xcite which are based on either assuming @xmath15 or @xmath16 at the low input scale @xmath17 of @xcite , where @xmath18 is the unpolarized lo grv @xcite input gluon distribution . in the following these two sets”
+
+Sentence 30: “will be referred to as ` @xmath19 input ' and ` @xmath20 input ' scenarios , respectively .”
+
+Sentence 31: “the gluon of set c of @xcite , henceforth denoted as ` gs c ' , is qualitatively different as it has a substantial negative polarization at large @xmath14 .”
+
+Sentence 32: “we will therefore also use this set in our calculations . for illustration”
+
+Sentence 33: “, we show in fig .  1 the gluon distributions of the four different sets of parton distributions we will use , taking a typical scale @xmath21 .”
+
+Sentence 34: “we have also plotted the unpolarized grv lo gluon distribution in fig .  1”
+
+Sentence 35: “, in order to demonstrate that the spin asymmetry for any process sensitive to the gluon is likely to be very small _ if _ it gets sizeable contributions from the region of small @xmath22 .”
+
+Sentence 36: “this observation has implications for the kinematical cuts we will choose in our phenomenological studies to be presented in the next sections .    in the case of photoproduction”
+
+Sentence 37: “the electron just serves as a source of quasi - real photons which are radiated according to the weizscker - williams spectrum @xcite .”
+
+Sentence 38: “the photons can then interact either directly or via their partonic structure ( ` resolved ' contribution ) . for a longitudinally polarized electron beam”
+
+Sentence 39: “, the resulting photon will be also longitudinally ( circularly ) polarized and , in the resolved case , the _ polarized”
+
+Sentence 40: “_ parton distributions @xmath3 of the photon enter the calculations .”
+
+Sentence 41: “the @xmath23 are completely unmeasured so far , so that models for them have to be invoked . to obtain a realistic estimate for the theoretical uncertainties in the polarized photonic parton densities”
+
+Sentence 42: “two very different scenarios were considered in @xcite assuming ` maximal ' ( @xmath24 ) or ` minimal ' ( @xmath25 ) saturation of the fundamental positivity constraints ( similar to the case of nucleons ) latexmath:[\[\label{eq : pos }    scale @xmath17 for the qcd evolution . here”
+
+Sentence 43: “@xmath17 and the unpolarized photon structure functions @xmath27 were adopted from the phenomenologically successful radiative parton model predictions in @xcite .”
+
+Sentence 44: “the results of these two extreme approaches are presented in fig .”
+
+Sentence 45: “2 in terms of the photonic parton asymmetries @xmath28 , evolved to @xmath29 in lo .”
+
+Sentence 46: “an ideal aim of measurements in a polarized collider mode of hera would of course be to determine the @xmath11 and to see which ansatz is more realistic .”
+
+Sentence 47: “the sets presented in fig”
+
+Sentence 48: “.  2 , which we will use in what follows , should in any case be sufficient to study the sensitivity of the various cross sections to the @xmath11 , but also to see how far they influence a determination of @xmath2 .”
+
+Sentence 49: “let us now turn to some technical preliminaries required for our analyses .”
+
+Sentence 50: “first of all , it is useful to define the effective polarized parton densities at a scale @xmath30 in the longitudinally polarized electron by for the direct ( ` unresolved ' ) case . ]”
+
+Sentence 51: “@xmath31 ( @xmath32 ) , where @xmath33 is the polarized weizscker - williams spectrum for which we will use @xmath34 \ln \frac{q^2_{max } ( 1-y)}{m_e^2 y^2 } \ ; , \ ] ] with the electron mass @xmath35 .”
+
+Sentence 52: “for the time being , it seems most sensible to follow as closely as possible the analyses successfully performed in the unpolarized case , which implies to introduce the same kinematical cuts . as in @xcite we will use an upper cut”
+
+Sentence 53: “is used along with slightly different @xmath36-cuts as compared to the corresponding zeus measurements @xcite , which leads to smaller rates . ]”
+
+Sentence 54: “@xmath37 , and the @xmath36-cuts @xmath38 ( for single - jet @xcite and heavy flavour @xcite production ) and @xmath39 ( for dijet @xcite , inclusive hadron @xcite , prompt photon @xcite and drell - yan dimuon production ) will be imposed .”
+
+Sentence 55: “furthermore , it should be noted that in what follows a polarized cross section will always be defined as @xmath40 the signs denoting the helicities of the scattering particles .”
+
+Sentence 56: “the corresponding unpolarized cross section @xmath41 is obtained by taking the sum instead , and the experimentally relevant cross section asymmetry is @xmath42 . whenever calculating an asymmetry @xmath43”
+
+Sentence 57: “, we will use the lo grv parton distributions for the proton @xcite and the photon @xcite to calculate the unpolarized cross section . for consistency”
+
+Sentence 58: “, we will employ the lo expression for the strong coupling @xmath44 with @xcite @xmath45 mev for four active flavours .”
+
+Sentence 59: “rapidity distributions will always be presented in terms of the laboratory frame rapidity @xmath10 which is related to the centre - of - mass @xmath46 via @xmath47 as conventional for hera , @xmath10 is defined to be positive in the proton forward direction .”
+
+Sentence 60: “studying distributions in @xmath10 is a particularly suitable way of separating the direct from the resolved contributions in single - inclusive measurements of jets or hadrons : for negative @xmath10 , the main contributions are expected to come from the region @xmath48 and thus mostly from the direct piece at @xmath49 .”
+
+Sentence 61: “the situation is reversed at positive @xmath10 .    in the asymmetry plots we will always show the expected statistical errors @xmath50 for a measurement at hera , estimated from @xmath51 where @xmath52 , @xmath53 are the beam polarizations”
+
+Sentence 62: “, @xmath54 is the integrated luminosity and @xmath55 the detection efficiency for the desired final state . for all our calculations we assume @xmath56 and a conservative value of @xmath57/pb .”
+
+Sentence 63: “for this process we can be rather brief , as all details of the calculation were already described in our previous report @xcite . here”
+
+Sentence 64: “we only present updated plots of the cross sections and their asymmetries , extending to larger , but still experimentally accessible , values of @xmath10 .”
+
+Sentence 65: “3 shows our results for the single - inclusive jet cross section and its asymmetry vs.  @xmath10 and integrated over @xmath58 gev for the four sets of the polarized proton s parton distributions . for figs .”
+
+Sentence 66: “3a , b we have used the ` maximally ' saturated set of polarized photonic parton densities , whereas figs .”
+
+Sentence 67: “3c , d correspond to the ` minimally ' saturated one .”
+
+Sentence 68: “comparison of figs .”
+
+Sentence 69: “3a , c or 3b , d shows that as expected the direct contribution clearly dominates for @xmath59 , where also differences between the polarized gluon distributions of the proton show up clearly .”
+
+Sentence 70: “furthermore , the cross sections are generally large in this region with asymmetries of a few per cent . at positive @xmath10 , in particular in the region @xmath60 now included in the plot , we find that the cross section is dominated by the resolved contribution .”
+
+Sentence 71: “here it is sensitive to the parton content of both the polarized proton _ and _ the photon , which means that one can only learn something about the polarized photon structure functions if the polarized parton distributions of the proton are already known to some accuracy , e.g. , from an analysis of the region of negative rapidities .”
+
+Sentence 72: “we note that the dominant contributions to the resolved part at large @xmath10 are driven by the polarized photonic _”
+
+Sentence 73: “gluon _ distribution @xmath61 .”
+
+Sentence 74: “we have included in the asymmetry plots in figs .”
+
+Sentence 75: “3b , d the expected statistical errors @xmath50 at hera estimated from eq .”
+
+Sentence 76: “( [ eq : errors ] ) for @xmath62 . from the results”
+
+Sentence 77: “it appears that a measurement of the proton s @xmath2 should be possible from single - jet events at negative rapidities where the contamination from the resolved contribution is minimal .      from our results for one - jet production in fig .”
+
+Sentence 78: “3 it seems worthwhile to consider also single - inclusive production of charged hadrons . at first glance”
+
+Sentence 79: “, this process appears less interesting than jet production , as the cross section for producing a definite hadron at a given @xmath6 will always be smaller than the one for a jet . on the other hand , in case of inclusive hadrons”
+
+Sentence 80: “one can obviously go experimentally to @xmath6 much smaller than the @xmath63 gev employed in our single jet study .”
+
+Sentence 81: “moreover , in the unpolarized case single - inclusive hadron production was successfully studied experimentally at hera prior to jets @xcite .”
+
+Sentence 82: “the generic lo cross section formula for the photoproduction of a single hadron @xmath64 with transverse momentum @xmath6 and cms - rapidity @xmath65 in polarized @xmath0 collisions reads : @xmath66 where @xmath67 denotes a convolution and the sum is running over all appropriate @xmath68 subprocesses for the direct ( @xmath69 , @xmath70 ) and resolved ( @xmath71 ) cases .”
+
+Sentence 83: “these subprocesses are the same as the ones for jet production . in ( [ eq : wqc ] ) , @xmath72 and @xmath30 is the factorization / renormalization scale for which we will use @xmath73 as for our jet calculations .”
+
+Sentence 84: “the @xmath74 stand for the polarized parton distributions of the proton , and the @xmath75 are the unpolarized fragmentation functions for @xmath76 .”
+
+Sentence 85: “for the latter we will use the lo functions of @xcite which yield a good description of the unpolarized hera inclusive hadron data @xcite .”
+
+Sentence 86: “needless to say that we obtain the corresponding unpolarized lo jet cross section @xmath77 by using lo unpolarized parton distributions and subprocess cross sections in ( [ eq : wqc ] )”
+
+Sentence 87: “.    figs .”
+
+Sentence 88: “4a , b show our results for the sum of charged pions and kaons after integration over @xmath78 gev , where all other parameters were chosen exactly as for figs .”
+
+Sentence 89: “one can see that the spin asymmetries behave rather similarly in shape as the corresponding results in figs .”
+
+Sentence 90: “3a , b , but are somewhat smaller in magnitude mainly due to the smaller @xmath14 values probed here for @xmath79 gev compared to the single jet case where @xmath63 gev ( see also fig .  1 ) . nevertheless , the expected statistical errors , calculated for the realistic choice of @xmath80 in eq .”
+
+Sentence 91: “( [ eq : errors ] ) and displayed in fig .”
+
+Sentence 92: “4b , d , demonstrate that single - inclusive hadron photoproduction is also a very promising candidate .”
+
+Sentence 93: “we finally mention that apart from charged - hadron production we have also studied the photoproduction of @xmath81 baryons .”
+
+Sentence 94: “this is another particularly interesting topic , as it turns out to be possible experimentally to determine the polarization of the produced @xmath81 s from their parity - violating decays to @xmath82 .”
+
+Sentence 95: “this implies that a measurement of the spin asymmetry in this case could allow statements concerning the _ spin - dependent _ fragmentation functions of the @xmath81 , hereby possibly providing some complementary new insight into ` spin - physics ' . encouraging theoretical predictions for photoproduction of @xmath81 s”
+
+Sentence 96: “are also presented in these proceedings @xcite .”
+
+Sentence 97: “heavy flavour ( charm ) production was already considered in our previous report @xcite , where we found expected statistical errors roughly of the size of the spin asymmetry itself .”
+
+Sentence 98: “this process , albeit being very sensitive to @xmath2 thanks to the dominance of the photon - gluon - fusion subprocess @xmath83 , appears therefore less favourable than the ones considered in the previous subsections .”
+
+Sentence 99: “it is expected to be more useful for fixed - target experiments , where measurements of @xmath2 in open - charm production are planned @xcite .”
+
+Sentence 100: “prompt photon production at hera is currently under investigation in the unpolarized case @xcite . here”
+
+Sentence 101: “important contributions at lo result , for instance , from the subprocess @xmath84 , with the initial quark coming from the resolved photon and the gluon from the proton , or vice versa .”
+
+Sentence 102: “this process , which is therefore sensitive to @xmath2 in the polarized case , has to compete with @xmath85 annihilation and with the compton process @xmath86 from the direct ( unresolved ) photon .”
+
+Sentence 103: “we found that the main problem of prompt photon production is the smallness of the unpolarized cross section ( with respect to , say , the single - inclusive hadron cross section ) , which results in large expected statistical errors , @xmath87 .”
+
+Sentence 104: “the experimental study of prompt photon production at a polarized hera thus appears to be impossible .”
+
+Sentence 105: “finally , we have also examined photoproduction of drell - yan dimuon pairs .”
+
+Sentence 106: “this process is of potential interest due to the fact that the relevant lo subprocess is simply @xmath88 , which means for the case of photoproduction that only the resolved contribution is present at lo .”
+
+Sentence 107: “the experimental finding of a nonvanishing asymmetry would therefore be evidence for the existence of polarized ( anti)quarks in a polarized real photon .”
+
+Sentence 108: “unfortunately , again the expected statistical errors turn out to be way larger than the asymmetry itself due to the smallness of the unpolarized cross section .”
+
+Sentence 109: “in the case of unpolarized photoproduction of dijets at hera , an experimental criterion for a distinction between direct and resolved contributions has been introduced @xcite . in our previous analysis @xcite , we have adopted this criterion for the polarized case to see whether it would enable a further access to @xmath2 and/or the polarized photon structure functions .”
+
+Sentence 110: “very encouraging results were obtained . however , the results presented in @xcite were based on lo qcd parton level calculations .”
+
+Sentence 111: “one implication of this is that , although the kinematic cuts applied to jets in @xcite reflect the cuts which have been used in experimental analyses , the ` jets ' to which they are applied consist of single quarks or gluons . in a real event ,”
+
+Sentence 112: “higher order effects such as qcd radiation ( in the initial and final state ) and non - perturbative effects such as hadronization are also present .”
+
+Sentence 113: “these lead to multiparticle final states , and necessitate the use of a jet algorithm to recombine the final state particles into jets .”
+
+Sentence 114: “the jet kinematics should then reflect the kinematics of the initiating parton .”
+
+Sentence 115: “however , the details of the final state and the jet algorithm used can in practice lead to significant differences with respect to the parton level predictions . in general , at hera these effects are larger than smearing introduced by detector resolutions ( see , e.g. , @xcite ) .    in this section , we will therefore present a more sophisticated analysis of dijet production that includes these additional effects , as modelled in the monte carlo simulation mentioned in the introduction . among all our results , the ones presented in this section”
+
+Sentence 116: “are therefore the ` most realistic ' ones .”
+
+Sentence 117: “we expect the typical size of the effects from hadronization and qcd radiation found here to be representative for all other photoproduction processes considered in this work .      to begin with , let us briefly recall the underlying idea for the separation of direct and resolved contributions @xcite . the generic expression for the polarized cross section for the photoproduction of two jets with laboratory system rapidities @xmath89 , @xmath90 is to lo @xmath91 where @xmath6 is the transverse momentum of one of the two jets ( which balance each other in lo ) and @xmath92 the important point is that measurement of the jet rapidities allows for fully reconstructing the kinematics of the underlying hard subprocess and thus for determining the variable @xcite @xmath93 which in lo equals @xmath94 , with @xmath36 as before being the fraction of the electron s energy taken by the photon .”
+
+Sentence 118: “thus it becomes possible to experimentally select events at large @xmath95 , @xmath96 @xcite , hereby extracting the _ direct _ contribution to the cross section with a relatively small contamination from resolved processes .”
+
+Sentence 119: “conversely , the events with @xmath97 will represent the resolved part of the cross section .”
+
+Sentence 120: “this procedure should therefore be ideal to extract @xmath2 on the one hand , and to examine the polarized photon structure functions on the other .      in order to investigate the impact of effects from hadronization on the measurement of spin asymmetries at a polarized hera , a monte carlo simulation ,”
+
+Sentence 121: “sphinx @xcite , has been used .”
+
+Sentence 122: “sphinx is based upon the general purpose library of monte carlo routines , pythia @xcite .    as used in this analysis ,”
+
+Sentence 123: “the program generates hard scatterings according to the lo qcd matrix element , in addition it includes initial and final state qcd radiation calculated to leading logarithmic accuracy in @xmath98 .”
+
+Sentence 124: “the parton shower evolves from the scale of the hard interaction down to @xmath99 . below this scale ,”
+
+Sentence 125: “the further evolution is considered to be non - perturbative , and the lund string model is used to hadronize the ( in general many ) partons .”
+
+Sentence 126: “the additional feature of sphinx as compared to pythia is that it includes the polarized matrix elements for jet photoproduction , as well as implementing the various different polarized parton distributions ( for the proton and photon ) discussed previously .”
+
+Sentence 127: “thus the simulation of asymmetries in realistic final states is possible .”
+
+Sentence 128: “however , the polarization information is only used in the hard subprocess .”
+
+Sentence 129: “the parton showers and fragmentation stages do not preserve a memory of the polarization .”
+
+Sentence 130: “sphinx / pythia use @xmath6 for the hard scale of the interaction , which is the relative transverse momentum of the scattered partons .”
+
+Sentence 131: “events were generated down to a minimum @xmath6 of @xmath100 .    as a case study ,”
+
+Sentence 132: “@xmath101 of luminosity was generated for direct and resolved photoproduction for four options , using the gs c parton distribution for the proton and the maximally and minimally saturated distributions for the photon ( 36 million events in total ) .”
+
+Sentence 133: “this leaves a pessimistic ( or conservative ) estimate of the statistical errors which might eventually be obtained , but is sufficient to show whether or not the migrations between parton and hadron level might preserve observable asymmetries .”
+
+Sentence 134: “most measurements of jet cross sections at hadron - hadron colliders and in photoproduction at hera have used some variation of a cone - based jet algorithm .”
+
+Sentence 135: “these algorithms maximize the transverse energy inside a cone in @xmath102 space .”
+
+Sentence 136: “they are invariant under boosts along the beam axis , and successfully isolate ` hard ' physics which in hadron - hadron or photon - hadron interactions is generally at large transverse energies with respect to the beam axis .”
+
+Sentence 137: “however , they suffer from various ambiguities in how jet finding is initiated in the first place and in how jets are merged or split , and are in general not infrared safe @xcite .    in this analysis the cluster algorithm ktclus @xcite is therefore used . in this algorithm , the quantity @xmath103 is calculated for each pair of objects ( where the initial objects are the final state particles ) , and for each individual object : @xmath104 if , of all the numbers @xmath105 , @xmath106 is the smallest , then objects @xmath107 and @xmath108 are combined into a single new object . if however @xmath109 is the smallest , then object @xmath107 is a jet and is removed from the sample .”
+
+Sentence 138: “this is repeated until all objects are assigned to jets .”
+
+Sentence 139: “the parameters for the jet are calculated as : @xmath110 in which the sums run over all particles belonging to the jet .”
+
+Sentence 140: “this scheme is also used to determine the parameters of the intermediate objects . in this scheme ktclus”
+
+Sentence 141: “retains the advantages of cone algorithms , without suffering from their associated problems .”
+
+Sentence 142: “this algorithm has now been used in more recent experimental analyses ( see , e.g. , @xcite ) .”
+
+Sentence 143: “we first compare the monte carlo results with the predictions presented in our previous study . for this purpose”
+
+Sentence 144: “we integrate over the cross section in ( [ eq : wq2jet ] ) to obtain @xmath111 , where @xmath112 .”
+
+Sentence 145: “furthermore , we will apply the cuts @xcite @xmath113 .”
+
+Sentence 146: “the results are shown in fig .”
+
+Sentence 147: “the left hand column shows the @xmath114 distribution for @xmath115 , and for @xmath116 with the ` maximally ' and ` minimally ' saturated sets of polarized photonic parton distributions , reading from top to bottom , respectively .”
+
+Sentence 148: “the right hand column shows the corresponding asymmetries .”
+
+Sentence 149: “the bin widths are chosen to be commensurate with the experimental resolution , rather than being optimized for the size of the statistical sample shown here .”
+
+Sentence 150: “in the high @xmath117 case ( @xmath118 ) , the agreement with the parton level predictions is generally good in both the cross section and the asymmetry .”
+
+Sentence 151: “the exception is at very forward rapidities ( @xmath119 ) where the parton level cross section is very small and the behaviour of the dijet asymmetry is dominated by the effects of high @xmath117 resolved contributions and the migration of lo direct jets towards high @xmath65 due to the presence of the proton remnant ( to which they are colour - connected ) . nevertheless , overall the prospects for an independent , direct constraint on the polarized parton distributions in the proton by this method appear to be good . in the equally interesting low @xmath117 case ( @xmath120 ) ,”
+
+Sentence 152: “the agreement is not as good , although it is still reasonable . in particular”
+
+Sentence 153: “, the minimally saturated case clearly still shows lower asymmetries than the maximally saturated one , and is in fact consistent with zero for this luminosity .”
+
+Sentence 154: “in the unpolarized case , the above cross sections were proposed following arguments based upon lo qcd @xcite , but have since been calculated to nlo @xcite . in the course of these calculations , it was discovered that soft gluon radiation leads to difficulties when the @xmath121 threshold is the same for both jets at nlo , and so subsequent measurements have concentrated on cases where a different threshold is applied to each jet .”
+
+Sentence 155: “we study here an example of such a cross section . in this case”
+
+Sentence 156: “we demand that there must be two jets with @xmath122 gev , as before , but that at least one of them must have @xmath123 gev .”
+
+Sentence 157: “the jets are then symmetrized in @xmath65 .”
+
+Sentence 158: “the measured cross sections are then @xmath124 for one jet , where the other jet is required to be either ` backward ' ( @xmath125 ) , ` central ' ( @xmath126 ) , or ` forward ' ( @xmath127 ) .”
+
+Sentence 159: “the cross sections are measured for the two regions , @xmath115 and @xmath128 .”
+
+Sentence 160: “the @xmath129 cut is removed . in the lo calculations shown here , which are currently all that is available for such cross sections in the polarized case , both jets of course have the same @xmath121 anyway , and so both have @xmath123 gev . however , in the mc there is smearing due to the additional effects which can lead to jets having different @xmath121 .”
+
+Sentence 161: “the results are shown in fig . 6 ( asymmetries ) and 7 ( cross sections ) . again in the high @xmath117 case the agreement is good . in the low @xmath117 case ,”
+
+Sentence 162: “the asymmetries are in general lower than in the parton level case , and indeed are consistent with zero for the minimally saturated photonic parton distributions .”
+
+Sentence 163: “however , there is still a measurable non - zero asymmetry in the maximally saturated case .”
+
+Sentence 164: “the bins widths in these results are dictated by the statistics .”
+
+Sentence 165: “we have analyzed various conceivable photoproduction experiments in the context of a polarized @xmath0-collider mode of hera .”
+
+Sentence 166: “leading order theory predictions for jet and single - inclusive hadron production show a very encouraging sensitivity to the polarized gluon distribution of the proton and also to the completely unknown parton content of a circularly polarized photon . in particular , it turns out that for these processes the differences between results obtained for different sets of polarized parton distributions are usually clearly larger than the expected statistical errors for a measurement at polarized hera , even for a rather conservative luminosity of 100/pb .”
+
+Sentence 167: “in contrast to this , the experimental study of photoproduction of heavy flavours , prompt photons and drell - yan dimuon pairs at a polarized hera appears impossible .    in the very promising case of dijet photoproduction which allows for a separation of the ` direct ' and `”
+
+Sentence 168: “resolved ' contributions on an experimental basis , we have investigated the impact of parton showering , hadronization and jet finding on the parton level results , which is a crucial ingredient for making contact between theoretical estimates based on lo parton level calculations and the ` real world ' .”
+
+Sentence 169: “we have found that although the combined effects of hadronization and qcd radiation can be significant , measurable asymmetries are preserved .”
+
+Sentence 170: “thus the prospects both of obtaining an independent constraint on the polarized parton distributions in the proton , and of observing for the first time a possible asymmetry in those of the photon seem excellent , even with relatively limited integrated luminosity .    finally , it should be again stressed that hera could be _ the _ place to obtain at least some experimental information on the presently completely unmeasured parton distributions of a longitudinally polarized photon in the foreseeable future .”
+
+Sentence 171: “most of the various photoproduction processes studied here appear to be promising and experimentally feasible to achieve this aim even with a conservative luminosity of 100/pb .”
+
+Sentence 172: “999 m.  glck , e.  reya , m.  stratmann , and w.  vogelsang , _ phys .”
+
+Sentence 173: “* d53 * ( 1996 ) 4775 .”
+
+Sentence 174: “t.  gehrmann and w.j .”
+
+Sentence 175: “stirling , _ phys .”
+
+Sentence 176: “rev . _ * d53 * ( 1996 ) 6100 .”
+
+Sentence 177: “d.  de florian , talk presented at the workshop ` deep inelastic scattering off polarized targets : theory meets experiment ' , zeuthen , germany , 1997 , to appear in the proceedings ; m.  stratmann , ibid . i.  abt et al . , h1 collab . , _ phys .”
+
+Sentence 178: “lett . _ * b314 * ( 1993 ) 436 ; c.  adloff et al . , h1 collab . , desy 97 - 179 , hep - ex/9709017 .”
+
+Sentence 179: “m.  derrick et al .”
+
+Sentence 180: “, zeus collab .”
+
+Sentence 181: “* b342 * ( 1995 ) 417 .”
+
+Sentence 182: “t.  ahmed et al .”
+
+Sentence 183: “, h1 collab .”
+
+Sentence 184: “phys . _ * b445 * ( 1995 ) 195 ; c.  adloff et al . , h1 collab .”
+
+Sentence 185: “, desy 97 - 164 , hep - ex/9709004 .”
+
+Sentence 186: “m.  derrick et al .”
+
+Sentence 187: “, zeus collab .”
+
+Sentence 188: “* b322 * ( 1994 ) 287 ; * b348 * ( 1995 ) 665 .”
+
+Sentence 189: “j. breitweg et al , zeus collab . , desy 97 - 196 , hep - ex/9710018 . m.  derrick et al . , zeus collab . , _ phys .”
+
+Sentence 190: “_ * b349 * ( 1995 ) 225 ; * b401 * ( 1997 ) 192 .”
+
+Sentence 191: “s.  aid et al .”
+
+Sentence 192: “, h1 collab .”
+
+Sentence 193: “* b472 * ( 1996 ) 32 .”
+
+Sentence 194: “i.  abt et al . , h1 collab . , _ phys .”
+
+Sentence 195: “lett . _ * b328 * ( 1994 ) 176 .”
+
+Sentence 196: “m.  derrick et al .”
+
+Sentence 197: “, zeus collab . , _”
+
+Sentence 198: “z. phys . _ * c67 * ( 1995 ) 227 .”
+
+Sentence 199: “s.  aid et al .”
+
+Sentence 200: “, h1 collab .”
+
+Sentence 201: “, paper submitted to the ` international europhysics conference on high energy physics ' , 1997 , jerusalem , israel ; j.  breitweg et al .”
+
+Sentence 202: “, zeus collab .”
+
+Sentence 203: “, desy 97 - 146 , hep - ex/9708038 . m. stratmann and w. vogelsang , _ z. phys . _”
+
+Sentence 204: “* c74 * ( 1997 ) 641 ; proc . of the 1995/96 workshop on ` future physics at hera ' , hamburg , germany , eds .”
+
+Sentence 205: “g.  ingelman , a.  de roeck , and r.  klanner , p.  815 .”
+
+Sentence 206: “g.  baum et al . , compass collab .”
+
+Sentence 207: “, cern / spslc 96 - 14 . s.  gllenstern et al . , hep - ph/9612278 ; o.  martin , m.  maul , and a.  schfer , + hep - ph/9710381 ; see also , o.  martin , the sphinx homepage , + http://www.th.physik.uni-frankfurt.de/  martin / sphinx.html . r.d .  ball , s.  forte , and g.  ridolfi , _ phys .”
+
+Sentence 208: “_ * b378 * ( 1996 ) 255 ; g.  altarelli , r.d .  ball , s.  forte , and g.  ridolfi , _ nucl . phys .”
+
+Sentence 209: “_ * b496 * ( 1997 ) 337 .”
+
+Sentence 210: “gordon and w.  vogelsang , _ phys .”
+
+Sentence 211: “rev . _ * d48 * ( 1993 ) 3136 ; a.p .”
+
+Sentence 212: “contogouris , b.  kamal , z.  merebashvili , and f.v .”
+
+Sentence 213: “tkachov , _ phys .”
+
+Sentence 214: “_ * b304 * ( 1993 ) 329 ; _ phys .”
+
+Sentence 215: “_ * d48 * ( 1993 ) 4092 ; * d54 * ( 1996 ) 7081 ( e ) .”
+
+Sentence 216: “d.  de  florian and w.  vogelsang , cern - th/97 - 280 , in preparation .”
+
+Sentence 217: “m.  glck , e.  reya , and a.  vogt , _ z. phys .”
+
+Sentence 218: “_ * c67 * ( 1995 ) 433 .”
+
+Sentence 219: “von weizscker , _ z. phys . _”
+
+Sentence 220: “* 88 * , 612 ( 1934 ) ; e.j .”
+
+Sentence 221: “williams , _ phys .”
+
+Sentence 222: “_ * 45 * , 729 ( 1934 ) .”
+
+Sentence 223: “m. glck and w. vogelsang , _ z. phys . _”
+
+Sentence 224: “* c55 * ( 1992 ) 353 ; * c57 * ( 1993 ) 309 ; m. glck , m. stratmann , and w. vogelsang , _ phys . lett . _”
+
+Sentence 225: “* b337 * ( 1994 ) 373 .”
+
+Sentence 226: “m.  glck , e.  reya , and a.  vogt , _ phys .”
+
+Sentence 227: “* d46 * ( 1992 ) 1973 .”
+
+Sentence 228: “j.  binnewies , b.a .”
+
+Sentence 229: “kniehl , and g.  kramer , _ phys .”
+
+Sentence 230: “rev . _ * d52 * ( 1995 ) 4947 .”
+
+Sentence 231: “p.  aurenche , a.  douiri , r.  baier , m.  fontannaz , and d.  schiff , _ phys .”
+
+Sentence 232: “_ * 135b * ( 1984 ) 164 ; _ nucl .”
+
+Sentence 233: “_ * b286 * ( 1987 ) 553 ; l.e .”
+
+Sentence 234: “gordon , _ phys . rev . _ * d50 * ( 1994 ) 6753 ; f.  aversa , p.  chiappetta , m.  greco , and j.ph .”
+
+Sentence 235: “guillet , _ phys .”
+
+Sentence 236: “_ * b210 * ( 1988 ) 225 ; * b211 * ( 1988 ) 465 ; _ nucl .”
+
+Sentence 237: “phys . _ * b327 * ( 1989 ) 105 .”
+
+Sentence 238: “d.  de  florian , m.  stratmann , and w.  vogelsang , hep - ph/9710410 , these proceedings .”
+
+Sentence 239: “j.r .  forshaw and r.g .”
+
+Sentence 240: “roberts , _ phys”
+
+Sentence 241: “* b319 * , ( 1993 ) 539 .”
+
+Sentence 242: “t.  sjstrand , _ comp .”
+
+Sentence 243: “* 82 * ( 1994 ) 74 .”
+
+Sentence 244: “giele and w.b .”
+
+Sentence 245: “kilgore , _ phys .”
+
+Sentence 246: “* d55 * ( 1997 ) 7183 ; w.b .”
+
+Sentence 247: “kilgore , talk presented at the ` 32nd rencontres de moriond : qcd and high - energy hadronic interactions ' , 1997 , les arcs , france , hep - ph/9705384 ; m.h .”
+
+Sentence 248: “seymour , hep - ph/9707338 .”
+
+Sentence 249: “s.  catani , yu.l .”
+
+Sentence 250: “dokshitzer , m.h .”
+
+Sentence 251: “seymour , and b.r .”
+
+Sentence 252: “webber , _ nucl .”
+
+Sentence 253: “phys . _ * b406 * ( 1993 ) 187 .”
+
+Sentence 254: “ellis and d.e .”
+
+Sentence 255: “soper , _ phys .”
+
+Sentence 256: “_ * d48 * ( 1993)3160 .”
+
+Sentence 257: “m.  klasen and g.  kramer , _ z. phys . _”
+
+Sentence 258: “* c76 * ( 1997 ) 67 ; b.w .”
+
+Sentence 259: “harris and j.f .”
+
+Sentence 260: “owens , _ phys .”
+
+Sentence 261: “_ * d56 * ( 1997 ) 4007 .”
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

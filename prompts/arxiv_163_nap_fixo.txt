@@ -1,0 +1,326 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “one of the astronomy research fields which have been more impressively impacted by the advent of hst is the study of the star formation histories ( sfh ) of resolved stellar populations .”
+Neighbors: Sentence 2, 24, 25, 47
+
+Sentence 2: “the superior photometric performances of hst have allowed the resolution of individual stars to unprecedented ( and still unequalled ) levels of faintness , distance and crowding . such an outstanding resolving power has triggered a large number of hst programs aimed at the derivation of the sfh of galaxies in the local universe , involving many people on both sides of the atlantic ocean .”
+Neighbors: Sentence 1, 16, 20, 21, 25, 28, 30, 36, 47
+
+Sentence 3: “these studies have significantly improved our understanding of galaxy formation and evolution .”
+Neighbors: Sentence 37, 55
+
+Sentence 4: “the impacts of european astronomy and of hst in the field are briefly summarized in the following .”
+Neighbors: None
+
+Sentence 5: “= 19 , e(b - v)=0.08 , and with the photometric errors and incompleteness typical of hst / wfpc2 photometry .”
+Neighbors: None
+
+Sentence 6: “all the shown synthetic cmds contain 50000 stars and are based on the z=0.004 padova models @xcite .”
+Neighbors: None
+
+Sentence 7: “top - left panel : the case of a sfr constant from 13 gyr ago to the present epoch .”
+Neighbors: Sentence 10
+
+Sentence 8: “top - right panel : the effect of concentrating in the last 20 myr the formation of all the stars which were born in the last 100 myr in the previous case .”
+Neighbors: None
+
+Sentence 9: “the cmd has a much brighter and thicker blue plume .”
+Neighbors: None
+
+Sentence 10: “bottom - left panel : same constant sfr as in the first case , but with a quiescent interval between 3 and 2 gyrs ago ; a gap appears in the cmd region delimited by the 2 and 3 gyr isochrones .”
+Neighbors: Sentence 7
+
+Sentence 11: “bottom - right panel : exponentially decreasing sfr over the whole hubble time , with e - folding time 5 gyr ; the blue plume contains much fewer stars than in the constant sfr case , and the late evolutionary phases ( rgb , red clump , blue loops ) are also differently populated , with fewer stars in the younger sequences . ,”
+Neighbors: Sentence 17, 41, 49
+
+Sentence 12: “height=491 ]    the whole business of deriving the sfh of nearby galaxies from the colour - magnitude diagrams ( cmds ) of their resolved stars started in europe , when the synthetic cmd method was developped several years ago @xcite .”
+Neighbors: Sentence 16, 19, 20, 21, 29, 40, 47
+
+Sentence 13: “the method is based on the well known circumstance that the location of any star in the cmd is uniquely related to its mass , age and chemical composition .”
+Neighbors: Sentence 14, 15, 19
+
+Sentence 14: “this makes the cmd the best tool to infer the age of stellar systems . in the case of simple stellar populations ,”
+Neighbors: Sentence 13, 15, 46
+
+Sentence 15: “i.e. coeval stars with the same chemical composition , isochrone fitting is the most frequently used method to infer the system age . in the case of galaxies , with rather complicated mixtures of different stellar generations , the age determination is less straightforward , but their cmds remain the best tool to derive the sfh .”
+Neighbors: Sentence 13, 14, 19, 20
+
+Sentence 16: “fig.[syn1 ] shows the effect of different sfhs on the cmd of a hypothetical galactic region with the intrinsic and photometric properties typical of a region in the smc observed with hst / wfpc2 .”
+Neighbors: Sentence 2, 12, 19, 20, 21, 25, 29, 40, 47
+
+Sentence 17: “if the star formation rate ( sfr ) has been constant for all the galaxy lifetime , the cmd of the region is expected to have the morphology of the top - left panel , with a prominent blue plume mostly populated by main - sequence ( ms ) stars and an equally prominent red plume resulting from the overposition of old subgiants , red giant branch ( rgb ) , horizontal branch ( hb ) and asymptotic giant branch ( agb ) stars , with younger stars in the agb , blue loops and red supergiant phases .”
+Neighbors: Sentence 11, 20, 38, 49
+
+Sentence 18: “if we change the sfh , not dramatically , but simply introducing quiescent and/or more intense phases , or assuming a shorter e - folding time for the sfr , the morphology of the cmd changes significantly , as visible in the other panels of fig.[syn1 ] .”
+Neighbors: Sentence 19
+
+Sentence 19: “the tight dependence of the cmd morphology on the sfh is the cornerstone of the synthetic cmd method , which consists in comparing the observational cmd of a galactic region with synthetic cmds created via montecarlo extractions on stellar evolution tracks or isochrones for a variety of sfhs , imfs and age - metallicity relations ( see e.g. @xcite for a detailed description of different procedures )”
+Neighbors: Sentence 12, 13, 15, 16, 18, 20, 29, 40, 47
+
+Sentence 20: “.    the method does not provide unique solutions , but significantly reduces the possible sfh scenarios . since its first applications to photometric data from ground - based , moderate size telescopes , the synthetic cmd method demonstrated its power , showing that even in tiny galaxies such as local group dwarf irregulars ( dirrs ) the sfh varies from one region to the other and that their star formation regime is rather continuous , with long episodes of moderate activity , separated by short quiescent intervals ( the so - called gasping regime , @xcite ) .”
+Neighbors: Sentence 2, 12, 15, 16, 17, 19, 21, 24, 29, 33, 40, 47, 54
+
+Sentence 21: “when the first non - aberrated images were acquired with hst , the impressive improvement in the achievable photometric resolution and depth , and the corresponding quantum leap in the quality of the cmds , triggered a worldwide burst of interest in the derivation of the sfhs of nearby galaxies and in the synthetic cmd method .”
+Neighbors: Sentence 2, 12, 16, 20, 25, 40, 47
+
+Sentence 22: “many people developped their own procedures and a few years later already @xmath010 different groups participated to an experiment organized in coimbra ( portugal ) to compare with each other the results from different procedures ( see @xcite and references therein ) .”
+Neighbors: Sentence 23
+
+Sentence 23: “the experiment showed that most of the procedures provided consistent results and brought further interest to the field .”
+Neighbors: Sentence 22
+
+Sentence 24: “since then , many studies have been performed to infer the sfh of almost all the dwarf galaxies in the local group ( e.g. @xcite ) .”
+Neighbors: Sentence 1, 20, 29, 33, 37, 45, 51, 52, 53, 54, 55
+
+Sentence 25: “the high spatial resolution of the hst cameras also allows us to spatially resolve the sfh in the closest galaxies .”
+Neighbors: Sentence 1, 2, 16, 21, 36
+
+Sentence 26: “for instance @xcite and @xcite have resolved and measured the sf activity over the last 0.5 gyr in the various sub - regions of the dirrs gr8 and sextans a , close to the borders of the local group .”
+Neighbors: None
+
+Sentence 27: “the resulting space / time distribution of the sf , with lightening and fading of adjacent cells , is intriguingly reminiscent of the predictions of the stochastic self - propagating sf theory proposed by @xcite almost 30 years ago .”
+Neighbors: None
+
+Sentence 28: “the hst / acs provides spectacularly deep and spatially resolved images , such as those of the star forming region ngc346 in the smc , where @xcite and @xcite have been able to measure 85000 stars , from very old to very young ones , including , for the first time in the smc , pre - main - sequence objects of mass from 3 to 0.6 m@xmath1 .”
+Neighbors: Sentence 2, 36
+
+Sentence 29: “the famous cmd of an andromeda region by @xcite showed that detailed sfhs can be finally derived also for external spirals .    in galaxies beyond the local group ,”
+Neighbors: Sentence 12, 16, 19, 20, 24, 33, 37
+
+Sentence 30: “distance makes crowding more severe , and even hst can not resolve stars as faint as the ms turn - off of old populations .”
+Neighbors: Sentence 2
+
+Sentence 31: “the higher the distance , the worse the crowding conditions , and the shorter the lookback time reachable even with the deepest , highest resolution photometry ( see fig.2 in @xcite ) . depending on distance and intrinsic crowding , the reachable lookback time in galaxies more than 1”
+Neighbors: None
+
+Sentence 32: “mpc away ranges from several gyrs ( in the best cases , when the rgb or even the hb are clearly identified ) , to several hundreds myr ( when agb stars are recognized ) , to a few tens myr ( when only the brightest supergiants are resolved ) .”
+Neighbors: None
+
+Sentence 33: “since the local group does nt host all types of galaxies , with the notable and unfortunate absence of the most ( ellipticals ) and the least ( blue compact dwarfs , bcds ) evolved ones , a few groups have embarqued in the challenging task of deriving the sfh of more distant galaxies . in spite of the larger uncertainties and the shorter lookback time ,”
+Neighbors: Sentence 20, 24, 29, 37, 51, 54, 55
+
+Sentence 34: “these studies have led to quite interesting results , which would nt have been possible without hst .”
+Neighbors: None
+
+Sentence 35: “the case of ngc1705 is particularly instructive .”
+Neighbors: Sentence 43
+
+Sentence 36: “the hst / wfpc2 photometry was deep and good enough to let us resolve individual stars from the most central regions to the extreme outskirts @xcite .”
+Neighbors: Sentence 2, 25, 28
+
+Sentence 37: “we have been able to divide the galaxy in roughly concentric regions , all sufficiently populated by resolved stars , and derive the sf history of each region .”
+Neighbors: Sentence 3, 24, 29, 33, 54
+
+Sentence 38: “young massive stars are concentrated at the center and their percentage rapidly decreases outwards , while faint red stars are increasingly visible towards the outer regions .”
+Neighbors: Sentence 17
+
+Sentence 39: “the latter circumstance does nt necessarily imply that old stars are absent at the center ; it simply means that crowding is too severe there to let us resolve them . in the outer regions , where crowding is definitely not a problem ,”
+Neighbors: None
+
+Sentence 40: “the cmds present a well defined upper portion of the rgb , whose tip is also very well defined and allowed us to accurately derive the galaxy distance @xcite .    by applying to each region the synthetic cmd method , @xcite have inferred their sfhs , summarized in fig.[sf1705 ] , where the sfr per unit area is plotted as a function of age .”
+Neighbors: Sentence 12, 16, 19, 20, 21, 47
+
+Sentence 41: “it can be seen that , except for the innermost region , where crowding does not allow us to reach old lookback times , all the regions have been forming stars since at least 5 gyr . on average , the sf appears to have been rather continous : there are evidences for interruptions in the sf activity , but always shorter than a few myr or tens of myr , at least in the age range where we do have this time resolution ( i.e. in the last 1 gyr or so ) .”
+Neighbors: Sentence 11, 54
+
+Sentence 42: “quiescent phases of 100 myr or longer would have appeared as gaps in the empirical cmds of stars younger than 1 gyr , and such gaps are absent .”
+Neighbors: None
+
+Sentence 43: “the sf history of ngc1705 shows three striking features : one is the burst occurred in the central regions 1015 myr ago , when the central super star cluster also formed and when the observed galactic wind is supposed to have originated ; the second is the quiescent phase with no sf anywhere in the galaxy right after such burst , probably due to the gas sweeping by shocks and winds triggered by the explosions of the burst supernovae ; and the third is the new , even stronger , sf activity occurring everywhere in ngc1705 ( but much higher in the inner regions ) in the last 2 myr .”
+Neighbors: Sentence 35, 54
+
+Sentence 44: “the latter event puts interesting constraints on the cooling timescales of the gas heated by the supernovae generated in the previous burst and on the modeling of sf processes .”
+Neighbors: None
+
+Sentence 45: “fig.[sfall ] sketches the global sfhs derived by various authors for some of the late - type dwarfs studied so far .”
+Neighbors: Sentence 24, 50, 52, 53
+
+Sentence 46: “the lookback time is indicated and in all cases stars with that age were detected .”
+Neighbors: Sentence 14
+
+Sentence 47: “the latter is one of the most interesting results of all the studies of bcds whose individual stars have been resolved by hst and the sfh has been derived with the synthetic cmd method : all of them have turned out to be already active at the lookback time reached by the photometry ( see @xcite ) .”
+Neighbors: Sentence 1, 2, 12, 16, 19, 20, 21, 40
+
+Sentence 48: “none appears to be experiencing now its first star formation activity , including the most metal poor , gas rich ones , such as sbs1415 and izw18 ( see @xcite and aloisi , this volume ) .”
+Neighbors: None
+
+Sentence 49: “equally interesting is that the galaxy with stronger sf activity is the dirr ngc1569 , the only one with a rate comparable to the 1 @xmath2 required by @xcite to let a late - type galaxy contribute to the blue galaxy excess observed in counts at intermediate redshift .”
+Neighbors: Sentence 11, 17, 51, 54
+
+Sentence 50: “all the other dwarfs , independently of being classified as bcds or irregulars or low surface brightness ( lsb ) , present much lower sfrs .”
+Neighbors: Sentence 45, 52, 53
+
+Sentence 51: “we also notice that all the galaxies of fig.[sfall ] , but the lmc , have similar global sfhs , with a recent burst overimposed on a quiter , more continuous regime .”
+Neighbors: Sentence 24, 33, 49, 54
+
+Sentence 52: “if we consider also the other late - type dwarfs in the local group studied so far , we can speculate that the only apparent difference in the sfh of bcds and dirrs is that the former always show a very recent sf burst , the latter not always .”
+Neighbors: Sentence 24, 45, 50, 54
+
+Sentence 53: “this is presumably due to selection effects that made it possible in the past to discover distant dwarfs only if featured with strong hii region emissions , whilst nearby dwarfs were discoverable also if the peak of their sf activity occurred long ago .”
+Neighbors: Sentence 24, 45, 50, 54
+
+Sentence 54: “the main results from all the studies performed on the sf histories of dwarf galaxies are : 1 ) no evidence of long interruptions in the sf activity has been found , except in early - type galaxies ; 2 ) no galaxy currently experiencing its first sf activity has been found yet ; 3 ) strong bursts do nt seem to be frequent ; 4 ) the sf regime seems to be a gasping rather than a bursting one in all late - type dwarfs , both in the local group and outside it ; 5 ) no significant difference has been found in the sfh and in the stellar populations of bcds and dirrs , except that the former always have a recent sf burst .”
+Neighbors: Sentence 20, 24, 33, 37, 41, 43, 49, 51, 52, 53, 55
+
+Sentence 55: “these results have profound effects on our understanding of the evolution of dwarf galaxies .”
+Neighbors: Sentence 3, 24, 33, 54, 58
+
+Sentence 56: “in addition , the combination of hst photometry with high - performance spectroscopy is providing in the last years a first in - depth view of their chemical evolution .”
+Neighbors: None
+
+Sentence 57: “the detailed chemical abundances measured in many of their stars have solved the age - metallicity degeneracy affecting the rgb colours and have led to the derivation of age - metallicity relations not only in the lmc ( e.g. @xcite ) but also in other nearby dwarf spheroidals ( e.g. @xcite ) . as a consequence , for the first time”
+Neighbors: None
+
+Sentence 58: “detailed chemical evolution models can be computed for individual dwarf galaxies , an application performable until recently only for spirals , where the wealth and quality of the observational data were sufficient to properly constrain the models .”
+Neighbors: Sentence 55
+
+Sentence 59: “the new generation models can now adopt sf laws and initial mass functions which are not free parameters , but are provided by the sfh studies , and their predictions can be compared with the chemical abundances not only of very young objects , but also of stars of various ages .”
+Neighbors: None
+
+Sentence 60: “such a decrease in the number of free parameters opens the route to a much more reliable use of theoretical models and , ultimately , to a much better understanding of galaxy evolution .”
+Neighbors: None
+
+Sentence 61: “i m grateful to all the persons i have studied the sfhs with , in particular to a. aloisi , l. angeretti , f. annibali , l. greggio , a. nota and e. sabbi .”
+Neighbors: None
+
+Sentence 62: “this work has been partially supported by the prin - inaf-2005 .”
+Neighbors: None
+
+Sentence 63: “aloisi , a. , tosi , m. , & greggio , l. 1999 , aj , 118 , 302 aloisi , a. , van der marel , r.p . , mack , j. , leitherer , c. , sirianni , m. , & tosi , m. 2005 , aj , 631 , l45 angeretti , l. , tosi , m. , greggio , l. , sabbi , e. , aloisi , a. , & leitherer , c. 2005 , aj , 129 , 2203 annibali , f. , greggio , l. , tosi , m. , aloisi , a. , & leitherer , c. 2003 , aj , 126 , 2752 aparicio , a. , & gallart , c. 2004 , aj , 128 , 1465 babul a. & ferguson , h.c .”
+Neighbors: Sentence 87, 105
+
+Sentence 64: “1996 , apj , 458 , 100 bertelli , g. , mateo , m. , chiosi , c. , & bressan , a. 1992 , apj , 388 , 400 brown , t.m . ,”
+Neighbors: Sentence 73, 75, 87
+
+Sentence 65: “ferguson , h.c . ,”
+Neighbors: None
+
+Sentence 66: “smith , e. , kimble , r.a . ,”
+Neighbors: None
+
+Sentence 67: “sweigart , a.v .”
+Neighbors: None
+
+Sentence 68: “, renzini , a. , rich , r.m . , vandenberg , d.a .”
+Neighbors: None
+
+Sentence 69: “2002 , apj , 592 , l17 cole , a.a . ,”
+Neighbors: Sentence 70, 101
+
+Sentence 70: “2007 , apj , 659 , l17 cole , a.a.,tolstoy , e. , gallagher , j.s .”
+Neighbors: Sentence 69, 76, 98
+
+Sentence 71: “, smecker - hane , t.a .”
+Neighbors: None
+
+Sentence 72: “2005 , aj,129 , 1465 crone , m.m . , schulte - ladbeck , r.e . ,”
+Neighbors: Sentence 74, 83, 85, 91, 93, 95, 105
+
+Sentence 73: “hopp , u. , greggio , l. 2000 , apj , 545 , l31 crone , m.m .”
+Neighbors: Sentence 64, 75, 84, 85, 86, 92, 93
+
+Sentence 74: “, schulte - ladbeck , r.e . ,”
+Neighbors: Sentence 72, 83, 91, 93, 96
+
+Sentence 75: “greggio , l. , hopp , u. , 2002 , apj , 567 , 258 dohm - palmer , r.c . , skillman , e.d . ,”
+Neighbors: Sentence 64, 73, 77, 85, 86, 92
+
+Sentence 76: “gallagher , j.s . , tolstoy , e. , mateo , m. , dufour , r.j . ,”
+Neighbors: Sentence 70, 79, 100
+
+Sentence 77: “saha , a. , hoessel , j. , chiosi , c. 1998 , aj , 116 , 1227 dohm - palmer , r.c . ,”
+Neighbors: Sentence 75, 100
+
+Sentence 78: “skillman , e.d . ,”
+Neighbors: Sentence 97
+
+Sentence 79: “mateo , m. , saha , a. , dolphin , a. , tolstoy , e. , gallagher , j.s . , cole , a.a .”
+Neighbors: Sentence 76, 100
+
+Sentence 80: “, 2002 , aj , 123 , 813 dolphin , a.e .”
+Neighbors: Sentence 95
+
+Sentence 81: “et al . , 2003 ,”
+Neighbors: None
+
+Sentence 82: “aj , 126 , 187 drozdovsky , i.o .”
+Neighbors: Sentence 94
+
+Sentence 83: “, schulte - ladbeck , r.e . ,”
+Neighbors: Sentence 72, 74, 91, 93, 96
+
+Sentence 84: “hopp , u. , crone , m.m .”
+Neighbors: Sentence 73, 86, 92
+
+Sentence 85: “, greggio , l. 2001 , apj 551 , l135 drozdovsky , i.o . , schulte - ladbeck , r.e .”
+Neighbors: Sentence 72, 73, 75, 93
+
+Sentence 86: “; hopp , u. , greggio , l. , crone , m.m .”
+Neighbors: Sentence 73, 75, 84, 92, 93
+
+Sentence 87: “2002 , aj , 124 , 811 fagotto , f. , bressan , a. , bertelli , g. , chiosi , c. 1994 , a&as , 105 , 39 ferraro , f. r. , fusi pecci , f. , tosi , m. , buonanno , r. 1989 , mnras , 241 , 433 gallart , c. , aparicio , a. , bertelli , g. , chiosi , c. 1996 aj , 112 , 1950 greggio , l. , tosi , m. , clampin , m. , de marchi , g. , leitherer , c. , nota , a. , sirianni , m. 1998 apj , 504 , 725 harris , j. , & zaritsky , d. , 2004 , aj , 127 , 153 lynds , r. , tolstoy , e. , oneil .”
+Neighbors: Sentence 63, 64
+
+Sentence 88: “, e.j.jr . , hunter , d.a . 1998 aj , 116 , 146 marconi , g. , tosi , m. , greggio , l. , focardi , p. 1995”
+Neighbors: Sentence 104
+
+Sentence 89: “, aj , 109 , 173 momany , y. , et al . 2005 , a&a , 439 , 111 nota et al .”
+Neighbors: None
+
+Sentence 90: “2006 , apj , 640 , l29 sabbi et al .”
+Neighbors: None
+
+Sentence 91: “2007 , aj , 133 , 44 schulte - ladbeck , r.e . ,”
+Neighbors: Sentence 72, 74, 83, 93
+
+Sentence 92: “hopp , u. , greggio , l. , crone , m.m .”
+Neighbors: Sentence 73, 75, 84, 86, 93
+
+Sentence 93: “2000 aj , 120 , 1713 schulte - ladbeck , r.e . , hopp , u. , greggio , l. , crone , m.m .”
+Neighbors: Sentence 72, 73, 74, 83, 85, 86, 91, 92
+
+Sentence 94: “, drozdovsky , i.o .”
+Neighbors: Sentence 82
+
+Sentence 95: “2001 aj , 121 , 3007 seiden , p.e . ,”
+Neighbors: Sentence 72, 80
+
+Sentence 96: “schulman , l.s . ,”
+Neighbors: Sentence 74, 83
+
+Sentence 97: “gerola , h. 1979 , apj , 232 , 709 skillman , e.d . & gallart , c. 2002 , asp conf.ser . , 274 , 535 skillman , e.d . ,”
+Neighbors: Sentence 78
+
+Sentence 98: “tolstoy , e. , cole , a.a . ,”
+Neighbors: Sentence 70, 103
+
+Sentence 99: “dolphin , a.e .”
+Neighbors: None
+
+Sentence 100: “, saha , a. , gallagher , j.j . , dohm - palmer , r.c . , mateo , m. , 2003 , apj , 596 , 253 smecker - hane , t.a . ,”
+Neighbors: Sentence 76, 77, 79, 102
+
+Sentence 101: “cole , a.a .”
+Neighbors: Sentence 69
+
+Sentence 102: “, gallagher , j.s.iii ; , stetson , p.b .”
+Neighbors: Sentence 100
+
+Sentence 103: “2002 apj , 566 , 239 tolstoy , e. 1996 apj , 462 , 684 tolstoy , e. , venn , k.a . , shetrone , m. , primas , f. , hill , v. , kaufer , a. , szeifert , t. 2003 aj , 125 , 707 tosi , m. 2007 , in from stars to galaxies , a. vallenari , r. tantalo , l. portinari , & a. moretti eds , asp conf.ser . in press ,”
+Neighbors: Sentence 98
+
+Sentence 104: “astro - ph/0701138 tosi , m. , aloisi , a. , mack , j. , maio , m. 2006 , in iau symp.235 , in press , astro - ph/0609659 tosi , m. , greggio , l. , annibali , f. 2002 , asp conf.ser . , 274 , 529 tosi , m. , greggio , l. , marconi , g. , focardi , p. 1991”
+Neighbors: Sentence 88
+
+Sentence 105: “, aj , 102 , 951 tosi , m. , sabbi , e. , bellazzini , m. , aloisi , a. , greggio , l. , leitherer , c. , montegriffo , p. 2001 , aj , 122 , 127 vallenari , a. , schmidtobreick , l. , & bomans , d.j . 2005 , a&a , 435 , 821”
+Neighbors: Sentence 63, 72
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

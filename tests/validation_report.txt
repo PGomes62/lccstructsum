@@ -1,0 +1,11 @@
+test_aggregate (test_pipeline.TestPipeline.test_aggregate) ... ok
+test_appendix_a (test_pipeline.TestPipeline.test_appendix_a) ... ok
+test_cohort (test_pipeline.TestPipeline.test_cohort) ... ok
+test_mock_resume_and_invalid_response (test_pipeline.TestPipeline.test_mock_resume_and_invalid_response) ... ok
+test_parse (test_pipeline.TestPipeline.test_parse) ... ok
+test_threshold_strict (test_pipeline.TestPipeline.test_threshold_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.656s
+
+OK

@@ -1,0 +1,516 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Sentence List:
+Sentence 1: “the antarctic neutrino telescope amanda  @xcite and the future km@xmath0 icecube  @xcite are designed to observe high - energy neutrinos from astrophysical sources .”
+
+Sentence 2: “the ice is instrumented with photomultipliers to pick up the cherenkov light from secondary charged particles . in order to reach the large volume needed to detect the expected small fluxes at high energies ,”
+
+Sentence 3: “the density of optical modules is far too sparse to measure , for example , solar neutrinos .”
+
+Sentence 4: “however , it has been recognized for a long time that these instruments can detect a supernova ( sn ) neutrino burst because the cherenkov glow of the ice can be identified as time - correlated noise among all phototubes  @xcite .”
+
+Sentence 5: “this approach has been used by amanda to exclude the occurrence of a galactic sn over a recent observation period  @xcite .    for amanda”
+
+Sentence 6: “the physics potential of a possible sn observation is essentially limited to its detection , notably in the context of the supernova early warning system ( snews ) that would alert the astronomical community several hours before the optical explosion  @xcite . for the future icecube with 4800 optical modules”
+
+Sentence 7: “, however , the number of detected cherenkov photons would be of order @xmath2 and thus so large that several interesting physics questions could be addressed in earnest .”
+
+Sentence 8: “the observed quantity is the number of cherenkov photons caused by the sn neutrinos as a function of time , i.e.  a measure of the energy deposited by the neutrinos in the ice .”
+
+Sentence 9: “therefore , the information about the sn signal is far more limited than what can be extracted from a high - statistics observation in super - kamiokande or other low - energy experiments that detect individual events .”
+
+Sentence 10: “however , galactic sne are so rare , perhaps a few per century , that the chances of observing one depend crucially on the long - term stability of the neutrino observatories .”
+
+Sentence 11: “once icecube has been built it may well operate for several decades , backing up the low - energy experiments . besides the detection and associated early warning one could measure important details of the neutrino light - curve , for example the existence and duration of the initial sn accretion phase , the overall duration of the cooling phase , and so forth . such an observation would provide a plethora of astrophysically valuable information”
+
+Sentence 12: “.    however , from the perspective of neutrino physics a _ simultaneous _ observation in both icecube and another large detector such as super - kamiokande or hyper - kamiokande would be especially useful .”
+
+Sentence 13: “assuming that the neutrinos have traversed significantly different paths through the earth , the two signals could well show measurable differences caused by neutrino oscillations in matter  .”
+
+Sentence 14: “as this earth effect shows up only for certain combinations of neutrino mixing parameters , a dual observation may well distinguish , for example , between the normal and inverted neutrino mass hierarchy .”
+
+Sentence 15: “it is well known that observing sn neutrinos with two or more detectors with different earth - crossing lengths is extremely useful , but icecube s potential has not been explored in this context . with all the low - energy observatories being in the northern hemisphere , icecube s location in antarctica is uniquely complementary for this purpose .”
+
+Sentence 16: “any oscillation signature depends on the small flavor - dependent differences between the fluxes and spectra at the source .”
+
+Sentence 17: “if these differences were as large as had been assumed until recently there would be little question about icecube s usefulness for co - detecting the earth effect . however , a more systematic study of the flavor - dependence of the sn neutrino fluxes and spectra reveals that these differences are more subtle , although by no means negligible  @xcite”
+
+Sentence 18: “. we evaluate icecube s potential as a co - detector from the perspective of these `` pessimistic '' assumptions about the primary fluxes and spectra .”
+
+Sentence 19: “this paper is organized as follows . in sec .”
+
+Sentence 20: “[ at - icecube ] , we show that the neutrino signal from a galactic supernova can be measured at icecube with a sub - percent statistical precision . in sec .”
+
+Sentence 21: “[ earth - effects ] , we calculate the earth matter effects on this signal and illustrate that it is possible to detect them in conjunction with another high statistics experiment .”
+
+Sentence 22: “sec .  [ concl ] concludes .”
+
+Sentence 23: “the sn neutrinos streaming through the antarctic ice interact according to @xmath3 and some other less important reactions .”
+
+Sentence 24: “the positrons , in turn , emit cherenkov light that is picked up by the optical modules ( oms ) frozen into the ice . while the expected number of detected photons per om was calculated in refs .”
+
+Sentence 25: “@xcite , we revisit their estimate for two reasons .”
+
+Sentence 26: “first , the sn signal was directly scaled to the historical sn  1987a observation in kamiokande  ii so that the exact assumptions about the neutrino flux are not directly apparent .”
+
+Sentence 27: “second , the expected number of cherenkov photons detected by one om was based on estimating an effective ice volume seen by one  om . however , it is much simpler to work in the opposite direction and start with the homogeneous and isotropic cherenkov glow of the ice caused by the sn neutrinos .”
+
+Sentence 28: “the om is immersed in this diffuse bath of photons and picks up a number corresponding to its angular acceptance and quantum efficiency .”
+
+Sentence 29: “as a first simplification we limit ourselves to the signal caused by the inverse @xmath4 reaction @xmath3 .”
+
+Sentence 30: “the @xmath5 fluence ( time - integrated flux ) at earth is @xmath6 we define the `` sn fudge factor '' as @xmath7 where @xmath8 is the total energy leaving the sn in the form of @xmath5 after flavor oscillations have been included , @xmath9 is the average @xmath5 energy , and @xmath10 the distance .”
+
+Sentence 31: “the energy deposited in the ice per target proton is @xmath11 . for the inverse @xmath4 cross section we ignore weak - magnetism and”
+
+Sentence 32: “recoil corrections and also the difference between @xmath5 and positron energy so that  @xcite @xmath12 for the neutrino flux of each neutrino and anti - neutrino species we assume a distribution of the form  @xcite @xmath13\,,\ ] ] where @xmath14 is the average energy , @xmath15 a parameter that typically takes on values 2.55 depending on the flavor and the phase of neutrino emission , and @xmath16 the overall flux at the detector in units of @xmath17 .”
+
+Sentence 33: “this distribution implies @xmath18 altogether we thus find @xmath19 with @xmath20 this fudge factor can also be taken to include deviations from the simplified energy dependence of the cross section and deviations from the assumed spectral shape .”
+
+Sentence 34: “the cherenkov angle for photon emission by a charged particle is @xmath21 where @xmath22 is the medium s refractive index and @xmath4 the particle s velocity . with @xmath23 for ice , neglecting the @xmath24-dependence , and @xmath25 we have @xmath26 .”
+
+Sentence 35: “a particle with unit charge produces cherenkov photons per unit path length and per unit wavelength band according to @xmath27 where @xmath28 is the fine - structure constant .”
+
+Sentence 36: “assuming that @xmath22 and thus @xmath29 are independent of wavelength we integrate over @xmath24 and find @xmath30 taking the useful wavelength range to be 300600  nm this translates into 319 photons per cm pathlength . taking the positron mean free path to be 12  cm for an energy of 20  mev , and taking it to be proportional to its energy , the number of useful cherenkov photons per deposited neutrino energy is @xmath31 with yet another fudge factor @xmath32 .”
+
+Sentence 37: “the density of ice is @xmath33 , corresponding to about @xmath34 proton targets .”
+
+Sentence 38: “therefore , the sn neutrinos produce @xmath35 useful cherenkov photons per unit volume of ice .”
+
+Sentence 39: “multiplying this number with the speed of light and dividing by @xmath36 gives us the resulting diffuse photon flux in units of @xmath37 .”
+
+Sentence 40: “however , the average lifetime of these photons is @xmath38 with @xmath39 the absorption length .”
+
+Sentence 41: “therefore , the neutrino - induced photon fluence is found by multiplying the flux with @xmath38 , @xmath40 where @xmath41 .”
+
+Sentence 42: “the number of events produced by this fluence in a given om depends on the average quantum efficiency taken to be @xmath42 .”
+
+Sentence 43: “in addition , it depends on the angular acceptance , i.e.  the effective photo cathode detection area @xmath43 times the angular acceptance range @xmath44 . therefore , in one om we expect @xmath45 with @xmath46 this result is independent of the presence of bubbles in the ice that scatter the photons .”
+
+Sentence 44: “the cherenkov glow of the ice represents an isotropic and homogeneous distribution that is not changed by elastic scattering .      in order to compare our result with the one derived in ref .”
+
+Sentence 45: “@xcite we need to translate their assumptions into our fudge factors .”
+
+Sentence 46: “the @xmath5 distribution was taken to follow a fermi - dirac spectrum with @xmath47  mev , implying @xmath48  mev .”
+
+Sentence 47: “the distance of the sn was taken to be 10  kpc , and the total energy release was scaled to the kamiokande  ii signal for sn  1987a . with our choice of the @xmath4”
+
+Sentence 48: “cross section these assumptions correspond to @xmath49  erg , i.e.  to @xmath50 .”
+
+Sentence 49: “these authors also used a quadratic energy dependence of the cross section . integrating over their fermi - dirac spectrum they effectively used @xmath51 .”
+
+Sentence 50: “further , they assumed 3000 useful cherenkov photons for 20  mev deposited energy , i.e.  effectively @xmath52 .”
+
+Sentence 51: “for the absorption length they used 300  m , i.e.  @xmath53 . finally , they assumed a quantum efficiency of 25% , a cathode area of 280  @xmath54 , and an acceptance range of @xmath55 , i.e.@xmath56 .”
+
+Sentence 52: “altogether , we find for these assumptions @xmath57 per om .”
+
+Sentence 53: “this compares with 273 in ref .”
+
+Sentence 54: “@xcite , i.e.  our result is larger by a factor  1.5 .”
+
+Sentence 55: “the result in ref .”
+
+Sentence 56: “@xcite was backed up by a detailed monte carlo treatment of the production and propagation of cherenkov photons in the amanda detector .”
+
+Sentence 57: “therefore , the difference may well relate to details of the om acceptance and wavelength - dependent quantum efficiency and photon propagation .”
+
+Sentence 58: “many of these details will be different in icecube where 10  inch photomultiplier tubes and different regions of ice will be used .”
+
+Sentence 59: “detailed values for the detector - dependent fudge factors must be determined specifically for icecube once it has been built .”
+
+Sentence 60: “the main difference between the assumptions in ref .”
+
+Sentence 61: “@xcite and our estimate is the absorption length . when using amanda as a sn observatory a realistic value was taken to be around 100  m  @xcite .”
+
+Sentence 62: “the vast difference between these estimates is that the former was based on the measured absorption length in a dust - free region of the ice . for our further estimates”
+
+Sentence 63: “we stick to 100  m as a conservative assumption .      in our derivation”
+
+Sentence 64: “we have used the time - integrated neutrino flux , amounting to the assumption of a stationary situation .”
+
+Sentence 65: “the absorption time for photons is very small , @xmath58 .”
+
+Sentence 66: “the sn signal will vary on time scales exceeding 10  ms .”
+
+Sentence 67: “therefore , the cherenkov glow of the ice follows the time - variation of the sn signal without discernible inertia .”
+
+Sentence 68: “hence one may replace the neutrino fluence with a time - dependent flux and @xmath59 with an event rate @xmath60 .”
+
+Sentence 69: “moreover , for our further discussion it will be useful to consolidate our fudge - factors into one describing the detector response , and others characterizing the neutrino flux .”
+
+Sentence 70: “therefore , we summarize our prediction for the event rate per om in the form @xmath61 where @xmath62 is the @xmath5 luminosity after flavor oscillations and @xmath63 here , @xmath64 also includes corrections for the energy dependence of the @xmath4 cross section .”
+
+Sentence 71: “we stress that our simple estimate of the counting rate primarily serves the purpose of determining its magnitude relative to the background .”
+
+Sentence 72: “the important feature is that the signal relative to the background can be determined with a good statistical precision . of course , for an absolute detector calibration a detailed modeling would be necessary . for our present purpose , however , even an uncertainty of several 10% in our estimated counting rate is irrelevant .”
+
+Sentence 73: “icecube will have 4800  oms so that one expects a total event number of @xmath65 , taking all fudge factors to be unity .”
+
+Sentence 74: “assuming a background counting rate of 300  hz per om over as much as 10  s this compares with a background rate of @xmath66 .”
+
+Sentence 75: “assuming poisson fluctuations , the uncertainty of this number is @xmath67 , i.e.  0.25% of the sn signal .”
+
+Sentence 76: “therefore , one can determine the sn signal with a statistical sub - percent precision , ignoring for now problems of absolute detector calibration .    in order to illustrate the statistical power of icecube to observe a sn signal we use two different numerical sn simulations .”
+
+Sentence 77: “the first was performed by the livermore group  @xcite that involves traditional input physics for mu- and tau - neutrino interactions and a flux - limited diffusion scheme for treating neutrino transport .”
+
+Sentence 78: “the great advantage of this simulation is that it covers the full evolution from infall over the explosion to the kelvin - helmholtz cooling phase of the newly formed neutron star .”
+
+Sentence 79: “we show the livermore @xmath5 and @xmath68 lightcurves in fig  [ fig : simulations ] ( left panels ) . here and in the following”
+
+Sentence 80: “we take @xmath68 to stand for either @xmath69 or @xmath70 .”
+
+Sentence 81: “apart from very small differences the sn fluxes and spectra are thought to be equal for @xmath71 , @xmath72 , @xmath69 , and @xmath70 .”
+
+Sentence 82: “our second simulation was performed with the garching code  @xcite .”
+
+Sentence 83: “it includes all relevant neutrino interaction rates , including nucleon bremsstrahlung , neutrino pair processes , weak magnetism , nucleon recoils , and nuclear correlation effects .”
+
+Sentence 84: “the neutrino transport part is based on a boltzmann solver .”
+
+Sentence 85: “the neutrino - radiation hydrodynamics program allows one to perform spherically symmetric as well as multi - dimensional simulations .”
+
+Sentence 86: “the progenitor model is a 15@xmath73 star with a @xmath74 iron core .”
+
+Sentence 87: “the period from shock formation to 468  ms after bounce was evolved in two dimensions .”
+
+Sentence 88: “the subsequent evolution of the model is simulated in spherical symmetry . at 150”
+
+Sentence 89: “ms the explosion sets in , although a small modification of the boltzmann transport was necessary to allow this to happen  @xcite .”
+
+Sentence 90: “unmanipulated full - scale models with an accurate treatment of the microphysics currently do not obtain explosions  @xcite .”
+
+Sentence 91: “this run will be continued beyond the current epoch of 750  ms post bounce ; we here use the preliminary results currently available  @xcite .”
+
+Sentence 92: “we show the garching @xmath5 and @xmath68 lightcurves in fig  [ fig : simulations ] ( right panels ) .”
+
+Sentence 93: “we take the livermore simulation to represent traditional predictions for flavor - dependent sn neutrino fluxes and spectra that were used in many previous discussions of sn neutrino oscillations .”
+
+Sentence 94: “the garching simulation is taken to represent a situation when the @xmath68 interactions are more systematically included so that the flavor - dependent spectra and fluxes are more similar than had been assumed previously  @xcite .”
+
+Sentence 95: “we think it is useful to juxtapose the icecube response for both cases .”
+
+Sentence 96: “another difference is that in livermore the accretion phase lasts longer .”
+
+Sentence 97: “since the explosion mechanism is not finally settled , it is not obvious which case is more realistic .”
+
+Sentence 98: “moreover , there could be differences between different sne .”
+
+Sentence 99: “the overall features are certainly comparable between the two simulations .    in fig .”
+
+Sentence 100: “[ fig : simulationsicecube ] we show the expected counting rates in icecube on the basis of eq .”
+
+Sentence 101: “( [ eq : rateprediction ] ) for an assumed distance of 10  kpc and 4800 oms for the livermore ( left ) and garching ( right ) simulations .”
+
+Sentence 102: “we also show this signal in 50  ms bins where we have added noise from a background of 300  hz per om .”
+
+Sentence 103: “the baseline is at the average background rate so that negative counts correspond to downward background fluctuations .”
+
+Sentence 104: “one could easily identify the existence and duration of the accretion phase and thus test the standard delayed - explosion scenario .”
+
+Sentence 105: “one could also measure the overall duration of the cooling phase and thus exclude the presence of significant exotic energy losses .”
+
+Sentence 106: “therefore , many of the particle - physics limits based on the sn  1987a neutrinos  @xcite could be supported with a statistically serious signal .”
+
+Sentence 107: “if the sn core were to collapse to a black hole after some time , the sudden turn - off of the neutrino flux could be identified . in short ,”
+
+Sentence 108: “when a galactic sn occurs , icecube is a powerful stand - alone neutrino detector , providing us with a plethora of information that is of fundamental astrophysical and particle - physics interest .”
+
+Sentence 109: “in addition , icecube is extremely useful as a co - detector with another high - statistics observatory to measure neutrino oscillation effects , a topic that we now explore .”
+
+Sentence 110: “neutrino oscillations are now firmly established by measurements of solar and atmospheric neutrinos and the kamland and k2k long - baseline experiments  .”
+
+Sentence 111: “evidently the weak interaction eigenstates @xmath75 , @xmath71 and  @xmath72 are non - trivial superpositions of three mass eigenstates @xmath76 , @xmath77 and  @xmath78 , @xmath79 where @xmath80 is the leptonic mixing matrix that can be written in the canonical form @xmath81 here @xmath82 and @xmath83 etc . , and @xmath84 is a phase that can lead to cp - violating effects , that are , however , irrelevant for sn neutrinos .”
+
+Sentence 112: “the mass squared differences relevant for the atmospheric and solar neutrino oscillations obey a hierarchy @xmath85 .”
+
+Sentence 113: “this hierarchy , combined with the observed smallness of the angle @xmath86 at chooz @xcite implies that the atmospheric neutrino oscillations essentially decouple from the solar ones and each of these is dominated by only one of the mixing angles .”
+
+Sentence 114: “the atmospheric neutrino oscillations are controlled by @xmath87 that may well be maximal ( 45@xmath88 ) .”
+
+Sentence 115: “the solar case is dominated by @xmath89 , that is large but not maximal . from a global 3-flavor analysis of all data”
+
+Sentence 116: “one finds the 3@xmath90 ranges for the mass differences @xmath91 and mixing angles summarized in table  [ tab : mixingparameters ] .”
+
+Sentence 117: “@lll observation&mixing angle&@xmath92 [ mev@xmath93 + sun , kamland & @xmath94 27@xmath8842@xmath88 & @xmath95 55190 + atmosphere , k2k & @xmath96 32@xmath8860@xmath88 & @xmath97 14006000 + chooz & @xmath98 & @xmath99 +    a sn core is essentially a neutrino blackbody source , but small flavor - dependent differences of the fluxes and spectra remain .”
+
+Sentence 118: “we denote the fluxes of @xmath100 and @xmath101 at earth that would be observable in the absence of oscillations by @xmath102 and @xmath103 , respectively . in the presence of oscillations”
+
+Sentence 119: “a @xmath5 detector actually observes @xmath104 f_x^0\ , , \label{fedbar}\ ] ] where @xmath105 is the @xmath5 survival probability after propagation through the sn mantle and perhaps part of the earth before reaching the detector .”
+
+Sentence 120: “a significant modification of the survival probability due to the propagation through the earth appears only for those combinations of neutrino mixing parameters shown in table  [ tab : earthcases ] .”
+
+Sentence 121: “the earth matter effect depends strongly on two parameters , the sign of @xmath106 and the value of @xmath107  @xcite .”
+
+Sentence 122: “the `` normal hierarchy '' corresponds to @xmath108 , i.e.  @xmath109 , whereas the `` inverted hierarchy '' corresponds to @xmath110 , i.e.@xmath111 .”
+
+Sentence 123: “note that the presence or absence of the earth effect discriminates between values of @xmath112 less or greater than @xmath113 , i.e.  @xmath86 less or larger than about @xmath114 .”
+
+Sentence 124: “thus , the earth effect is sensitive to values of @xmath86 that are much smaller than the current limit .”
+
+Sentence 125: “@lll 13-mixing&normal hierarchy&inverted hierarchy + @xmath115&@xmath75 and @xmath5 & @xmath75 and @xmath5 + @xmath116&@xmath5&@xmath75 +    let us consider those scenarios where the mass hierarchy and the value of @xmath86 are such that the earth effect appears for @xmath5 . in such cases the @xmath5 survival probability @xmath105 is given by @xmath117 where the energy dependence of all quantities will always be implicit .”
+
+Sentence 126: “here @xmath118 is the mixing angle between @xmath100 and @xmath119 in earth matter while @xmath120 is the mass squared difference between the two anti - neutrino mass eigenstates @xmath121 and @xmath119 in units of @xmath122ev@xmath123 , @xmath124  is the distance traveled through the earth in units of 1000  km , and @xmath125 is the neutrino energy in mev .”
+
+Sentence 127: “we have assumed a constant matter density inside the earth , which is a good approximation for @xmath126 , i.e.  as long as the neutrinos do not pass through the core of the earth .      in order to calculate the extent of the earth effect for icecube”
+
+Sentence 128: “, we will assume that the relevant mixing parameters are @xmath127 and @xmath128 .”
+
+Sentence 129: “we further assume that the source spectra are given by the functional form eq .”
+
+Sentence 130: “( [ eq : spectralform ] ) .”
+
+Sentence 131: “the values of the parameters @xmath15 and @xmath129 for both the @xmath100 and @xmath68 spectra are in general time dependent .    in fig .”
+
+Sentence 132: “[ fig : exampleeartheffect ] we show the variation of the expected icecube signal with earth - crossing length @xmath124 for the two sets of parameters detailed in table  [ tab : examplecases ] .”
+
+Sentence 133: “the first could be representative of the accretion phase , the second of the cooling signal .”
+
+Sentence 134: “we use the two - density approximation for the earth density profile , where the core has a density of @xmath130 and a radius of 3500  km , while the density of the earth mantle was taken to be @xmath131 .”
+
+Sentence 135: “we observe that for short distances , corresponding to near - horizontal neutrino trajectories , the signal varies strongly with @xmath124 . between about 3,000 and 10,500  km”
+
+Sentence 136: “it reaches an asymptotic value that we call the `` asymptotic mantle value . '' for case  ( a ) , this value corresponds to about 1.5% depletion of the signal , whereas for  ( b ) it corresponds to about 6.5% depletion .”
+
+Sentence 137: “@llllllll example&phase&@xmath9 & @xmath132 & @xmath133&@xmath134 & @xmath135 & asymptotic + & & [ mev]&[mev]&&&&earth effect + ( a)&accretion&15&17&4&3&1.5&@xmath136% + ( b)&cooling & 15&18&3&3&0.8&@xmath137% +    beyond an earth - crossing length of @xmath13810,500  km , the neutrinos have to cross the earth core with another large jump in density .”
+
+Sentence 138: “the core effects change the asymptotic mantle value by @xmath139% as can be seen in fig .”
+
+Sentence 139: “[ fig : exampleeartheffect ] .”
+
+Sentence 140: “we neglect the core effects in the following analysis , and the `` asymptotic value '' always refers to the asymptotic mantle value .”
+
+Sentence 141: “for the largest part of the sky the earth effect either appears with this asymptotic value ( `` neutrinos coming from below '' ) , or it does not appear at all ( `` neutrinos from above '' ) .”
+
+Sentence 142: “therefore , we now focus on the asymptotic value and study how the signal modification depends on the assumed flux parameters . in table”
+
+Sentence 143: “[ tab : asymptotic1 ] we show the signal modification for @xmath140 , @xmath141 , and @xmath142 as a function of @xmath132 and the flux ratio @xmath135 . in table”
+
+Sentence 144: “[ tab : asymptotic2 ] we show the same with @xmath143 .”
+
+Sentence 145: “the results are shown in the form of contour plots in fig .”
+
+Sentence 146: “[ fig : cont ] .”
+
+Sentence 147: “@lllllll flux ratio & + @xmath135 & 15&16&17&18&19&20 + 2.0 & 1.026 & 1.014 & 1.002 & 0.988 & 0.974 & 0.960 + 1.9 & 1.023 & 1.011 & 0.999 & 0.985 & 0.971 & 0.956 + 1.8 & 1.021 & 1.009 & 0.995 & 0.982 & 0.967 & 0.952 + 1.7 & 1.018 & 1.005 & 0.992 & 0.978 & 0.963 & 0.948 + 1.6 & 1.015 & 1.002 & 0.988 & 0.974 & 0.959 & 0.944 + 1.5 & 1.012 & 0.998 & 0.984 & 0.969 & 0.954 & 0.939 + 1.4 & 1.008 & 0.994 & 0.980 & 0.965 & 0.949 & 0.934 + 1.3 & 1.004 & 0.990 & 0.975 & 0.960 & 0.944 & 0.928 + 1.2 & 1.000 & 0.985 & 0.970 & 0.954 & 0.938 & 0.922 + 1.1 & 0.995 & 0.980 & 0.964 & 0.948 & 0.932 & 0.915 + 1.0 & 0.989 & 0.974 & 0.957 & 0.941 & 0.925 & 0.908 + 0.9 & 0.983 & 0.967 & 0.950 & 0.934 & 0.917 & 0.901 + 0.8 & 0.976 & 0.959 & 0.942 & 0.925 & 0.909 & 0.892 + 0.7 & 0.967 & 0.950 & 0.933 & 0.916 & 0.899 & 0.883 + 0.6 & 0.958 & 0.940 & 0.923 & 0.906 & 0.889 & 0.873 + 0.5 & 0.946 & 0.928 & 0.911 & 0.894 & 0.877 & 0.862 +    @lllllll flux ratio & + @xmath135 & 15&16&17&18&19&20 + 2.0 & 1.036 & 1.024 & 1.012 & 1.000 & 0.986 & 0.972 + 1.9 & 1.033 & 1.022 & 1.010 & 0.996 & 0.983 & 0.968 + 1.8 & 1.031 & 1.019 & 1.006 & 0.993 & 0.979 & 0.964 + 1.7 & 1.028 & 1.016 & 1.003 & 0.989 & 0.975 & 0.960 + 1.6 & 1.025 & 1.013 & 0.999 & 0.985 & 0.971 & 0.955 + 1.5 & 1.022 & 1.009 & 0.995 & 0.981 & 0.966 & 0.951 + 1.4 & 1.019 & 1.005 & 0.991 & 0.976 & 0.961 & 0.945 + 1.3 & 1.015 & 1.001 & 0.986 & 0.971 & 0.955 & 0.940 + 1.2 & 1.010 & 0.996 & 0.981 & 0.965 & 0.949 & 0.933 + 1.1 & 1.006 & 0.991 & 0.975 & 0.959 & 0.943 & 0.927 + 1.0 & 1.000 & 0.985 & 0.969 & 0.952 & 0.936 & 0.919 + 0.9 & 0.994 & 0.978 & 0.961 & 0.945 & 0.928 & 0.911 + 0.8 & 0.986 & 0.970 & 0.953 & 0.936 & 0.919 & 0.903 + 0.7 & 0.978 & 0.961 & 0.944 & 0.926 & 0.910 & 0.893 + 0.6 & 0.968 & 0.950 & 0.933 & 0.916 & 0.899 & 0.882 + 0.5 & 0.956 & 0.938 & 0.920 & 0.903 & 0.886 & 0.870 +    even for mildly different fluxes or spectra the signal modification is several percent , by far exceeding the statistical uncertainty of the icecube signal , although the _ absolute _ calibration of icecube may remain uncertain to within several percent .”
+
+Sentence 148: “however , the signal modification will vary with time during the sn burst . during”
+
+Sentence 149: “the early accretion phase that is expected to last for a few 100  ms and corresponds to a significant fraction of the overall signal , the @xmath68 flux may be almost a factor of 2 smaller than the @xmath5 flux , but it will be slightly hotter and less pinched  @xcite .”
+
+Sentence 150: “this corresponds to case  ( a ) above ; it is evident from fig .”
+
+Sentence 151: “[ fig : exampleeartheffect ] and table  [ tab : asymptotic1 ] that this implies that the earth effect is very small . during the kelvin - helmholtz cooling phase the flux ratio is reversed with more @xmath68 being emitted than @xmath5 , but still with the same hierarchy of energies .”
+
+Sentence 152: “this corresponds to case  ( b ) ; in this case the earth effect could be about 6% .”
+
+Sentence 153: “this time dependence may allow one to detect the earth effect without a precise absolute detector calibration .    in order to illustrate the time dependence of the earth effect we show in fig .”
+
+Sentence 154: “[ fig : percenteffect ] the expected counting rate in icecube for both the livermore ( left panels ) and garching ( right panels ) simulations . in the upper panels we show the expected counting rate with flavor oscillations in the sn mantle , but”
+
+Sentence 155: “no earth effect ( solid lines ) , or with the asymptotic earth effect ( dashed lines ) that obtains for a large earth - crossing path .”
+
+Sentence 156: “naturally the differences are very small so that we show in the lower panels the ratio of these curves , i.e.  the expected counting rate with / without earth effect as a function of time for both livermore and garching .”
+
+Sentence 157: “while for the livermore simulation there is a large earth effect even at early times , the change from early to late times in both cases is around 45% .”
+
+Sentence 158: “therefore , the most model - independent signature is a time variation of the earth effect during the sn neutrino signal .    in order to demonstrate the statistical significance of these effects”
+
+Sentence 159: “we integrate the expected signal for both simulations separately for the accretion phase and the subsequent cooling phase ; the results are shown in table  [ tab : integratedrates ] .”
+
+Sentence 160: “for both simulations the earth effect itself and its change with time is statistically highly significant .”
+
+Sentence 161: “based on the livermore simulation , the earth effect is much more pronounced than in garching , the latter involving more up - to - date input physics for neutrino transport .”
+
+Sentence 162: “however , the _ difference _ between the earth effect during accretion and cooling is not vastly different between the two simulations . recalling that the absolute detector calibration may be very uncertain so that one has to rely on the temporal variation of the earth effect , the difference between livermore and garching becomes much smaller .”
+
+Sentence 163: “we expect that it is quite generic that the temporal change of the earth effect is a few percent of the overall counting rate .”
+
+Sentence 164: “@lrrrr & & + & & & & + integration time [ s]&00.500&0.5003&00.250&0.2500.700 + sn signal [ counts ] + no earth effect & 519,080&818,043&173,085&407,715 + asymptotic earth effect&488,093&751,137&171,310&390,252 + difference & 30,987 & 66,906 & 1,775 & 17,463 + fractional difference&@xmath144%&@xmath145%&@xmath146%&@xmath147% + background [ counts]&720,000&4,320,000&360,000&648,000 + @xmath148/signal&0.16%&0.25%&0.35%&0.20% +      one can measure the earth effect in icecube only in conjunction with another high - statistics detector . we do not attempt to simulate in detail the sn signal in this other detector but simply assume that it can be measured with a precision at least as good as in icecube .”
+
+Sentence 165: “one candidate is super - kamiokande , a water cherenkov detector that would measure around @xmath149 events from a galactic sn at a distance of 10  kpc .”
+
+Sentence 166: “therefore , the statistical precision for the total neutrino energy deposition in the water is around 1% and thus worse than in icecube .”
+
+Sentence 167: “even though super - kamiokande will measure a larger number of cherenkov photons than icecube , a single neutrino event will cause an entire cherenkov ring to be measured , i.e.  the photons are highly correlated .”
+
+Sentence 168: “therefore , in the estimated statistical @xmath150 fluctuation of the signal , the fluctuating number @xmath151 is that of the detected neutrinos . if the future hyper - kamiokande is built , its fiducial volume would be about 30 times that of super - kamiokande . in this case”
+
+Sentence 169: “the statistical signal precision exceeds that of icecube for the equivalent observable .”
+
+Sentence 170: “we denote the equivalent icecube signal measured by super- or hyper - kamiokande as @xmath152 and the icecube signal as @xmath153 .”
+
+Sentence 171: “if the distances traveled by the neutrinos before reaching these two detectors are different , the earth effect on the neutrino spectra may be different , which will reflect in the ratio @xmath154 .”
+
+Sentence 172: “of course , in the absence of the earth effect this ratio equals unity by definition .”
+
+Sentence 173: “the geographical position of icecube with respect to super- or hyper - kamiokande at a latitude of @xmath155 is well - suited for the detection of the earth effect through a combination of the signals . using fig .”
+
+Sentence 174: “[ fig : exampleeartheffect ] we can already draw some qualitative conclusions about the ratio @xmath156 .”
+
+Sentence 175: “clearly , @xmath157 if neutrinos do not travel through the earth before reaching either detector . if the distance traveled by neutrinos through the earth is more that 3000  km for both detectors , the earth effects on both @xmath152 and @xmath158 are nearly equal and their ratio stays around unity .”
+
+Sentence 176: “if the neutrinos come `` from above '' for sk and `` from below '' for icecube , or vice versa , the earth matter effect will shift this ratio from unity .    in fig .”
+
+Sentence 177: “[ fig : earthmap ] , we show contours of @xmath159 for the sn position in terms of the location on earth where the sn is at the zenith .”
+
+Sentence 178: “the map is an area preserving hammer - aitoff projection so that the sizes of different regions in the figure gives a realistic idea of the `` good '' and `` bad '' regions of the sky . in order to generate the contours we use the parameters of case  ( b ) in table  [ tab : examplecases ] so that the asymptotic suppression of the signal is about 6.5% .”
+
+Sentence 179: “the sky falls into four distinct regions depending on the direction of the neutrinos relative to either detector as described in table  [ tab : skymapregions ] .”
+
+Sentence 180: “when the neutrinos come from above for both detectors ( region  d ) there is no earth effects .”
+
+Sentence 181: “if they come from below in both ( region  c ) , the earth effect is large in both .”
+
+Sentence 182: “depending on the exact distance traveled through the earth , the event ratio can be large , but generally fluctuates around  1 . in the other regions where the neutrinos come from above for one detector and from below for the other ( regions a and  b ) the relative effect is large .”
+
+Sentence 183: “@lllll region&sky fraction & & @xmath156 + & & icecube&super - k & + a&0.35&below&above&1.070 + b&0.35&above&below&0.935 + c&0.15&below&below&fluctuations around 1 + d&0.15&above&above&1 +”
+
+Sentence 184: “for assumptions about the flavor - dependent sn neutrino fluxes and spectra that agree with state - of - the - art studies , the earth matter effect on neutrino oscillations shows up in the icecube signal of a future galactic sn on the level of a few percent .”
+
+Sentence 185: “if the icecube signal can be compared with another high - statistics signal , notably in super - kamiokande or hyper - kamiokande , the earth effect becomes clearly visible as a difference between the detectors .”
+
+Sentence 186: “as one is looking for a signal modification in the range of a few percent , the absolute detector calibration may not be good enough in one or both of the instruments .”
+
+Sentence 187: “however , for typical numerical sn simulations the effect is time dependent and most notably differs between the early accretion phase and the subsequent neutron star cooling phase .”
+
+Sentence 188: “therefore , one would have to search for a temporal variation of the relative detector signals of a few percent .”
+
+Sentence 189: “the large number of optical modules in icecube renders this task statistically possible .”
+
+Sentence 190: “in fact depending on the differences in flavor - dependent fluxes , the statistical accuracy of super - kamiokande may turn out to be the limiting factor .”
+
+Sentence 191: “this limitation is not significant for hyper - kamiokande .”
+
+Sentence 192: “the unique location of icecube in antarctica implies that for a large portion of the sky this detector sees the sn through the earth when super- and hyper - kamiokande sees it from above , or the other way round , i.e.  the chances of a relative signal difference between the detectors are large . if both detectors were to see the sn from above there would be no earth effect to detect .    assuming that the magnitude of the mixing angle @xmath86 can be established to be large in the sense of @xmath160 by a long - baseline experiment  @xcite”
+
+Sentence 193: “, observing the earth effect in sn anti - neutrinos implies the normal mass hierarchy . on the other hand ,”
+
+Sentence 194: “if @xmath161 has been established , the earth effect is unavoidable . not observing”
+
+Sentence 195: “it would imply that the primary sn neutrino fluxes and spectra are more similar than indicated by state - of - the - art numerical simulations .    if @xmath160 is known , and we do not observe the earth effect , it still does not prove the inverted mass hierarchy .”
+
+Sentence 196: “it could also mean that we do not properly understand the flavor - dependent source fluxes and spectra .”
+
+Sentence 197: “therefore , even if @xmath160 is known , our method only allows one to detect the normal mass hierarchy , it does not strictly allow one to exclude it . as far as neutrino parameters are concerned , only a positive detection of the earth effect would count for much .”
+
+Sentence 198: “of course , a normal mass hierarchy and @xmath160 is certainly a plausible scenario so that expecting a positive identification of the earth effect is not a far - fetched possibility .    in summary , even though galactic sne are rare , the anticipated longevity of icecube and the long - term neutrino program at super- or hyper - kamiokande imply that detecting the earth effect in a sn neutrino burst is certainly a distinct possibility .”
+
+Sentence 199: “this could identify the normal neutrino mass hierarchy , a daunting task at long - baseline experiments  @xcite . given the difficulty of pinning down the mass hierarchy at long - baseline experiments”
+
+Sentence 200: “, both icecube and super- or hyper - kamiokande should take all instrumental and experimental steps required to ensure the feasibility of a high - statistics simultaneous sn observation .”
+
+Sentence 201: “this work was supported , in part , by the deutsche forschungsgemeinschaft under grant no .”
+
+Sentence 202: “sfb-375 and by the european science foundation ( esf ) under the network grant no .  86 neutrino astrophysics .”
+
+Sentence 203: “we thank francis halzen and robert buras for helpful comments on an early version of this manuscript .”
+
+Sentence 204: “99        f.  halzen , j.  e.  jacobsen and e.  zas , `` possibility that high - energy neutrino telescopes could detect supernovae , '' _ phys .”
+
+Sentence 205: “d _ * 49 * , 1758 ( 1994 ) .”
+
+Sentence 206: “f.  halzen , j.  e.  jacobsen and e.  zas , `` ultra - transparent antarctic ice as a supernova detector , '' _ phys .”
+
+Sentence 207: “d _ * 53 * , 7359 ( 1996 ) [ astro - ph/9512080 ] .”
+
+Sentence 208: “j.  ahrens _ et al .”
+
+Sentence 209: “_ [ amanda collaboration ] , `` search for supernova neutrino - bursts with the amanda detector , '' _ astropart .”
+
+Sentence 210: “* 16 * , 345 ( 2002 ) [ astro - ph/0105460 ] .”
+
+Sentence 211: “k.  scholberg , `` snews : the supernova early warning system , '' astro - ph/9911359 .”
+
+Sentence 212: “snews : the supernova early warning system , http://hep.bu.edu/@xmath138snnet/    a.  s.  dighe and a.  y.  smirnov , `` identifying the neutrino mass spectrum from the neutrino burst from a supernova , '' _ phys .”
+
+Sentence 213: “d _ * 62 * , 033007 ( 2000 ) [ hep - ph/9907423 ] .”
+
+Sentence 214: “a.  s.  dighe , `` earth matter effects on the supernova neutrino spectra , '' hep - ph/0106325 . c.  lunardini and a.  y.  smirnov , `` supernova neutrinos : earth matter effects and neutrino mass spectrum , '' nucl .”
+
+Sentence 215: “b * 616 * , 307 ( 2001 ) [ hep - ph/0106149 ] . c.  lunardini and a.  y.  smirnov , `` probing the neutrino mass hierarchy and the 13-mixing with supernovae , '' hep - ph/0302033 .”
+
+Sentence 216: “k.  takahashi and k.  sato , `` earth effects on supernova neutrinos and their implications for neutrino parameters , '' _ phys .”
+
+Sentence 217: “d _ * 66 * , 033006 ( 2002 ) [ hep - ph/0110105 ] .”
+
+Sentence 218: “g.  g.  raffelt , `` mu- and tau - neutrino spectra formation in supernovae , '' _ astrophys . j. _ * 561 * , 890 ( 2001 ) [ astro - ph/0105250 ] .”
+
+Sentence 219: “r.  buras , h.  t.  janka , m.  t.  keil , g.  g.  raffelt and m.  rampp , `` electron - neutrino pair annihilation : a new source for muon and tau neutrinos in supernovae , '' _ astrophys . j. _ * 587 * , 320 ( 2003 ) [ astro - ph/0205006 ]”
+
+Sentence 220: “. m.  t.  keil , g.  g.  raffelt and h.  t.  janka , `` monte carlo study of supernova neutrino spectra formation , '' _ astrophys .”
+
+Sentence 221: “, in press ( 2003 ) [ astro - ph/0208035 ] . g.  g.  raffelt , m.  th .”
+
+Sentence 222: “keil , r.  buras , h .- t .”
+
+Sentence 223: “janka and m.  rampp , `` supernova neutrinos : flavor - dependent fluxes and spectra , '' proc”
+
+Sentence 224: “.  noon  03 ( 1014 february 2003 , kanazawa , japan ) , astro - ph/0303226 .”
+
+Sentence 225: “p.  vogel and j.  f.  beacom , `` angular distribution of neutron inverse beta decay , @xmath162 , '' _ phys .”
+
+Sentence 226: “* 60 * , 053003 ( 1999 ) [ hep - ph/9903554 ] .”
+
+Sentence 227: “t.  totani , k.  sato , h.  e.  dalhed and j.  r.  wilson , `` future detection of supernova neutrino burst and explosion mechanism , '' _ astrophys .”
+
+Sentence 228: “j. _ * 496 * , 216 ( 1998 ) [ astro - ph/9710203 ] .”
+
+Sentence 229: “m.  rampp and h .-”
+
+Sentence 230: “janka , `` radiation hydrodynamics with neutrinos : variable eddington factor method for core - collapse supernova simulations '' , _ astron .”
+
+Sentence 231: “_ * 396 * , 361 ( 2002 ) [ astro - ph/0203101 ] .”
+
+Sentence 232: “janka , r.  buras , k.  kifonidis , t.  plewa and m.  rampp , `` explosion mechanisms of massive stars '' , in : _ core collapse of massive stars _ , edited by c.l .”
+
+Sentence 233: “fryer ( kluwer academic publ . ,”
+
+Sentence 234: “dordrecht , 2003 ) [ astro - ph/0212314 ] .”
+
+Sentence 235: “r.  buras , m.  rampp , h .- t .  janka and k.  kifonidis , `` improved models of stellar core collapse and still no explosions : what is missing ? '' , _ physical review letters _ , submitted ( 2003 ) [ astro - ph/0303171 ]”
+
+Sentence 236: “. g.  g.  raffelt , `` particle physics from stars , '' _ ann .”
+
+Sentence 237: “nucl . part .”
+
+Sentence 238: “sci . _ * 49 * , 163 ( 1999 ) [ hep - ph/9903472 ] .”
+
+Sentence 239: “m.  c.  gonzalez - garcia and y.  nir , `` developments in neutrino physics , '' hep - ph/0202058 .”
+
+Sentence 240: “g.  l.  fogli , e.  lisi , a.  marrone , d.  montanino , a.  palazzo and a.  m.  rotunno , `` solar neutrino oscillation parameters after first kamland results , '' _ phys .”
+
+Sentence 241: “d _ * 67 * , 073002 ( 2003 ) [ hep - ph/0212127 ] .”
+
+Sentence 242: “j.  n.  bahcall , m.  c.  gonzalez - garcia and c.  pea - garay , `` solar neutrinos before and after kamland , '' _ jhep _ * 02 * , 009 ( 2003 ) [ hep - ph/0212147 ] .”
+
+Sentence 243: “p.  c.  de holanda and a.  y.  smirnov , `` lma msw solution of the solar neutrino problem and first kamland results , '' _ jcap _ * 02 * , 001 ( 2003 ) [ hep - ph/0212270 ] . m.  maltoni , t.  schwetz and j.  w.  valle , `` combining first kamland results with solar neutrino data , '' _ phys .”
+
+Sentence 244: “d _ * 67 * , 093003 ( 2003 ) [ hep - ph/0212129 ] .”
+
+Sentence 245: “m.  maltoni , t.  schwetz , m.  a.  tortola and j.  w.  valle , `` constraining neutrino oscillation parameters with current solar and atmospheric data , '' _ phys .”
+
+Sentence 246: “d _ * 67 * , 013011 ( 2003 ) [ hep - ph/0207227 ] .”
+
+Sentence 247: “m.  apollonio _ et al . _”
+
+Sentence 248: “[ chooz collaboration ] , `` limits on neutrino oscillations from the chooz experiment , '' _ phys .”
+
+Sentence 249: “b _ * 466 * , 415 ( 1999 ) [ hep - ex/9907037 ] . v.  d.  barger , s.  geer , r.  raja and k.  whisnant , `` exploring neutrino oscillations with superbeams , '' _ phys .”
+
+Sentence 250: “d _ * 63 * , 113011 ( 2001 ) [ hep - ph/0012017 ] .”
+
+Sentence 251: “a.  cervera , a.  donini , m.  b.  gavela , j.  j.  gomez cadenas , p.  hernandez , o.  mena and s.  rigolin , `` golden measurements at a neutrino factory , '' _ nucl .”
+
+Sentence 252: “b _ * 579 * , 17 ( 2000 ) ; erratum _ ibid . _ * 593 * , 731 ( 2001 ) [ hep - ph/0002108 ] . m.  freund , p.  huber and m.  lindner , `` systematic exploration of the neutrino factory parameter space including errors and correlations , '' _ nucl . phys .”
+
+Sentence 253: “b _ , * 615 * , 331 ( 2001 ) [ hep - ph/0105071 ] .”
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

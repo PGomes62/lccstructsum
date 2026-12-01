@@ -1,0 +1,485 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “since shapley s pioneering work @xcite , globular clusters ( gcs ) have played a key - role in our understanding of the universe and of the manner in which our galaxy formed : in the milky way they are the oldest stellar systems found , with ages in the range @xmath3 to @xmath4 gyr , so to represent tracers of the early formation history of the galaxy .”
+Neighbors: Sentence 5, 6, 7, 18, 19, 46, 78, 139
+
+Sentence 2: “+ they are the best systems to study stellar dynamics , having relaxation times smaller than their age , so that , at least in the core , stars are expected to have lost memory of their initial conditions @xcite . in the early 1980s a number of approximated numerical studies of spherical self - gravitating systems @xcite showed that the central density tends to increase dramatically over the time , so that ultimately a central power - law cusp is produced in the central region , even if these systems have an early evolutionary phase that resembles the king sequence of cluster models @xcite .”
+Neighbors: Sentence 6, 8, 15, 79, 92, 107, 139
+
+Sentence 3: “together with the slow collapse of the core , star evaporation occurs : the approach to equipartition implies that the more massive stars sink toward the center of the cluster , while lighter stars expand their orbit .”
+Neighbors: Sentence 70, 75, 89, 100, 106, 157
+
+Sentence 4: “core collapse can be halted by the presence of hard binaries which , acting as energy sources , heat the central core by 3-bodies encounters @xcite . +”
+Neighbors: None
+
+Sentence 5: “internal processes are not the only responsible of dynamical evolution in these systems : perturbations due to an external field ( in particular , shocks due to the passage through the galactic disk and to the interaction with the bulge ) can accelerate significantly the evolution of a globular cluster . indeed , it is commonly accepted that the present globular cluster population represents the survivor of an initially more numerous one , depauperated by many disruptive processes @xcite .”
+Neighbors: Sentence 1, 6, 7, 8, 16, 18, 19, 40, 44, 99, 100
+
+Sentence 6: “+ there is observational evidence that the globular cluster system ( gcs ) radial profile is less peaked than that of halo stars in our galaxy , m31 @xcite , m87 and m49 @xcite , as well as in three galaxies of the fornax cluster @xcite and of 11 elliptical galaxies @xcite .”
+Neighbors: Sentence 1, 2, 5, 7, 11, 12, 18, 19, 44, 52, 78, 79
+
+Sentence 7: “this fact leads to the hypothesis @xcite that the two systems ( halo and gcs ) originally had the same profile and that , afterwards , the gcs evolved mainly due to two complementary effects : tidal interaction with the galactic field ( which causes less concentrated clusters to disintegrate more rapidly ) and dynamical friction ( which induces massive globular clusters to decay in the central galactic region in less than @xmath5 years , see @xcite ) .”
+Neighbors: Sentence 1, 5, 6, 12, 18, 99
+
+Sentence 8: “external tidal fields have the effect of inducing the evolution of the shape of the mass function of individual clusters , because of the preferential depletion of low - mass stars @xcite as a consequence of two - body relaxation .”
+Neighbors: Sentence 2, 5, 9, 15, 19, 44, 58, 79, 89, 105, 106, 107, 134
+
+Sentence 9: “strong evidence that the tidal field plays a fundamental role in the evolution of mass functions was achieved by the discovery that their slopes correlate more strongly with the cluster location in the milky way than with the cluster metallicity @xcite .”
+Neighbors: Sentence 8, 15, 18, 19, 44, 52, 56, 58, 79, 99, 105, 106, 113
+
+Sentence 10: “+ in the last decade , many observational evidences of the interaction of gcs with the tidal field have been found .”
+Neighbors: None
+
+Sentence 11: “firstly , @xcite , using colour - magnitude selected star counts in a dozen of galactic gcs , showed that in the outer parts of these clusters the stellar surface density profiles exceeded the prediction of king models , extending also outside the tidal radius of the corresponding king model .”
+Neighbors: Sentence 6, 134
+
+Sentence 12: “other results confirmed grillmair s findings @xcite ; all these works suggest that many gcs are likely surrounded by haloes or tails , made up of stars which were tidally stripped from the system .”
+Neighbors: Sentence 6, 7
+
+Sentence 13: “this was the state of the art until the spectacular findings of two tidal tails emanating from the outer part of the palomar 5 globular cluster and covering an arc of 10 degrees on the sky , corresponding to a projected lenght of @xmath6 kpc at the distance of the cluster @xcite , obtained in the framework of the sloan digital sky survey project ( see also _ http://www.sdss.org_ ) .”
+Neighbors: Sentence 14, 15, 52
+
+Sentence 14: “+ one of the relevant observational features of palomar 5 is the presence of well defined clumps in the star distribution along the tails @xcite . also ngc 6254 and palomar 12 seem to show clumpy structures in their tails @xcite . this still deserves an exaustive interpretation .”
+Neighbors: Sentence 13, 15, 17, 60, 69
+
+Sentence 15: “actually , the simulations of @xcite show the presence of small clumps ( containing about @xmath7 of the total number of stars of the cluster ) in the tidal tails .”
+Neighbors: Sentence 2, 8, 9, 13, 14, 16, 39, 44, 50, 52, 58, 60, 61, 65, 78, 79, 107, 134, 139, 142
+
+Sentence 16: “the authors attribute the formation of these clumps to strong gravitational shocks suffered by the cluster . on another hand ,”
+Neighbors: Sentence 5, 15, 18, 40, 59, 61, 65, 70, 71, 79, 89, 99
+
+Sentence 17: “@xcite were not able to reproduce the clumps observed in the tails of pal 5 , even adopting a realistic galactic model , so that they argued that these structures could be due to the effect of galactic sub - structures not accounted in their simulations ( giant molecular clouds , spiral arms , dark - matter sub - halos or massive compact halo objects ) .    with the aim of understanding”
+Neighbors: Sentence 14, 139
+
+Sentence 18: “better the mechanism of interaction of gcs with the external field , in particular with the bulge , and to investigate on the presence of clumps in tidal tails , we performed numerical simulations of globular clusters in orbit in a triaxial galaxy , aiming also at clarifying the morphological connection between the clusters tidal tails and their orbits .”
+Neighbors: Sentence 1, 5, 6, 7, 9, 16, 19, 40, 44, 52, 56, 58, 71, 79, 99
+
+Sentence 19: “+ in the next sections we show the results for globular clusters on loop orbits in an inner region of a triaxial galaxy . in particular , in sect.[numericalmethods ] , an overview of the numerical methods adopted to perform the simulation are discussed ; in sect.[cluster ] the galaxy and cluster model adopted are presented ; in sect.[results1 ] and sect.[results2 ] we deal with the main results of our work , especially that concerning the formation of tidal tails around the cluster and their orientation respect to the cluster orbit ( sect.[tidal ] ) , the radial density profiles of the cluster , as they evolve with time , and the presence of clumpy regions in the tails ( sect.[density ] ) , the velocity dispersion of stars in the cluster ( sect.[vel ] ) , the estimate of the mass loss rate ( sect.[loss ] ) and the evolution of the global mass functions ( sect.[massf ] ) ; in the last section all the findings are summarized and discussed .”
+Neighbors: Sentence 1, 5, 6, 8, 9, 18, 40, 44, 52, 56, 57, 58, 64, 71, 77, 78, 79, 89, 92, 94, 95, 99, 104, 105, 106, 113, 134
+
+Sentence 20: “all the simulations were performed by means of an implementation of a _ tree - code _ carried out mainly by one of the authors ( p.m. ) .”
+Neighbors: None
+
+Sentence 21: “it is based on the algorithm described in @xcite and adopts multipolar expansions of the potential truncated at the quadrupole moment .”
+Neighbors: None
+
+Sentence 22: “it was parallelized to run on high performance computers via mpi routines , employing an original parallelization approach @xcite .”
+Neighbors: None
+
+Sentence 23: “the time - integration of the ` particles ' trajectories is performed by a 2@xmath8 order leap - frog algorithm .”
+Neighbors: None
+
+Sentence 24: “this latter uses individual and variable time - steps according to the block - time scheme @xcite , in addition with corrections implemented in order to keep the same order of approximation also during the time - step change .”
+Neighbors: None
+
+Sentence 25: “the maximum time - step allowed is @xmath9 ( where @xmath10 is the core - crossing time of the gc , being @xmath11 its mass and @xmath12 the core radius ) , while the minimum is @xmath13 , thus fastest particles may have a time - step as small as @xmath14 .”
+Neighbors: None
+
+Sentence 26: “the best criterion we found for choosing the time - step of the @xmath15-th particle is via the formula : @xmath16 , where @xmath17 is the velocity of the particle relative to its first neighbour , @xmath18 the distance from its first neighbour and @xmath19 the modulus of the acceleration . to avoid instability in the time - integration , we smoothed the @xmath20 interaction potential by substiuting @xmath20 with a continuous @xmath21-spline function that gives an exactly newtonian potential for @xmath22 and a force that vanishes for @xmath23 @xcite .”
+Neighbors: None
+
+Sentence 27: “in all the runs we set @xmath24 , so to have @xmath25 .”
+Neighbors: None
+
+Sentence 28: “note that such value of @xmath26 is much less than the typical interparticle distance .”
+Neighbors: None
+
+Sentence 29: “as regards the quality of the orbits time  integration , we checked that the upper bound of the relative error in the energy conservation ( @xmath27 ) is @xmath28 per time ”
+Neighbors: None
+
+Sentence 30: “step , even in absence of the external field .”
+Neighbors: None
+
+Sentence 31: “the external galactic field due to the bulge is represented by the potential of the schwarzschild model @xcite .”
+Neighbors: Sentence 32, 120
+
+Sentence 32: “the schwarzschild model is a non - rotating , self - consistent triaxial ellipsoid with axis ratios 2 : 1.25 : 1 , typical of many galaxies @xcite . + defining adimensional units as @xmath29 @xmath30 being the bulge core radius , the potential @xmath31 is expressed as the sum of a spherically simmetric term , @xmath32 , ( @xmath33 ) , which corresponds to the potential given by a density distribution following the modified hubble s law @xmath34^{-3/2}$ ] , ( @xmath35 ) , plus two spherical armonics , @xmath36 and @xmath37 : + @xmath38 , \\”
+Neighbors: Sentence 31, 120
+
+Sentence 33: “\label{pot_bul}\ ] ] where @xmath39 , \label { phir}\\ \phi_1&=&c_1\frac{3\left(z^{\prime}\right)^2-\left(r^{\prime}\right)^2}{2(1+c_2\left(r^{\prime}\right)^2)^{3/2 } } , \\”
+Neighbors: None
+
+Sentence 34: “\phi_2&=&-3c_3\frac{\left(x^{\prime}\right)^2-\left(y^{\prime}\right)^2}{(1+c_4\left(r^{\prime}\right)^2)^{3/2}},\\ a&=&4\pi\frac { g m_b}{r_b},\end{aligned}\ ] ] and @xmath40 is the bulge mass .”
+Neighbors: None
+
+Sentence 35: “+ the coefficients @xmath41 have the values : @xmath42 , @xmath43 , @xmath44 , @xmath45 @xcite .”
+Neighbors: Sentence 136
+
+Sentence 36: “they have been determined so to have density axial ratios roughly constant with @xmath46 .”
+Neighbors: None
+
+Sentence 37: “+ following @xcite , we will consider @xmath47 m@xmath48 and @xmath49 pc , but the results obtained in adimensional variables ( see appendix [ scal ] ) are scalable in terms of @xmath30 and @xmath40 , for given initial conditions for positions , velocities and @xmath50 .”
+Neighbors: None
+
+Sentence 38: “as initial cluster model , we chose a multimass king distribution @xcite , with @xmath51 mass classes , ranging between @xmath52 and @xmath53m@xmath48 and equally spaced in a logarithmic scale . to find the distribution function for each mass class , we integrated the poisson s equation as described in the appendix [ kingmod ] .”
+Neighbors: Sentence 134
+
+Sentence 39: “+ the initial cluster mass function is chosen in the salpeter form @xcite , i.e. @xmath54 ( see appendix [ remn ] for a discussion about the remnants of progenitor stars more massive than @xmath55 ) .”
+Neighbors: Sentence 15, 42, 48, 89, 92, 100, 105, 106, 107, 120, 125, 130, 131, 134, 135, 139, 140, 142
+
+Sentence 40: “we included mass segregation in the initial conditions of our cluster model because we wanted to simulate a dynamically - relaxed cluster ( supposed to be sufficiently massive to have frictionally decayed in the central galactic region ) .”
+Neighbors: Sentence 5, 16, 18, 19, 44, 79, 89, 92, 95, 99, 106
+
+Sentence 41: “the `` initial '' mass of the system is @xmath56 m@xmath57 , the initial concentration parameter is @xmath58 and the central velocity dispersion is @xmath59 km s@xmath60 , being @xmath61 the bulge crossing time .”
+Neighbors: None
+
+Sentence 42: “+ then , the system was represented by a number ( @xmath62 ) of ` particles ' lower than the number of stars in the real cluster , with masses properly rescaled such to give a total mass equal to @xmath63 .”
+Neighbors: Sentence 39, 89, 92, 100, 105, 107, 130, 131, 134, 135
+
+Sentence 43: “the cluster moves on the y - z coordinate plane , following loop orbits of different ellipticity @xmath64 being @xmath65 and @xmath66 , respectively , the apocenter and pericenter distances ( see table [ tbl-1 ] for orbital parameters ) .”
+Neighbors: Sentence 49, 50, 53, 59, 112
+
+Sentence 44: “in the following , we present the main findings of our work concerning with tidal tails structure and evolution . when we refer to the center - of - density of the cluster , we mean a mass density - weighted center as defined by @xcite .      in all the simulations performed , the cluster starts moving around the galaxy center in a clockwise direction ( seen from the positive x axis ) .”
+Neighbors: Sentence 5, 6, 8, 9, 15, 18, 19, 40, 50, 52, 56, 57, 58, 64, 66, 71, 79, 81, 89, 92, 95, 99, 106, 111, 113, 134
+
+Sentence 45: “the different loop orbits have been followed for about 30 @xmath67 .”
+Neighbors: None
+
+Sentence 46: “+ in fig.[orb1 ] , [ orb2 ] , [ orb3 ] , [ orb4 ] , [ orb5 ] , [ orb6 ] , [ orb7 ] and [ orb8 ] , the formation and subsequent development of tails around the globular cluster is shown .”
+Neighbors: Sentence 1
+
+Sentence 47: “+ after about 8 @xmath67 , tidal tails are clearly formed .”
+Neighbors: Sentence 111
+
+Sentence 48: “they continuosly accrete by stars leaving the cluster , so that after 30 @xmath67 , in the case of quasi - circular orbit ( @xmath68 ) , they are elongated for more than 3 @xmath30 each and contain about @xmath69 of the initial cluster mass .”
+Neighbors: Sentence 39, 50, 59, 65, 77, 92
+
+Sentence 49: “as it is clearly visible from these figures , the degree of elongation of the tails along the cluster orbital path strongly depends on the ellipticity @xmath70 ( eq.[ell ] ) of the cluster orbit . indeed , while in the case of the quasi - circular orbit tails are a clear tracer of the cluster path , in the most eccentric orbit ( @xmath71 ) , tails are strictly elongated along the orbital path only when the cluster is near the perigalacticon , while at the apogalacticon they tend to deviate from the cluster path .”
+Neighbors: Sentence 43, 50, 52, 53, 55, 59, 64, 71, 77, 111, 112
+
+Sentence 50: “nevertheless , in @xcite a remarkable tails  orbit alignment is found for clusters moving on quasi ”
+Neighbors: Sentence 15, 43, 44, 48, 49, 52, 53, 56, 57, 59, 64, 65, 70, 71, 77, 79, 96, 99, 111, 112
+
+Sentence 51: “radial orbits in the same bulge potential .”
+Neighbors: Sentence 53, 77, 97
+
+Sentence 52: “however , it is important to stress that , in order to perform accurate predictions of the cluster orbit from observational detections of tidal tails , it is necessary to look at the spatial distribution of stars well outside the cluster ( typically @xmath72 times the cluster limiting radius ) . indeed , in the vicinity of the globular cluster , stars in the tails are not aligned with the cluster orbit , neither in the case of small ellipticity ( see fig.[zoom ] ) , but they distribute along the peculiar @xmath73shape profile not aligned along the orbit .”
+Neighbors: Sentence 6, 9, 13, 15, 18, 19, 44, 49, 50, 53, 56, 57, 58, 64, 71, 79, 92, 99, 111, 113
+
+Sentence 53: “+ the orbit ellipticity also influences the similarity between the two cluster tails . for the quasi - circular orbit ,”
+Neighbors: Sentence 43, 49, 50, 51, 52, 55, 56, 59, 71, 77, 99, 104, 111, 112
+
+Sentence 54: “these structures are simmetric for the whole duration of the simulation , being elongated , at a given time , for the same length . for more eccentric orbits”
+Neighbors: None
+
+Sentence 55: “, the leading tail tends to be more elongated than the trailing one when going from the apocenter to the orbital pericenter and , viceversa , it is less elongated than the trailing tail when the cluster moves towards the apocenter . in any case , the tail that precedes the cluster extends always slightly below the orbit while the trailing one lies slighlty above this latter , in agreement with what observed for palomar 5 .”
+Neighbors: Sentence 49, 53, 111, 112
+
+Sentence 56: “+ the shape and orientation of the tails can be easily understood in the case of a cluster moving on a circular orbit in an axysimmetric external field , using a rotating frame of reference with the origin in the baricentre of the cluster , with the @xmath74-axis pointing towards the galactic center , the @xmath75-axis parallel to the direction of motion of the cluster and the @xmath76-axis orthogonal to the orbital plane . in this reference frame , the galactic tidal field tends to accelerate stars along the @xmath77 directions @xcite , making stars to escape from the system through the lagrangian points @xmath78 and @xmath79 ( which are the two equilibrium points located along the @xmath74-axis ) .”
+Neighbors: Sentence 9, 18, 19, 44, 50, 52, 53, 57, 58, 64, 71, 87, 110, 111, 113
+
+Sentence 57: “but the coriolis acceleration tends to align escaping stars along the direction of motion of the cluster around the galaxy , this yelding the peculiar @xmath80-shape just outside the cluster , in the inner part of the tails .”
+Neighbors: Sentence 19, 44, 50, 52, 56, 64, 87, 110
+
+Sentence 58: “+      in order to describe the tidal debris and to compare our findings with observations @xcite , we studied the radial profile of the volume and surface densities ( azimutally averaged ) as a function of the distance from the cluster center . obviously , this description does not take into account the fact that stars lost from the cluster are not placed in a spherically symmetric structure , but it has the advantage to provide a global study of both the cluster and the tails that can be easily compared with observational data . in fig.[voldens ] and [ voldenstutte ] , the volume density of the system is shown at different epochs , for the various orbits . once the tails have completely developed , outside the _ s_-shape distribution , density clumps appears .”
+Neighbors: Sentence 8, 9, 15, 18, 19, 44, 52, 56, 70, 71, 79, 89, 92, 99, 111, 113
+
+Sentence 59: “they are symmetrically located in the two tails , as shown in fig.[supdens2 ] for the cluster on quasi - circular orbit : in this case , the most prominent clumps are located at a distance from the cluster center between @xmath81 and @xmath82 .”
+Neighbors: Sentence 16, 43, 48, 49, 50, 53, 61, 65, 71, 102, 111
+
+Sentence 60: “the density profiles are very similar to that of palomar 5 , where clumps are visible in the outer part of the cluster @xcite .”
+Neighbors: Sentence 14, 15
+
+Sentence 61: “+ of course , the possibility to detect observationally these clumps is strongly related to the cluster position along its orbit .”
+Neighbors: Sentence 15, 16, 59, 65, 70, 71
+
+Sentence 62: “indeed , we computed the contrast density ratio @xmath83 , where @xmath84 is the local volume density in the clumps and @xmath85 is the background ( i.e. the bulge ) density around them .”
+Neighbors: None
+
+Sentence 63: “this ratio is maximum when the cluster is near apogalacticon and decreases when moving towards perigalacticon , as shown in table [ tbl-2 ] .”
+Neighbors: None
+
+Sentence 64: “this is due to two complementary effects : when the cluster is near apogalacticon , @xmath85 is minimum ( according to the galaxy model described in sect.[galaxy ] ) and , at the same time , the elongation of the tails tends to compress respect to that at perigalacticon ( see , for example , fig.[orb7 ] and fig.[orb8 ] ) and so @xmath84 increases .”
+Neighbors: Sentence 19, 44, 49, 50, 52, 56, 57, 71, 89, 94, 95, 99, 111
+
+Sentence 65: “if completely detectable , clumps can contain about @xmath0 each ( i.e. about @xmath1 of the cluster mass at that epoch ) , as in the case of the cluster moving on the quasi - circular orbit after @xmath86 .”
+Neighbors: Sentence 15, 16, 48, 50, 59, 61, 71, 77, 92
+
+Sentence 66: “+ in order to study the mass distribution along the tails , we have also evaluated the `` linear '' density for the whole system in the quasi - circular orbit around the galaxy .”
+Neighbors: Sentence 44
+
+Sentence 67: “this study is particularly well fitted to investigate the mass distribution because tails form a long and thin structure .”
+Neighbors: None
+
+Sentence 68: “the upper panel of fig.[teta ] shows the linear mass density as a function of the curvilinear abscissa @xmath87 along the system : the absolute maximum in the plot corresponds to the cluster location , while the two simmetric relative maxima correspond to the two main clumps .”
+Neighbors: None
+
+Sentence 69: “these clumps result to be unbound structures ( see also @xcite ) ; we followed the motion of stars that at a certain time stay in the two clumps : they crowd in the clumps for some time and then move away in the outer parts of the tails .”
+Neighbors: Sentence 14, 70, 71, 72, 75, 113
+
+Sentence 70: “once moved away from clumps , these stars tend to disperse along the cluster tails .”
+Neighbors: Sentence 3, 16, 50, 58, 61, 69, 71, 72, 75, 85, 89, 100
+
+Sentence 71: “also the simmetric location of these two clumps respect to the cluster center makes improbable that these structures can be due to local disomogenities in the gravitational field along the tails .”
+Neighbors: Sentence 16, 18, 19, 44, 49, 50, 52, 53, 56, 58, 59, 61, 64, 65, 69, 70, 79, 89, 102, 111
+
+Sentence 72: “more probably , these clumps are related to cinematical properties of stars in their surroundings .”
+Neighbors: Sentence 69, 70, 75
+
+Sentence 73: “the bottom panel in fig.[teta ] shows the derivative of the stellar tangential velocity component with respect to the curvilinear abscissa @xmath87 defined above .”
+Neighbors: None
+
+Sentence 74: “as is evident , the two clumps correspond to a region where this derivative has a negative minimum , which is also the global minimum over the whole extension of the tails .”
+Neighbors: None
+
+Sentence 75: “this implies that the local velocity of the stars decreases as they are approaching the clumps , thus leading to the local overdensity which originates such structures .”
+Neighbors: Sentence 3, 69, 70, 72, 103
+
+Sentence 76: “however , the mechanism at the basis of the formation of these structures still requires further and more detailed investigationsd that we postpone to next papers .”
+Neighbors: None
+
+Sentence 77: “see , however , the discussion in @xcite for the case of clusters in quasi  radial orbits .”
+Neighbors: Sentence 19, 48, 49, 50, 51, 53, 65, 79, 96, 97, 99
+
+Sentence 78: “for the two galactic globular clusters m15 and @xmath2 centauri there are observational evidences that the stellar velocity dispersion remains constant at large radii @xcite .”
+Neighbors: Sentence 1, 6, 15, 19, 79, 89, 92, 114
+
+Sentence 79: “+ three hypotheses have been raised to justify these findings : 1 ) tidal heating , as suggested by drukier for m15 @xcite ; 2 ) the presence of a dark matter halo surrounding the clusters @xcite ; 3 ) a breakdown of newton s law of gravity in the weak acceleration regime @xcite . + we studied the velocity dispersion profile of our simulated cluster as it would be detected if the system was seen along a line - of - sight perpendicular to the cluster orbital plane . in fig.[vlos ] ,”
+Neighbors: Sentence 2, 6, 8, 9, 15, 16, 18, 19, 40, 44, 50, 52, 58, 71, 77, 78, 81, 89, 92, 99, 114
+
+Sentence 80: “line - of - sight velocities of members of the cluster are plotted versus distance from the center , at four different epochs . at @xmath88 ,”
+Neighbors: None
+
+Sentence 81: “the velocities decrease moving from the center of the cluster outwards , as it is expected from a king model with a tidal cutoff .”
+Neighbors: Sentence 44, 79, 85, 89, 114
+
+Sentence 82: “as the system moves through the galaxy and loses stars , the velocity profile varies significantly : it tends to decrease until a limiting value and then increases again .”
+Neighbors: Sentence 110
+
+Sentence 83: “this behaviour is very similar to that found in m15 ( cfr fig.8 in drukier et al .”
+Neighbors: None
+
+Sentence 84: “+ in fig.[disp ] the line - of - sight velocity dispersion profile is shown .”
+Neighbors: None
+
+Sentence 85: “it is evident from the figure that in the outer part of the cluster , the dispersion tends to level off .”
+Neighbors: Sentence 70, 81, 89, 90, 114
+
+Sentence 86: “this region corresponds to that characterized by a power - law volume density profile ( see fig.[voldens ] and [ voldenstutte ] ) .”
+Neighbors: None
+
+Sentence 87: “stars in this region are escaping from the system and their motion is mostly oriented along the radial direction towards the galaxy center .”
+Neighbors: Sentence 56, 57, 110
+
+Sentence 88: “once escaped , they move around the galaxy weakly interacting with each other , with similar orbital parameters , so that the velocity dispersion found is coherent with that of a set of particles moving in the triaxial potential adopted .”
+Neighbors: None
+
+Sentence 89: “+ the second relevant finding is the decreasing of the velocity dispersion in the inner part of the cluster , which could be explained by the quick revirialization of the inner part as stellar mass is being lost .”
+Neighbors: Sentence 3, 8, 16, 19, 39, 40, 42, 44, 58, 64, 70, 71, 78, 79, 81, 85, 90, 92, 93, 94, 95, 96, 99, 100, 103, 104, 105, 106, 110, 114, 157
+
+Sentence 90: “this in accordance with the very low velocity dispersion of pal5 @xcite , a cluster which has suffered a great mass loss , as it is now well estabilished .”
+Neighbors: Sentence 85, 89, 96
+
+Sentence 91: “to estimate the mass loss from the cluster , we decided to use an ` observational ' definition . at”
+Neighbors: Sentence 96
+
+Sentence 92: “any given time we compare the cluster local density @xmath89 with the background stellar density @xmath85 , assuming that a star is actually belonging to the cluster if it is located in a region dense enough to make it distinguishable from the background , i.e. if @xmath90 being @xmath91    the limiting radius @xmath92 is then defined as the radius of the sphere ( centered in the cluster density center ) in which the cluster ` emerges ' from the stellar background . in fig.[mloss ] , the evolution of the cluster mass , expressed in units of the initial mass @xmath93 , is shown versus time for all the four simulations performed .”
+Neighbors: Sentence 2, 19, 39, 40, 42, 44, 48, 52, 58, 65, 78, 79, 89, 95, 99, 100, 102, 104, 105, 106, 120, 125, 131, 134, 157
+
+Sentence 93: “+ in the case of a cluster moving on orbits with apocenter @xmath94 , the mass loss is dramatic : after about 30 @xmath67 the cluster loses about 75@xmath95 of its mass ; the best fit of the mass evolution as a function of time is given by : + @xmath96 where @xmath97 is expressed in units of the bulge crossing time @xmath98 . in the remaining case ,”
+Neighbors: Sentence 89, 94, 95, 96, 99, 104, 105
+
+Sentence 94: “when the orbit extends up to 7.5 @xmath30 , the mass loss rate considerably diminishes and the cluster mass , after 30 @xmath67 , is still about 60@xmath95 of its initial value . as is evident in fig.[mloss ] , in this case the mass loss rate increases every time the cluster passes at the minimum distance from the galaxy center and not all particles which become unbound at perigalacticon are still so while moving again to apogalacticon .”
+Neighbors: Sentence 19, 64, 89, 93, 95, 99
+
+Sentence 95: “it is possible to point out a region around the galaxy center inside which the cluster suffers more of mass loss : in our case ( cluster concentration equal to 1.1 ) this region corresponds roughly to @xmath994 @xmath30 .”
+Neighbors: Sentence 19, 40, 44, 64, 89, 92, 93, 94, 96, 99, 105, 106
+
+Sentence 96: “this conclusion is accordance to what found in @xcite , where great mass loss occurs for clusters with comparable central density moving on quasi ”
+Neighbors: Sentence 50, 77, 89, 90, 91, 93, 95, 99, 104, 105, 106, 107
+
+Sentence 97: “radial orbits within such region .”
+Neighbors: Sentence 51, 77
+
+Sentence 98: “+ finally , we want to stress that the choice of performing some of the simulations with a reduced number of particles ( @xmath100 ) did not affect the mass loss rate over the time interval of 30 @xmath67 .”
+Neighbors: None
+
+Sentence 99: “actually , fig.[mloss ] clearly shows that , for the cluster in a quasi - circular orbit , the mass loss rate is the same using either @xmath101 ( solid line ) or a ten times smaller @xmath62 ( dashed line ) .      as explained in sect.[cluster1 ] , we adopted mass segregation in the globular cluster initial conditions , for we aim at simulating a dinamically evolved cluster , whose orbit had decayed in the inner galactic region due to dynamical friction .”
+Neighbors: Sentence 5, 7, 9, 16, 18, 19, 40, 44, 50, 52, 53, 58, 64, 77, 79, 89, 92, 93, 94, 95, 96, 100, 104, 105, 106
+
+Sentence 100: “as the cluster begins to lose stars , the distribution of stars of different masses in the system starts evolving .”
+Neighbors: Sentence 3, 5, 39, 42, 70, 89, 92, 99, 103, 104, 105, 106, 107, 110
+
+Sentence 101: “this is shown in the left column of fig.[msegreg - mgc ] , where the mean mass of stars populating three different spatial regions versus time is plotted .”
+Neighbors: Sentence 103
+
+Sentence 102: “the first region corresponds to the sphere with radius @xmath102 ( corresponding to @xmath103 pc , with our choice of @xmath40 and @xmath30 ) centered on the cluster , which initially contains @xmath104 of the total mass of the system ; the second region is the spherical shell with inner and outer radius @xmath102 and @xmath105 ( @xmath106 pc ) , which initially contains @xmath107 of the cluster mass ; the third region is that outside @xmath105 .”
+Neighbors: Sentence 59, 71, 92, 120
+
+Sentence 103: “as time passes by , low mass stars begin to escape from the system , and the mean stellar mass in the two inner regions starts to rise , while the external one remains quite constant .”
+Neighbors: Sentence 75, 89, 100, 101, 104, 106
+
+Sentence 104: “the increasing of the mean stellar mass versus time in the central cluster regions is particularly evident in the case of the quasi - circular orbit and of the loop with ellipticity @xmath108 , because of the greater mass loss in these two cases . plotting the mean stellar mass in the three regions defined above as a function of the fraction of mass lost , we see ( fig.[msegreg - mgc ] , right column ) that the evolution of the mean mass depends mostly on the fraction of mass lost from the system rather than on the number of stars populating the cluster and on the cluster orbital path .”
+Neighbors: Sentence 19, 53, 89, 92, 93, 96, 99, 100, 103, 105, 106
+
+Sentence 105: “+ the differential mass loss obviously influences the shape of the mass function at different times . in fig.[fmassatot ] the mass function of stars belonging to the cluster is shown at three different epochs , when the cluster has lost respectively the @xmath109 , the @xmath110 and the @xmath69 of its initial mass .”
+Neighbors: Sentence 8, 9, 19, 39, 42, 89, 92, 93, 95, 96, 99, 100, 104, 106, 107, 130, 131, 134, 142
+
+Sentence 106: “as the cluster loses stars in the galactic field , the mass function evolves towards flatter configurations , because of the preferential loss of low - mass stars , that , accordingly to the initial mass segregation , are located mostly in the external regions of the cluster .”
+Neighbors: Sentence 3, 8, 9, 19, 39, 40, 44, 89, 92, 95, 96, 99, 100, 103, 104, 105, 107, 110
+
+Sentence 107: “the evolution of the mass function appears to be driven by the fraction of mass loss , rather than by other parameters ( like the total number of stars in the system and the orbital type of the parent cluster ) confirming the findings of @xcite .”
+Neighbors: Sentence 2, 8, 15, 39, 42, 96, 100, 105, 106, 139, 142
+
+Sentence 108: “this is evident from the fact that , for a given fraction of mass lost , the curves found for the different orbits in practice coincide .”
+Neighbors: None
+
+Sentence 109: “the main results of our work may be resumed as follows :    1 .”
+Neighbors: None
+
+Sentence 110: “stars are lost from the system along a direction which results from the composition of the direction towards the galactic center and the cluster velocity around the galaxy , thus leading to the peculiar s - shape found in the outermost region of the cluster .”
+Neighbors: Sentence 56, 57, 82, 87, 89, 100, 106
+
+Sentence 111: “once formed , tidal tails are elongated such to remain parallel to the cluster orbit , with a trailing tail that lies slightly inside the orbit and a leading tail slightly outside it .”
+Neighbors: Sentence 44, 47, 49, 50, 52, 53, 55, 56, 58, 59, 64, 71, 112
+
+Sentence 112: “tails are excellent tracers of the cluster orbit near the pericenter , while , at the apocenter , they tend to deviate from the orbital path .”
+Neighbors: Sentence 43, 49, 50, 53, 55, 111
+
+Sentence 113: “tidal tails have a clumpy structure which can not be associated with an episodic mass loss or tidal shocks with galactic compact sub - structures , since stars are lost from the cluster continuously and since the interaction with the bulge is not episodic . these clumps are not bound self - gravitating systems , they are rather due to a local deceleration of the motion of the stars along the tails .”
+Neighbors: Sentence 9, 19, 44, 52, 56, 58, 69
+
+Sentence 114: “the observational evidence found for m15 and @xmath2 centauri that the velocity dispersion increases and then remains constant at large radii is explained in terms of the so  called ` tidal heating ' : the stars that evaporate outside the tidal radius of the cluster undergo mainly the interaction with the external field , thus acquiring the higher velocity dispersion pertaining to that field .”
+Neighbors: Sentence 78, 79, 81, 85, 89
+
+Sentence 115: “part of this work has been done using the ibm sp4 platform located at cineca , thanks to the grant _ inarm007 _ obtained in the framework of inaf - cineca agreement ( http://inaf.cineca.it ) .”
+Neighbors: None
+
+Sentence 116: “+ the authors are greatly thankful to dr .”
+Neighbors: None
+
+Sentence 117: “a. vicari ( univ . of rome la sapienza , italy ) and”
+Neighbors: None
+
+Sentence 118: “g. carraro ( univ . of padova ,”
+Neighbors: None
+
+Sentence 119: “italy ) for their helpful suggestions .”
+Neighbors: None
+
+Sentence 120: “the equations of motion of the @xmath111th star of the cluster , interacting with all the other cluster members and with the bulge are : @xmath112    where @xmath113 is the position vector , @xmath114 is the distance between the @xmath115th and the @xmath111th particle and @xmath116 is the bulge potential . in the case of the schwarzschild model @xcite : @xmath117 \label{rpot},\end{aligned}\ ] ] where @xmath30 and @xmath40 are the bulge core radius and the bulge mass respectively .”
+Neighbors: Sentence 31, 32, 39, 92, 102, 131, 134
+
+Sentence 121: “equation ( [ rpot ] ) can be rewritten as a product of a dimensional factor and a dimensionless function as : @xmath118 \label{rprimepot}\end{aligned}\ ] ] where @xmath119 also the first term on the right side of eq.([xdot ] ) can be written as the product of a dimensional factor and a dimensionless one : @xmath120 with @xmath121 .”
+Neighbors: None
+
+Sentence 122: “+ finally , once defined a dimensionless time @xmath122 being @xmath61 the bulge crossing time , eq.[xdot ] may be written as : @xmath123 this implies that , once assigned the initial conditions @xmath124 , @xmath125 , the existence of a unique solution for the eq .”
+Neighbors: None
+
+Sentence 123: “( [ new ] ) ensures that all the results obtained can be scaled in terms of the ratios @xmath126 , @xmath127 and @xmath128 .”
+Neighbors: None
+
+Sentence 124: “as described in @xcite , in a single - mass isotropic king model the phase ”
+Neighbors: Sentence 130
+
+Sentence 125: “space stellar distribution function is given by : @xmath129 , \mbox { if } e\leq -mc   \label{distrfun}\\ { } & = & 0 \mbox { otherwise } \nonumber\end{aligned}\ ] ] where @xmath130 is the energy of a star , @xmath131 is the mean gravitational potential generated by the cluster and @xmath132 is a normalization constant .”
+Neighbors: Sentence 39, 92, 131
+
+Sentence 126: “the ` global ' parameter @xmath133 is related to the tidal radius @xmath134 by the implicit relation @xmath135 the mass density can be found integrating the distribution function @xmath136 over the velocity , obtaining an explicit relation for @xmath137 as a function of the potential @xmath138 : @xmath139=\\ { } & = & 4\pi m\alpha e^{c/\sigma^2}(2\sigma^2)^{3/2}\left[-\frac{1}{2}\sqrt{-u}+\right .”
+Neighbors: Sentence 129, 131, 132, 134
+
+Sentence 127: “\nonumber \\ { } & + & \left.\frac{\sqrt\pi}{4}\exp\left(-u\right)\mbox{erf}\left(\sqrt{-u}\right)- \frac{1}{3}\left(-u\right)^{3/2}\right]=\\ { } & \equiv&k\tilde\rho\left(u\right)\end{aligned}\ ] ] where @xmath140 is the dimensionless potential , @xmath141 and @xmath142 is the dimensionless density , which explicitely depends only on @xmath143 .”
+Neighbors: Sentence 133
+
+Sentence 128: “once assigned initial conditions for the potential @xmath138 and its derivative @xmath144 in @xmath145 , the poisson equation @xmath146 can be rewritten in terms of the dimensionless potential , in the form : @xmath147 where @xmath148 and @xmath149 being @xmath150 the king radius .”
+Neighbors: Sentence 129
+
+Sentence 129: “once assigned as initial parameters @xmath151 , @xmath152 , the poisson equation can be integrated , obtaining the dimensionless potential @xmath153 , the dimensionless mass density @xmath154 and the tidal radius @xmath155 , being @xmath156 with @xmath157 yet not determined . to determine the core radius @xmath157 and the costant @xmath158 ( which depends , among others , on the normalization constant @xmath132 ) , it is possible to procede as follows .”
+Neighbors: Sentence 126, 128, 134
+
+Sentence 130: “+ once assigned as initial parameters the total mass of the cluster @xmath63 and the velocity dispersion @xmath159 of stars in the system , using the following relations + @xmath160 and the eq.[b8 ] , it is possible to calculate @xmath157 and @xmath158 and hence to obtain @xmath161 , @xmath157 and @xmath162 .    in a multi  mass isotropic king model , as described in @xcite , stars are first grouped in @xmath163 different mass classes , each characterized by a mass @xmath164 . the phase  space”
+Neighbors: Sentence 39, 42, 105, 124, 131, 134, 135
+
+Sentence 131: “stellar distribution function for the @xmath15-th mass class is given by : @xmath165 , \mbox { if } e_i\leq -m_ic   \label{distrfuni}\\ { } & = & 0 \mbox { otherwise } \nonumber\end{aligned}\ ] ] where @xmath166 is the energy of a star in the @xmath15-th mass class , @xmath131 is the mean gravitational potential generated by the _ whole _ cluster , @xmath167 is a normalization constant and @xmath133 is related to the cluster tidal radius @xmath134 by eq.[tid ] . once again”
+Neighbors: Sentence 39, 42, 92, 105, 120, 125, 126, 130, 134, 135
+
+Sentence 132: “, the mass density for the @xmath15-th mass class can be found integrating the distribution function @xmath168 over velocities , obtaining an explicit relation for @xmath169 in terms of the dimensionless potential @xmath143 defined above and the ratio @xmath170 : @xmath171=\\ { } & = & 4\pi m_i\alpha_i e^{c/\sigma_i^2}(2\sigma_i^2)^{3/2}\left[-\frac{1}{2}\sqrt{-u\frac{\sigma^2}{\sigma_i^2}}+\right .”
+Neighbors: Sentence 126, 133
+
+Sentence 133: “\nonumber \\ { } & + & \left.\frac{\sqrt\pi}{4}\exp\left(-u\frac{\sigma^2}{\sigma_i^2}\right)\mbox{erf}\left(\sqrt{-u\frac{\sigma^2}{\sigma_i^2}}\right)- \frac{1}{3}\left(-u\frac{\sigma^2}{\sigma_i^2}\right)^{3/2}\right]=\\ { } & \equiv&k_i\tilde\rho_i\left(u,\sigma^2/\sigma_i^2\right)\end{aligned}\ ] ] where @xmath172 and @xmath173 is the dimensionless density .”
+Neighbors: Sentence 127, 132
+
+Sentence 134: “note that the density profiles @xmath169 of the @xmath174 mass class are related to the `` global '' density distribution @xmath137 by the relation : @xmath175    to distribute stars in the cluster according to this isotropic multimass king model , we proceeded in the following way :    * once assigned @xmath151 , @xmath152 , the total cluster mass @xmath63 and the velocity dispersion @xmath159 , we integrate the poisson equation as in the case of a sigle mass model previously described , obtaining the dimensionless potential @xmath153 , the `` global '' mass density @xmath137 , the core radius @xmath157 and the tidal radius @xmath134 .”
+Neighbors: Sentence 8, 11, 15, 19, 38, 39, 42, 44, 92, 105, 120, 126, 129, 130, 131, 135
+
+Sentence 135: “* then we assigned the mass @xmath176 of stars in the @xmath15-th mass class and the total mass @xmath177 of each mass class ( i.e. @xmath178 , being @xmath179 the number of stars populating the @xmath15-th mass class ) . in our case , we chose to set the masses @xmath177 according to the salpeter s mass function . for a given value of the ratio @xmath180 ( once obtained all the other values according to energy equipartition using the relation @xmath181 for @xmath182 ) ,”
+Neighbors: Sentence 39, 42, 130, 131, 134, 140, 142
+
+Sentence 136: “we calculate @xmath183 and then the coefficients @xmath184 using eq.[mtot ] applied to the @xmath174 mass class . *”
+Neighbors: Sentence 35
+
+Sentence 137: “we varied the ratio @xmath180 until the relation [ sum ] is satisfied with the desired accuracy .”
+Neighbors: None
+
+Sentence 138: “finally , stars velocities were generated according to eq.[distrfuni ] .”
+Neighbors: None
+
+Sentence 139: “the gc we considered in our simulations is supposed to have an age of @xmath185 yr , thus only stars more massive than @xmath186 m@xmath187 are at that time evolved up to a compact remnant @xcite .”
+Neighbors: Sentence 1, 2, 15, 17, 39, 107, 142
+
+Sentence 140: “for this reason , we considered only stars distributed according to the salpeter s mf with masses in the range @xmath188 m@xmath187 .”
+Neighbors: Sentence 39, 135
+
+Sentence 141: “moreover , we assumed that the contribution to the low mass population due to the mentioned remnants is practically negligible .    indeed , according to the salpeter s mf”
+Neighbors: None
+
+Sentence 142: “, the ratio between the number of remnants whose progenitor had a mass around @xmath189 and the number of stars with mass around @xmath190 is @xmath191 supposing that such progenitors are those giving rise to remnants with mass @xmath190 , then , from the estimates in @xcite and @xcite , @xmath192m@xmath193 , with @xmath194 m@xmath187 because stars with lower mass remnants can not be evolved in a hubble time .”
+Neighbors: Sentence 15, 39, 105, 107, 135, 139, 144
+
+Sentence 143: “thus , substituting in eq .”
+Neighbors: None
+
+Sentence 144: “( [ nremn ] ) , @xmath195 where @xmath196 is the lowest mass a remnant can have at the assumed cluster age . from fitting the above  cited estimates , this lower limit turns out to be @xmath197 m@xmath187 .”
+Neighbors: Sentence 142
+
+Sentence 145: “one can see that the ratio in eq .”
+Neighbors: None
+
+Sentence 146: “( [ ratio ] ) is monotonically decreasing for @xmath198 , hence the maximum takes place for the lowest mass class we used in the model , i.e. @xmath199 m@xmath187 , for which @xmath200 . since in our numerical representation @xmath201 ( @xmath62 is the total number of particles ) , then in this class there should have been about @xmath202 remnants .”
+Neighbors: None
+
+Sentence 147: “thus , bearing in mind that the less populated mass class contains @xmath203 , we can reasonably affirm that the mf we assumed for the initial conditions was not substantially affected by stellar evolution neither at the initial time @xmath204 nor later during the simulation ( because it lasts much shorter than @xmath204 ) .”
+Neighbors: None
+
+Sentence 148: “aarseth , s.j .”
+Neighbors: None
+
+Sentence 149: “1985 , in ` multiple time scales ' , acad .”
+Neighbors: None
+
+Sentence 150: “press , 378 barnes , j. & hut , p. 1986”
+Neighbors: None
+
+Sentence 151: “, , 324 , 446 baumgardt , h. , makino , j. 2003 , , 340 , 227 bertola , f. , vietri , m. , zeilinger , w. w. 1991 , , 374 , l13 binney , j. , tremaine , s. 1987 , _ galactic dynamics _ ,”
+Neighbors: None
+
+Sentence 152: “princeton univ . press ( princeton , usa ) capuzzo dolcetta , r. , donnarumma , i. 2001 , , 328 , 645 capuzzo dolcetta , r. , tesseri , a. 1997 , , 292 , 808 capuzzo dolcetta , r. , tesseri , a. 1999 , , 308 , 961 capuzzo dolcetta , r. , vicari , a. 2004 , submitted to ( astro - ph/0309488 ) capuzzo dolcetta , r. , vignola , l. 1997 , , 327 , 130 carraro , g. , lia , c. 2000 , , 357 , 977 casertano , s. , hut , p. 1985”
+Neighbors: Sentence 153, 155
+
+Sentence 153: “, , 298 , 80 cohn , h. 1980 , , 242 , 765 combes , f. , leon , s , meylan , g. 1999 , , 352 , 149 da costa , g. s. , freeman , k. c. 1976 , , 206 , 128 de zeeuw , t. , merritt , d. 1983 , , 267 , 571 dehnen , w. , odenkirchen , m. , grebel , e. k. , rix , h. w. 2004 , , 127 , 2753 di matteo , p. , capuzzo dolcetta , r. , miocchi , p. , 2004”
+Neighbors: Sentence 152, 155, 156
+
+Sentence 154: “, submitted to celestial mechanics and dynamical astronomy djorgovski , s. , piotto , g. , capaccioli , m. 1993 , , 105 , 2148dominguez , i. , chieffi , a. , limongi , m. & straniero , o. 1997 , , 524 - 1 , 226 drukier , g. a. , slavin , s. d. , cohn , h. n. , lugger , p. m. , berrington , r. c. , murphy , b. w. , seitzer , p. o. 1998 , , 115 , 708 fall , s. m. , zhang , q. 2001 , , 561 , 751 grillmair c. , pritchet c. , van de bergh s. 1986 , , 91 , 1328 grillmair , c. j. , freeman , k. c. , irwin , m. , quinn , p. j. 1995 , , 109 , 2553 hnon , m. 1961 , ann.dap . , 24 , 369 hernquist , l. & katz , n. 1989 , , 70 , 419 heggie , d. c. , hut , p. 2003 , _ the gravitational million - body problem _ , cambridge univ . press ( cambridge , uk ) king , i. r. 1966 , , 71 , 276 lehmann , i. , scholz , r.d .”
+Neighbors: Sentence 157
+
+Sentence 155: “1997 , , 320 , 776 lee , k. h. , lee , h. m. , fahlman , g. g. , lee , m. g. 2003 , , 126 , 815 leon , s. , meylan , g. , combes , f. 2000 , , 359 , 907 mclaughlin d. e. 1995 , , 109 , 2034 miocchi , p. & capuzzo - dolcetta , r. 2002 , , 382 , 758 miocchi , p. , capuzzo - dolcetta , r. , di matteo , p. , & vicari , a. 2004 , in preparation .”
+Neighbors: Sentence 152, 153, 156
+
+Sentence 156: “murali , c. , weinberg , m. d. 1997a , , 291 , 717 murali , c. , weinberg , m. d. 1997b , , 288 , 749 odenkirchen , m. , grebel , e. k. , rockosi , c. m. , dehnen , w. , ibata , r. , rix , h. w. , stolte , a. , wolf , c. , anderson , j. e. jr . ,”
+Neighbors: Sentence 153, 155, 158
+
+Sentence 157: “bahcall , n. a. , brinkmann , j. , csabai , i. , hennessy , g. , hindsley , r. b. , ivezic , z. , lupton , r. h. , munn , j. a. , pier , j. r. , stoughton , c. , york , d. g. 2001 , , 548 , l165 odenkirchen , m. , grebel , e. k. , dehnen , w. , rix , h. w. , cudworth , k. m. 2002 , , 124 , 1497 odenkirchen , m. , grebel , e , k. , dehnen , w , rix , h. w. , yanny , b. , newberg , h. j. , rockosi , c. m. , martnez - delgado , d. , brinkmann , j. , pier , j. r. 2003 , , 126 , 2385 ostriker , j. p. 1985 , dynamics of star clusters , j. goodman and p. hut , dordrecht : reidel , 347 pesce , e. , capuzzo - dolcetta , r. , vietri , m. 1992 , , 254 , 466 salpeter , e. e. 1955 , , 121 , 161 scarpa , r. , marconi , g. , gilmozzi , r. 2003 , , 405 , l15 schwarzschild , m. 1979 , , 232 , 236 shapley , h. 1918 , pasp , 30 , 42 siegel , m. h. , majewski , s. r. , cudworth , k. m. , takamiya , m. 2001 , , 121 , 935 straniero , o. , chieffi , a. & limongi , m. 1997 , , 490 , 425 .”
+Neighbors: Sentence 3, 89, 92, 154
+
+Sentence 158: “testa , v. , zaggia , s. r. , andreon , s. , longo , g. , scaramella , r. , djorgovski , s. g. , de carvalho , r. 2000 , , 356 , 127”
+Neighbors: Sentence 156
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

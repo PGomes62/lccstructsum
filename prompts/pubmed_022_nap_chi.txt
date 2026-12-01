@@ -1,0 +1,237 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “wszyscy pacjenci mieli wykonane badania rtg i usg stawu skokowego do 7 dni od urazu .”
+Neighbors: Sentence 2, 4, 7
+
+Sentence 2: “w badaniu rtg nie stwierdzono patologii u 129 pacjentw ( 63% ) ; u 24 pacjentw ( 12% ) stwierdzono zamanie awulsyjne kostki bocznej ; u 36 pacjentw ( 17% ) stwierdzono wysik w stawie skokowym grnym .”
+Neighbors: Sentence 1, 3, 4, 7
+
+Sentence 3: “w badaniu usg nie stwierdzono patologii u 19 pacjentw ( 9% ) ; u 60 pacjentw ( 29% ) stwierdzono zamanie awulsyjne kostki bocznej obejmujce przyczep wizada skokowo - strzakowego przedniego ( atfl ) ; u 34 pacjentw ( 17% ) stwierdzono cakowite zerwanie atfl ; u 51 pacjentw ( 25% ) stwierdzono czciowe uszkodzenia atfl ; inne uszkodzenia stanowiy 19% .”
+Neighbors: Sentence 2
+
+Sentence 4: “wykonane zabiegi operacyjne rekonstrukcji wizada skokowo - strzakowego przedniego ( 19 ) potwierdziy rozpoznania usg / rtg w 100% .”
+Neighbors: Sentence 1, 2, 7
+
+Sentence 5: “zerwania awulsyjne atfl , czyli obejmujce przyczep wizada , wystpuj u dzieci modszych ( mediana  8 lat ) .”
+Neighbors: Sentence 6
+
+Sentence 6: “zerwania cakowite atfl ( na przebiegu wizada , nieobejmujce przyczepu ) wystpuj u dzieci starszych ( mediana  14 lat ) .”
+Neighbors: Sentence 5
+
+Sentence 7: “ze wzgldu na istotnie ograniczon warto badania rtg w rozpoznaniu patologii stawu skokowego w  wieych urazach skrtnych dzieci badanie wykorzystujce obrazowanie tkanek mikkich  ultrasonograa ”
+Neighbors: Sentence 1, 2, 4
+
+Sentence 8: “zamania awulsyjne obejmujce przyczep atfl , przewaajce u dzieci modszych , wynikaj z niezakoczonego procesu kostnienia i wymagaj pilnej diagnostyki oraz konsultacji ortopedycznej .”
+Neighbors: None
+
+Sentence 9: “sprain injuries are diagnosed in 6% of young people who practice sports , and the highest risk is associated with the following sports : soccer , rugby , hockey , handball , volleyball , basketball and squash .”
+Neighbors: Sentence 23
+
+Sentence 10: “most ankle sprain injuries involve the region of the lateral malleolus and its ligament complex ( the lateral ligament complex of the ankle joint ) which consists of three ligaments : anterior talofibular ligament ( atfl ) , calcaneofibular ligament ( cfl ) and posterior talofibular ligament ( ptfl ) .”
+Neighbors: None
+
+Sentence 11: “sprained ankle is a result of the supination movement , i.e. plantar flexion and inversion of the foot .”
+Neighbors: Sentence 18
+
+Sentence 12: “this structure is a strong ligament and it is an element of the lateral ligament complex of the ankle joint .”
+Neighbors: None
+
+Sentence 13: “it attaches to the distal end of the fibula ; the center of the enthesis is localized approximately 10 mm above the apex of the lateral malleolus .”
+Neighbors: None
+
+Sentence 14: “the talar enthesis of the atfl is localized on the lateral surface of the talus bone ( fig .”
+Neighbors: None
+
+Sentence 15: “when the foot is in the anatomic position , the ligament runs nearly horizontally , but in the plantar flexion , the axis of the ligament is nearly parallel to the long axis of the shin bone .”
+Neighbors: None
+
+Sentence 16: “an injury to the ligament can concern its fibers ( mid - substance complete or partial ligament tear ) or the enthesis . in the latter situation ,”
+Neighbors: Sentence 36, 46
+
+Sentence 17: “the bony attachment site of the ligament is detached ( avulsion fracture of the fibula ) .”
+Neighbors: Sentence 49
+
+Sentence 18: “injuries in sprained ankle are assessed by x - ray and ultrasound ( us ) examinations , both of which are commonly available .”
+Neighbors: Sentence 11, 22, 23, 67, 69
+
+Sentence 19: “the assessment of the degree to which the anterior talofibular ligament is damaged and the evaluation of coexisting injuries are important when planning the treatment .”
+Neighbors: Sentence 20, 37
+
+Sentence 20: “surgery is indicated , for instance , when the anterior talofibular ligament is torn completely and the patient manifests clinical sings of ankle joint instability or when the ligaments of the ankle joint are damaged with a coexisting osteochondral fracture ( e.g. avulsion fracture of the lateral malleolus with the dislocation of an osteochondral fragment in children ) .”
+Neighbors: Sentence 19, 37
+
+Sentence 21: “when untreated , sprain injury can lead to joint instability , early degenerative changes and chronic joint pain .”
+Neighbors: None
+
+Sentence 22: “the aim of this paper is to draw attention to the usefulness of the ultrasound examination in the diagnosis of recent sprain injuries of the ankle joint .”
+Neighbors: Sentence 18, 61, 67, 69
+
+Sentence 23: “the retrospective analysis involved 206 patients ( 113 girls and 93 boys ) who reported to the trauma outpatient clinic with recent ankle joint sprain . the average age of the patients was 10.6 .”
+Neighbors: Sentence 9, 18
+
+Sentence 24: “all of them were instantly examined with x - ray and us ( within 7 days of sustaining injury ) .”
+Neighbors: None
+
+Sentence 25: “x - ray examinations were conducted with the use of a philips digital diagnost v.2 system with eleva workspot v.2 software .”
+Neighbors: None
+
+Sentence 26: “ultrasound examinations were conducted with the use of a ge voluson e8 system using linear probes sp10 - 16d with the frequency of 718 mhz and an 11 l - d probe with the frequency of 410 mhz .”
+Neighbors: None
+
+Sentence 27: “x - ray examinations of the ankle joint were conducted in three views : a - p , lateral and  mortise view  ( used for the assessment of the width of the tibiofibular syndesmosis and for the optimization of the talocrural joint space imaging ) .”
+Neighbors: None
+
+Sentence 28: “x - ray pictures were assessed by four radiologists experienced in diagnosing conditions within the muscoskeletal system .”
+Neighbors: Sentence 29
+
+Sentence 29: “ultrasound images were assessed by five radiologists experienced in diagnosing conditions within the muscoskeletal system .”
+Neighbors: Sentence 28
+
+Sentence 30: “the following signs were assessed in each us examination : the presence of fluid / hematoma in the ankle joint , the image of the synovial membrane and the presence of injuries to the ligaments of the ankle joint : anterior and posterior tibiofibular ligament , anterior talofibular ligament , calcaneofibular ligament , medial ligament , chopart 's joint ligaments ( talonavicular and bifurcate ligament ) , as well as tendons of the peroneus muscles , tibialis muscles , extensor and flexor digitorum longus as well as the region of the epiphyseal cartilage of the fibula and the tuberosity of the fifth metatarsal bone . moreover , bone fragments that could be detached in the mechanism of avulsion were actively searched for .”
+Neighbors: Sentence 68
+
+Sentence 31: “grade 1 referred to ligament edema / thickening , which results from elastic deformation of its fibers without the loss of their continuity ( commonly known as  stretched ”
+Neighbors: Sentence 33
+
+Sentence 32: “grade 2 was defined as injury in which some fibers are torn ( edema , blurred fibrillar echotexture , areas of decreased echogenicity ) .”
+Neighbors: None
+
+Sentence 33: “finally , grade 3 referred to complete rupture of the ligament ( edema and ligament thickening , no evidence of fiber continuity , failure of function in a dynamic examination : ligament stumps or torn fibers move away from each other ) .”
+Neighbors: Sentence 31
+
+Sentence 34: “a hematoma at the site of the ligament can be present for several days after sustaining injury .”
+Neighbors: None
+
+Sentence 35: “avulsion fracture , i.e. injury involving the attachment site , is a specific type of grade 3 damage .”
+Neighbors: Sentence 56
+
+Sentence 36: “the structure of the ligament itself is usually assessed as normal or as in grade i injuries .”
+Neighbors: Sentence 16
+
+Sentence 37: “based on the clinical assessment and imaging findings , 19 patients were scheduled for a surgery to repair the anterior talofibular ligament .”
+Neighbors: Sentence 19, 20
+
+Sentence 38: “x - ray failed to visualize a pathology in 129 children ( 63% ) ( fig .”
+Neighbors: None
+
+Sentence 39: “2 ) . in 24 patients ( 12% ) , avulsion fracture of the lateral malleolus”
+Neighbors: Sentence 44
+
+Sentence 40: “3 ) , and in 36 cases ( 17% ) , the examinations showed evidence of effusion in the ankle joint or thickening of the soft tissues adjacent to the lateral malleolus ( fig . 4 and 5 ) .”
+Neighbors: Sentence 42, 54
+
+Sentence 41: “a slight detached bone fragment , separated from the fibular outline , can be seen x - ray picture of the right ankle joint in the ap view .”
+Neighbors: Sentence 42
+
+Sentence 42: “thickening of the soft tissues adjacent to the lateral malleolus ( arrow ) x - ray picture of the right ankle joint in the lateral view .”
+Neighbors: Sentence 40, 41
+
+Sentence 43: “radiological evidence of effusion in the talocrural joint ( arrow ) a us examination failed to visualize a pathology in 19 children ( 9% ) ( fig .”
+Neighbors: None
+
+Sentence 44: “6 ; fig . 7 ) . in 60 patients ( 29% ) , avulsion fracture of the lateral malleolus involving the atfl enthesis was found ( fig .”
+Neighbors: Sentence 39, 55
+
+Sentence 45: “in 34 patients ( 17% ) , the atfl was found completely torn ( fig .”
+Neighbors: Sentence 47, 55
+
+Sentence 46: “9 ) , i.e. the ligament itself was torn ( not involving the enthesis ) .”
+Neighbors: Sentence 16
+
+Sentence 47: “partial atfl injury was diagnosed in 51 patients ( 25% ) , and other injuries  in 19% of cases ( fig .”
+Neighbors: Sentence 45, 55
+
+Sentence 48: “the course of the ligament ( arrows ) and ligament attachment sites ( arrowheads ) .”
+Neighbors: None
+
+Sentence 49: “marked fibrillar structure ; stretched in a resting position avulsion injury of the anterior talofibular ligament at the fibular enthesis .”
+Neighbors: Sentence 17
+
+Sentence 50: “bone entheses are marked with arrowheads ultrasound image of complete tear of the anterior talofibular ligament .”
+Neighbors: None
+
+Sentence 51: “swollen ligament stumps ( arrows ) bridged by thin scars the surgeries ( 19 ) conducted confirmed the us / x - ray diagnoses in 100% of cases ( fig .”
+Neighbors: None
+
+Sentence 52: “ligament stumps ( arrowheads ) based on the data , it can be concluded that avulsion atfl injuries are usually found in younger children ( median : 8 years of age ) in whom the ligament entheses are partially chondral attachments .”
+Neighbors: Sentence 55
+
+Sentence 53: “in most cases ( over 60% ) , the result of an x - ray examination was normal  no visible structural changes within the joint , which considerably contrasts with the number of normal ultrasound results ( 9% ) ( fig . 2 and 6 ) .”
+Neighbors: None
+
+Sentence 54: “effusion in the ankle joint or thickened shadow of the soft tissues at the ankle level ( fig .”
+Neighbors: Sentence 40
+
+Sentence 55: “atfl injuries , both those of the ligament only and those involving the enthesis ( avulsion fractures ) , accounted for 70% of cases . some patients with these injuries were scheduled for a surgery .”
+Neighbors: Sentence 44, 45, 47, 52, 56
+
+Sentence 56: “it must be observed that in 36 patients , avulsion fracture was occult in x - ray , which accounts for 60% of patients with this injury .”
+Neighbors: Sentence 35, 55, 58, 59, 60
+
+Sentence 57: “it merely enables one to make conclusions concerning soft tissue injuries based on the presence of joint effusion or soft tissue thickening .”
+Neighbors: None
+
+Sentence 58: “the sensitivity and specificity of both modalities ( x - ray and us ) can be compared only with respect to avulsion injuries when a separated bone fragment is visible in an x - ray picture . 
+
+”
+Neighbors: Sentence 56, 59, 60
+
+Sentence 59: “x - ray 
+
+ us 
+
+ sensitivity 
+ 40%100% 
+  x - ray examinations helped establish the correct diagnosis in 40% of cases with avulsion injury whereas this value reached 100% for a us examination .”
+Neighbors: Sentence 56, 58, 60
+
+Sentence 60: “the specificity of both methods in detecting avulsion fractures is as follows : 
+
+ x - ray 
+
+ us 
+
+ specificity 
+ 100%100% 
+  all patients without avulsion fracture were diagnosed correctly , i.e. they obtained a negative result both in an x - ray and us examination .”
+Neighbors: Sentence 56, 58, 59
+
+Sentence 61: “ultrasonography is a valuable method to assess avulsion fractures , tiny fractures due to compression injury as well as coexistent soft tissue injuries in the ankle joint .”
+Neighbors: Sentence 22, 68, 69
+
+Sentence 62: “ultrasonography , as an inexpensive , easily available and noninvasive method , can be broadly used particularly in pediatric radiology , and its findings can significantly influence the therapeutic process . the final decision concerning the treatment”
+Neighbors: None
+
+Sentence 63: “is made by an orthopedists on the basis of the whole clinical picture , current patient condition and own experience .”
+Neighbors: None
+
+Sentence 64: “however , it is not used routinely to assess recent sprain injuries of the ankle joint in children because of its limited availability and long duration of scanning .”
+Neighbors: Sentence 67
+
+Sentence 65: “ultrasonography can be useful in the initial assessment of whether patients need an mri examination .”
+Neighbors: None
+
+Sentence 66: “the literature reports demonstrate that us and mri are equally sensitive in detecting ligament injuries in the ankle joint .”
+Neighbors: Sentence 68, 69
+
+Sentence 67: “x - ray and us examinations are used for the assessment of sprain injuries of the ankle joint in children and should be used as complementary tests in the emergency department .”
+Neighbors: Sentence 18, 22, 64
+
+Sentence 68: “a us examination of the ankle joint is characterized by greater sensitivity in assessing avulsion injuries .”
+Neighbors: Sentence 30, 61, 66
+
+Sentence 69: “ultrasonography should be therefore considered the primary modality for the assessment of ligament injuries in the ankle joint since its findings can change the therapeutic process .”
+Neighbors: Sentence 18, 22, 61, 66
+
+Sentence 70: “authors do not report any financial or personal links with other persons and organizations , which might affect negatively the content of this publication and/or claim authorship rights to this publication .”
+Neighbors: None
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }

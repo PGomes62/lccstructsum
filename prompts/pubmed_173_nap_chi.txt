@@ -1,0 +1,242 @@
+SYSTEM
+You are an expert in extractive summarization.
+Your task is to select the most important sentences from a document. Use information about each sentence’s neighboring sentences to better reason about local context.
+
+USER
+Guideline: On average, select 7 key sentences.
+
+Context: Each sentence is followed by its 1-hop neighbors.
+
+Sentence 1: “huntington 's disease ( hd ) is an autosomal dominant , progressive neurodegenerative disorder characterized by chorea , subcortical dementia and psychiatric symptoms .”
+Neighbors: Sentence 10, 13, 18, 36, 58, 61, 66, 68, 72
+
+Sentence 2: “the causal hd gene has been identified as it15 , which has cag repeats in the open reading frame ( orf , in exon 1 ) just following the 5end of the gene .”
+Neighbors: Sentence 27, 51, 59
+
+Sentence 3: “it leads to the translation of a protein , huntingtin , whose function is unknown .”
+Neighbors: Sentence 4, 60
+
+Sentence 4: “huntingtin forms intraneuronal inclusion bodies which lead to neuronal dysfunction followed by neuronal death due to apoptosis .”
+Neighbors: Sentence 3, 60, 68
+
+Sentence 5: “the therapeutic strategies for hd are diverse , ranging from the classical drug therapies to the modern molecular strategies .”
+Neighbors: None
+
+Sentence 6: “one of the treatment options is the use of drugs with neuroprotective potential , like lithium .”
+Neighbors: Sentence 7, 8, 10, 62, 63, 64, 65, 66, 69, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 7: “lithium has demonstrated diverse molecular effects reversing well - described pathophysiological changes such as increased oxidative stress , apoptosis , inflammation , environmental stress , glial dysfunction , neurotrophic factor deficiency , excitotoxicity as well as mitochondrial and endoplasmic reticulum disruption .”
+Neighbors: Sentence 6, 8, 10, 62, 63, 64, 65, 66, 69, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 8: “lithium acts by inhibiting a protein- kinase called glycogen synthase kinase 3 ( gsk3 ) that has important actions on the intracellular signal transmission by protein phosphorylation .”
+Neighbors: Sentence 6, 7, 62, 63, 64, 65, 69, 70, 71, 72, 75, 77
+
+Sentence 9: “inhibition of this enzyme appears to have a neuroprotector effect in neurodegenerative diseases such as amyotrophic lateral sclerosis , spinocerebellar ataxia type 1 and huntington 's disease .”
+Neighbors: Sentence 58, 61
+
+Sentence 10: “we report three patients with huntington 's disease , who showed good response to treatment with low dose lithium .”
+Neighbors: Sentence 1, 6, 7, 62, 65, 66, 68, 69, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 11: “mrs . a , a 48-year - old homemaker , presented in 2008 with a three - year history of involuntary movements of the trunk and the hands , which had worsened over the previous 7 - 8 months .”
+Neighbors: Sentence 12, 34, 35
+
+Sentence 12: “family history was not available . on examination , ocular saccades were slow ; she had generalized choreiform movements involving hands legs , lips and the trunk ; dystonia of hands and feet and ataxic gait .”
+Neighbors: Sentence 11, 26, 34, 35, 50
+
+Sentence 13: “a genetic analysis for huntington 's disease was performed after obtaining written informed consent which showed cag repeat expansion .”
+Neighbors: Sentence 1, 27, 36, 51, 58
+
+Sentence 14: “patient was started on lithium 150 mg , once daily , along with carbamazepine 200 mg twice a day .”
+Neighbors: Sentence 28, 29, 31, 37, 52, 53, 55, 73, 75, 77
+
+Sentence 15: “patient is on regular follow up for the last four years and is maintaining the same improvement .”
+Neighbors: Sentence 19, 22, 38, 43, 46
+
+Sentence 16: “b , a 58-year - old male , presented in 2001 with a history of abnormal movements .”
+Neighbors: Sentence 39
+
+Sentence 17: “, the movements were disabling , irregular , would worsen with anxiety and disappear during sleep .”
+Neighbors: Sentence 25, 40, 49, 74
+
+Sentence 18: “patient had a significant family history of hd ; involving both parents and 7 out of 9 siblings , totally 9 affected first - degree relatives . on examination , patient was noted to have severe generalized chorea involving the hands , legs , trunk and the neck .”
+Neighbors: Sentence 1, 30, 41, 42, 54
+
+Sentence 19: “patient was admitted in 2009 with a worsening of movements over the previous 6 months and weight loss of about 6 kg .”
+Neighbors: Sentence 15, 38, 43
+
+Sentence 20: “all investigations including prostate specific antigen and chest x - ray were normal and the weight loss was attributed to nutritional causes .”
+Neighbors: Sentence 44
+
+Sentence 21: “family members reported that the patient was able to eat well and had no behavioral symptoms .”
+Neighbors: Sentence 32, 45, 56, 74
+
+Sentence 22: “the patient has been on follow up for the last three years and maintains status quo .”
+Neighbors: Sentence 15, 38, 46
+
+Sentence 23: “c , a 51-year - old lady presented in 2002 with history of psychiatric symptoms for the previous 8 years .”
+Neighbors: Sentence 26, 47
+
+Sentence 24: “onset was sudden with symptoms of being anxious , accusing the family members of neglect , and being violent toward family members .”
+Neighbors: Sentence 48
+
+Sentence 25: “patient also had history of non - rhythmic quasi - purposive movements of hands which she attributed to anxiety .”
+Neighbors: Sentence 17, 26, 40, 49
+
+Sentence 26: “family history revealed that her mother had movement disorder and an early death . on examination , patient c had choreic movements of the limbs , anxiety and depressive symptoms .”
+Neighbors: Sentence 12, 23, 25, 35, 47, 49, 50
+
+Sentence 27: “a diagnosis of hd was made which was confirmed by genetic analysis , which showed expanded cag repeats in the huntingtin 's locus .”
+Neighbors: Sentence 2, 13, 36, 51, 58, 59, 60
+
+Sentence 28: “patient was initially started on carbamazepine 400 mg and clonazepam 4 mg / day . over the next one year”
+Neighbors: Sentence 14, 29, 31, 37, 52, 53, 55
+
+Sentence 29: “, patient developed psychotic symptoms like delusions of reference and persecution toward her family members and was also started on quetiapine up to 300 mg .”
+Neighbors: Sentence 14, 28, 31, 37, 52, 53, 55
+
+Sentence 30: “two years later , patient had sudden deterioration in symptoms with worsening of chorea and onset of cognitive decline  memory disturbances and apraxia , which made her completely dependent for all activities of daily living . during this time , she also developed significant mood swings .”
+Neighbors: Sentence 18, 42, 54
+
+Sentence 31: “for the last 3 years , patient has been on a combination of lithium 300 mg , carbamazepine 800 mg , quetiapine 300 mg and clonazepam 2 mg / day .”
+Neighbors: Sentence 14, 28, 29, 37, 52, 53, 55, 73
+
+Sentence 32: “patient 's husband reported no further deterioration over 3 years in cognition or movements in the patient .”
+Neighbors: Sentence 21, 45, 56, 74
+
+Sentence 33: “however , she continued to be dependent on husband for activities of daily living and eventually died due to cardiac arrest .”
+Neighbors: Sentence 57
+
+Sentence 34: “mrs . a , a 48-year - old homemaker , presented in 2008 with a three - year history of involuntary movements of the trunk and the hands , which had worsened over the previous 7 - 8 months .”
+Neighbors: Sentence 11, 12, 35
+
+Sentence 35: “family history was not available . on examination , ocular saccades were slow ; she had generalized choreiform movements involving hands legs , lips and the trunk ; dystonia of hands and feet and ataxic gait .”
+Neighbors: Sentence 11, 12, 26, 34, 50
+
+Sentence 36: “a genetic analysis for huntington 's disease was performed after obtaining written informed consent which showed cag repeat expansion .”
+Neighbors: Sentence 1, 13, 27, 51, 58
+
+Sentence 37: “patient was started on lithium 150 mg , once daily , along with carbamazepine 200 mg twice a day .”
+Neighbors: Sentence 14, 28, 29, 31, 52, 53, 55, 73, 75, 77
+
+Sentence 38: “patient is on regular follow up for the last four years and is maintaining the same improvement .”
+Neighbors: Sentence 15, 19, 22, 43, 46
+
+Sentence 39: “b , a 58-year - old male , presented in 2001 with a history of abnormal movements .”
+Neighbors: Sentence 16
+
+Sentence 40: “, the movements were disabling , irregular , would worsen with anxiety and disappear during sleep .”
+Neighbors: Sentence 17, 25, 49, 74
+
+Sentence 41: “patient had a significant family history of hd ; involving both parents and 7 out of 9 siblings , totally 9 affected first - degree relatives . on examination ,”
+Neighbors: Sentence 18
+
+Sentence 42: “patient was noted to have severe generalized chorea involving the hands , legs , trunk and the neck .”
+Neighbors: Sentence 18, 30, 54
+
+Sentence 43: “patient was admitted in 2009 with a worsening of movements over the previous 6 months and weight loss of about 6 kg .”
+Neighbors: Sentence 15, 19, 38
+
+Sentence 44: “all investigations including prostate specific antigen and chest x - ray were normal and the weight loss was attributed to nutritional causes .”
+Neighbors: Sentence 20
+
+Sentence 45: “family members reported that the patient was able to eat well and had no behavioral symptoms .”
+Neighbors: Sentence 21, 32, 56, 74
+
+Sentence 46: “the patient has been on follow up for the last three years and maintains status quo .”
+Neighbors: Sentence 15, 22, 38
+
+Sentence 47: “c , a 51-year - old lady presented in 2002 with history of psychiatric symptoms for the previous 8 years .”
+Neighbors: Sentence 23, 26
+
+Sentence 48: “onset was sudden with symptoms of being anxious , accusing the family members of neglect , and being violent toward family members .”
+Neighbors: Sentence 24
+
+Sentence 49: “patient also had history of non - rhythmic quasi - purposive movements of hands which she attributed to anxiety .”
+Neighbors: Sentence 17, 25, 26, 40
+
+Sentence 50: “family history revealed that her mother had movement disorder and an early death . on examination ,”
+Neighbors: Sentence 12, 26, 35
+
+Sentence 51: “a diagnosis of hd was made which was confirmed by genetic analysis , which showed expanded cag repeats in the huntingtin 's locus .”
+Neighbors: Sentence 2, 13, 27, 36, 58, 59, 60
+
+Sentence 52: “patient was initially started on carbamazepine 400 mg and clonazepam 4 mg / day . over the next one year”
+Neighbors: Sentence 14, 28, 29, 31, 37, 53, 55
+
+Sentence 53: “, patient developed psychotic symptoms like delusions of reference and persecution toward her family members and was also started on quetiapine up to 300 mg .”
+Neighbors: Sentence 14, 28, 29, 31, 37, 52, 55
+
+Sentence 54: “two years later , patient had sudden deterioration in symptoms with worsening of chorea and onset of cognitive decline  memory disturbances and apraxia , which made her completely dependent for all activities of daily living . during this time , she also developed significant mood swings .”
+Neighbors: Sentence 18, 30, 42
+
+Sentence 55: “for the last 3 years , patient has been on a combination of lithium 300 mg , carbamazepine 800 mg , quetiapine 300 mg and clonazepam 2 mg / day .”
+Neighbors: Sentence 14, 28, 29, 31, 37, 52, 53, 73
+
+Sentence 56: “patient 's husband reported no further deterioration over 3 years in cognition or movements in the patient .”
+Neighbors: Sentence 21, 32, 45, 74
+
+Sentence 57: “however , she continued to be dependent on husband for activities of daily living and eventually died due to cardiac arrest .”
+Neighbors: Sentence 33
+
+Sentence 58: “huntington 's disease ( hd ) is an autosomal dominant progressive neurodegenerative disorder caused by an expanded polyglutamine ( poly q ) tract within huntingtin protein and is characterized by neuronal loss mainly in the striatum and the cortex .”
+Neighbors: Sentence 1, 9, 13, 27, 36, 51, 61, 66, 68, 72
+
+Sentence 59: “genetically , hd is caused by a mutation in the gene located on chromosome4p 16.3 .”
+Neighbors: Sentence 2, 27, 51
+
+Sentence 60: “the disease - causing mutation in the first exon of huntingtin ( htt ) gene is the expansion of a polymorphic cag repeat that is completely penetrant once it has reached 40 triplets .”
+Neighbors: Sentence 3, 4, 27, 51
+
+Sentence 61: “neuropathologically , the mutant huntington protein ( mhtt ) abnormally interacts with a variety of proteins and accumulates in the neuronal nucleus forming an inclusion body which is the hallmark of hd and leads to eventual cell death .”
+Neighbors: Sentence 1, 9, 58, 66, 68
+
+Sentence 62: “in addition to the well - documented use of lithium as a mood stabilizing drug , primarily in the treatment of bipolar disorder , recent in vitro and in vivo studies in animal models have increasingly indicated that lithium can be used in the treatment of chronic neurodegenerative diseases like huntington 's disease .”
+Neighbors: Sentence 6, 7, 8, 10, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 63: “various pharmacological and gene manipulation studies support the notion that lithium 's main mechanisms of action may be its ability to inhibit gsk3  as well as induce brain - derived neurotrophic factor - mediated ( bdnf ) signaling , leading to enhanced cell survival by alteration of a wide variety of downstream effectors .”
+Neighbors: Sentence 6, 7, 8, 62, 64, 65, 66, 69, 70, 71, 72, 75, 77
+
+Sentence 64: “lithium is shown to promote the action of anti - apoptotic proteins , such as heat - shock protein ( hsp ) , insulin like growth factor ( igf ) , vascular endothelial growth factor ( vegf ) and other neurotrophic factors .”
+Neighbors: Sentence 6, 7, 8, 62, 63, 65, 66, 69, 70, 71, 72, 73, 75, 77
+
+Sentence 65: “lithium can directly or indirectly modulate proteins involved in neuronal survival / differentiation which may account for its neuroprotective effects.  by inhibiting n - methyl - d - aspartate receptor - mediated calcium influx , lithium also contributes to calcium homeostasis and suppresses calcium - dependent activation of pro - apoptotic signaling pathways .”
+Neighbors: Sentence 6, 7, 8, 10, 62, 63, 64, 66, 69, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 66: “lithium is found to enhance autophagy of toxic aggregates in huntington 's disease in various models of hd .”
+Neighbors: Sentence 1, 6, 7, 10, 58, 61, 62, 63, 64, 65, 68, 69, 70, 72, 76, 77
+
+Sentence 67: “it acts by increasing mtor - independent autophagy by inhibiting inositol monophosphatase ( impase ) and reducing inositol and ip3 levels .”
+Neighbors: None
+
+Sentence 68: “induction of autophagy by lithium leads to enhanced clearance of mutant huntingtin fragments associated with huntington 's disease ( hd ) .”
+Neighbors: Sentence 1, 4, 10, 58, 61, 62, 66, 72, 76
+
+Sentence 69: “these mechanisms might allow therapeutic doses of lithium to protect neuronal cells from diverse insults that would otherwise lead to massive cell death .”
+Neighbors: Sentence 6, 7, 8, 10, 62, 63, 64, 65, 66, 70, 71, 72, 73, 75, 76, 77
+
+Sentence 70: “lithium also stimulates proliferation of stem cells , including neuronal and astroglial progenitor cell proliferation in the sub ventricular zone , hippocampus , striatum and forebrain protecting against apoptosis .”
+Neighbors: Sentence 6, 7, 8, 10, 62, 63, 64, 65, 66, 69, 71, 72, 73, 75, 76, 77
+
+Sentence 71: “the stimulation of endogenous neural stem cells and neurogenesis may explain why lithium increases brain cell density and volume in patients with bipolar disorder .”
+Neighbors: Sentence 6, 7, 8, 10, 62, 63, 64, 65, 69, 70, 72, 73, 75, 76, 77
+
+Sentence 72: “in this report , we have described the use of lithium to prevent the progression of the huntington 's disease .”
+Neighbors: Sentence 1, 6, 7, 8, 10, 58, 62, 63, 64, 65, 66, 68, 69, 70, 71, 73, 75, 76, 77
+
+Sentence 73: “all patients reported here were started on low doses of lithium after explaining the rationale , possible side - effects and off label use of the drug .”
+Neighbors: Sentence 6, 7, 10, 14, 31, 37, 55, 62, 64, 65, 69, 70, 71, 72, 75, 76, 77
+
+Sentence 74: “the patients were on regular follow up and reported no worsening of either psychiatric symptoms or choreic movements for a significant period .”
+Neighbors: Sentence 17, 21, 32, 40, 45, 56
+
+Sentence 75: “in these patients , lithium was started in order to alleviate the distress caused by the choreic movements and mood swings .”
+Neighbors: Sentence 6, 7, 8, 10, 14, 37, 62, 63, 64, 65, 69, 70, 71, 72, 73, 76, 77
+
+Sentence 76: “though rating of the movements was not done , there appears be some benefit in prescribing lithium to patients with huntington 's disease for slowing the progression of chorea and preventing mood swings .”
+Neighbors: Sentence 6, 7, 10, 62, 65, 66, 68, 69, 70, 71, 72, 73, 75, 77
+
+Sentence 77: “this report signifies the use of lithium as a neuroprotective agent . it may be beneficial to explore the possibility of use of other psychotropic drugs in the treatment of neurodegenerative disorders”
+Neighbors: Sentence 6, 7, 8, 10, 14, 37, 62, 63, 64, 65, 66, 69, 70, 71, 72, 73, 75, 76
+
+Expected Output Format:
+{ "selected_sentences": [1, 3, 5] }
