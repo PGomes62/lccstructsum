@@ -1,0 +1,8 @@
+# Versões diretas escolhidas para o ambiente CPU, ainda não validadas por build.
+rouge-score==0.1.2
+bert-score==0.3.13
+summac==0.0.4
+transformers==4.53.3
+nltk==3.9.1
+sentencepiece==0.2.0
+protobuf==5.29.5

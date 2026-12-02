@@ -1,0 +1,2 @@
+# NumPy usado na validação local desta entrega; não altera requirements.txt.
+numpy==2.3.5
