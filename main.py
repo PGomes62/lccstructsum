@@ -15,9 +15,12 @@ from lmstudio_client import LMStudio
 from prepare_data import sha
 from prompt_builder import build, parse
 
-
 CONDITIONS = {
-    'vanilla', 'nap_fixo', 'nap_antes', 'nap_depois', 'nap_chi',
+    'vanilla',
+    'nap_fixo',
+    'nap_antes',
+    'nap_depois',
+    'nap_chi',
 }
 AUDIT_KEYS = {
     'nap_fixo': 'fixed_lcc',
@@ -26,10 +29,23 @@ AUDIT_KEYS = {
     'nap_chi': 'chi_numerator',
 }
 CSV_FIELDS = [
-    'dataset', 'doc_id', 'condition', 'theta', 'model', 'status',
-    'selected_ids', 'n_selected', 'original_node_ids', 'summary',
-    'prompt_tokens', 'completion_tokens', 'total_tokens', 'seconds',
-    'finish_reason', 'error', 'prompt_sha256',
+    'dataset',
+    'doc_id',
+    'condition',
+    'theta',
+    'model',
+    'status',
+    'selected_ids',
+    'n_selected',
+    'original_node_ids',
+    'summary',
+    'prompt_tokens',
+    'completion_tokens',
+    'total_tokens',
+    'seconds',
+    'finish_reason',
+    'error',
+    'prompt_sha256',
 ]
 
 
@@ -85,7 +101,7 @@ def load_data(path):
 def jobs(docs, vectors, cfg):
     for doc in docs:
         offset, n_nodes = doc['offset'], doc['n_nodes']
-        similarity = similarities(vectors[offset:offset + n_nodes])
+        similarity = similarities(vectors[offset : offset + n_nodes])
         for condition in cfg['conditions']:
             threshold = graph_stats = graph = None
             if condition != 'vanilla':
@@ -109,14 +125,16 @@ def export(out):
     rows = []
     for result_file in sorted((out / 'jobs').glob('*/result.json')):
         result = read(result_file)
-        rows.append({
-            field: (
-                json.dumps(result[field], ensure_ascii=False)
-                if isinstance(result.get(field), list)
-                else result.get(field)
-            )
-            for field in CSV_FIELDS
-        })
+        rows.append(
+            {
+                field: (
+                    json.dumps(result[field], ensure_ascii=False)
+                    if isinstance(result.get(field), list)
+                    else result.get(field)
+                )
+                for field in CSV_FIELDS
+            }
+        )
 
     if rows:
         tmp = out / 'summaries.csv.tmp'
@@ -162,7 +180,9 @@ def _manifest(cfg, data, docs):
         'code_sha256': {
             name: sha(Path(__file__).parent / name)
             for name in (
-                'main.py', 'graph_builder.py', 'prompt_builder.py',
+                'main.py',
+                'graph_builder.py',
+                'prompt_builder.py',
                 'lmstudio_client.py',
             )
         },
@@ -185,10 +205,14 @@ def _run_job(client, cfg, out, job, index, total):
     attempt = len(list(dest.glob('attempt_*.json'))) + 1
     atomic(dest / 'prompt.json', messages)
     result = {
-        'dataset': doc['dataset'], 'doc_id': doc['doc_id'],
-        'condition': condition, 'theta': threshold,
-        'model': cfg['model'], 'graph': graph_stats,
-        'prompt_sha256': prompt_hash, 'status': 'error',
+        'dataset': doc['dataset'],
+        'doc_id': doc['doc_id'],
+        'condition': condition,
+        'theta': threshold,
+        'model': cfg['model'],
+        'graph': graph_stats,
+        'prompt_sha256': prompt_hash,
+        'status': 'error',
         'attempt': attempt,
     }
 
@@ -313,7 +337,8 @@ def main():
     parser.add_argument('--list-models', action='store_true')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument(
-        '--limit', type=int,
+        '--limit',
+        type=int,
         help='Only first N docs (smoke test; use separate output directory)',
     )
     args = parser.parse_args()
